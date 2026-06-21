@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="749131cc93e1c3145c2033ddfaba1000" extends="task" label="leave request" max_length="40" name="x_1920005_smart_0_leave_request" type="collection">
+        <element label="end_date" max_length="40" name="end_date" type="glide_date"/>
+        <element label="start_date" max_length="40" name="start_date" type="glide_date"/>
+        <element label="student" max_length="32" name="studen1" reference="x_1920005_smart_0_student" type="reference"/>
+        <element label="student" max_length="32" name="student" reference="x_1920005_smart_0_student" type="reference"/>
+        <element label="approved_by" max_length="32" name="approved_by" reference="sys_user" type="reference"/>
+        <element label="status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Approved" sequence="1" value="approved"/>
+                <element inactive_on_update="false" label="Requested" sequence="0" value="requested"/>
+            </choice>
+        </element>
+        <element label="styup" max_length="40" name="studen0" type="string"/>
+        <element label="email" max_length="32" name="emai0" reference="x_1920005_smart_0_student" type="reference"/>
+        <element label="reason" max_length="220" name="reason" type="string"/>
+        <element label="days_requested" max_length="40" name="days_requested" type="integer"/>
+        <element label="email" max_length="40" name="email" type="string"/>
+    </element>
+</database>

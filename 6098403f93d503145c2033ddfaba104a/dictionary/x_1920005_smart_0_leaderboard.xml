@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="09d8210c93a1c3145c2033ddfaba108a" label="LeaderBoard " max_length="40" name="x_1920005_smart_0_leaderboard" type="collection">
+        <element label="rank" max_length="40" name="rank" read_only="true" read_only_option="display_read_only" type="integer"/>
+        <element label="student" max_length="32" name="student" reference="x_1920005_smart_0_student" type="reference"/>
+        <element display="true" label="department" max_length="40" name="department" type="string"/>
+        <element label="score" max_length="40" name="score" type="integer"/>
+        <index name="index">
+            <element name="department"/>
+        </index>
+        <index name="index2">
+            <element name="student"/>
+        </index>
+    </element>
+</database>

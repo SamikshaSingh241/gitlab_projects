@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_dictionary action="DELETE" element="depatment" table="x_1920005_smart_0_leaderboard">
+        <active>true</active>
+        <array>false</array>
+        <attributes/>
+        <audit>false</audit>
+        <calculation/>
+        <choice>0</choice>
+        <choice_field/>
+        <choice_table/>
+        <column_label>department</column_label>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>depatment</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <internal_type display_value="Reference">reference</internal_type>
+        <mandatory>false</mandatory>
+        <max_length>32</max_length>
+        <name>x_1920005_smart_0_leaderboard</name>
+        <next_element/>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="x_1920005_smart_0_student">x_1920005_smart_0_student</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_dictionary</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 10:43:48</sys_created_on>
+        <sys_id>544d214493e1c3145c2033ddfaba107e</sys_id>
+        <sys_name>department</sys_name>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name>sys_dictionary_x_1920005_smart_0_leaderboard_depatment</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-14 10:51:08</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_dictionary>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</application>
+        <file_path/>
+        <instance_id>f911938e932c4b5cd9f6ddd548373c59</instance_id>
+        <instance_name>dev395416</instance_name>
+        <name>sys_dictionary_x_1920005_smart_0_leaderboard_depatment</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="depatment" table="x_1920005_smart_0_leaderboard"><active>true</active><array>false</array><attributes/><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label>department</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>depatment</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="Reference">reference</internal_type><mandatory>false</mandatory><max_length>32</max_length><name>x_1920005_smart_0_leaderboard</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference display_value="" name="x_1920005_smart_0_student">x_1920005_smart_0_student</reference><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-13 10:43:48</sys_created_on><sys_id>544d214493e1c3145c2033ddfaba107e</sys_id><sys_name>department</sys_name><sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package><sys_policy/><sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope><sys_update_name>sys_dictionary_x_1920005_smart_0_leaderboard_depatment</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-14 10:51:08</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+        <payload_hash>-1695642437</payload_hash>
+        <record_name>LeaderBoard .department</record_name>
+        <reverted_from/>
+        <source>6098403f93d503145c2033ddfaba106c</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-14 10:51:08</sys_created_on>
+        <sys_id>5988bad0932d47145c2033ddfaba10fb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ec5c1bba20000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-14 10:51:08</sys_updated_on>
+        <type>Dictionary</type>
+        <update_guid>1988bad00c2d47147c12198cb4882efa</update_guid>
+        <update_guid_history>1988bad00c2d47147c12198cb4882efa:-1695642437,1588bad0372d4714efe12e6bc94128dc:-583514373,e44d61443ce1c314352b4ee1dfda7f23:195350224,684d2144d7e1c314cf3042b45b7b64f9:721846992,dc4d21447be1c31429556f58af3f79bf:-69917517</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-14 10:51:40</sys_created_on>
+        <sys_db_object display_value="" name="sys_dictionary">sys_dictionary</sys_db_object>
+        <sys_id>6ccd2fdd795d44d4b5e937990260cce4</sys_id>
+        <sys_metadata>544d214493e1c3145c2033ddfaba107e</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>department</sys_name>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_parent display_value="Smart 0 Leaderboard">09d8210c93a1c3145c2033ddfaba108a</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_scope_delete display_value="">537d053a82fa48fc8d4b2401442beea4</sys_scope_delete>
+        <sys_update_name>sys_dictionary_x_1920005_smart_0_leaderboard_depatment</sys_update_name>
+        <sys_update_version display_value="sys_dictionary_x_1920005_smart_0_leaderboard_depatment">5988bad0932d47145c2033ddfaba10fb</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-14 10:51:40</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

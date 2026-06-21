@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">0f42417193e903545c2033ddfaba10df</canvas>
+        <component display_value="Horizontal bar">85855283b7e03010097cb81cde11a91d</component>
+        <component_props>{"chartVariation":"stacked","yAxisPosition":"bottom","yAxisShowGrid":true,"xAxisWrapLabels":false,"xAxisMaxLabelSize":100,"showClosestSeriesOnHover":true,"xAxisTruncationType":"end","yAxisStyle":"clean","showLegend":true,"showLegendValue":false,"legendPosition":"bottom","legendHorizontalAlignment":"center","legendExpandToFit":false,"showDataLabels":false,"dataLabelPosition":"middle","showStackedValues":"none","showOverlappingLabels":false,"showPercentageOfTotalInTooltip":true,"yAxisHidden":false,"xAxisHidden":false,"newReporting":false,"enableAddZerosAtApi":true,"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"start","wrapTitle":true,"showLoadingIndicator":false,"showHeaderSeparator":true,"headingLevel":2,"showBorder":true,"bareBorder":false,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"sortByOrder":"desc","showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","hideDevSettings":false,"showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"showChangeFrom":"previous","useCurrentDateForEnd":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","colorConfig":{"type":"default"},"componentId":"j2v5l2xh","configVersion":"23.0.0-ci-SNAPSHOT","dataSources":[{"allowRealTime":true,"dataCategories":["group","simple","trend"],"id":"dGFibGVpbmNpZGVudDE3MTI2NzI1NDI2OTY=","isDatabaseView":false,"preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"sourceType":"table","tableOrViewName":"x_1920005_smart_0_student","metadataLabel":"student"}],"filterConfigurations":"@state.parFilters","groupBy":[{"disableRanges":false,"groupBy":[{"dataSource":"dGFibGVpbmNpZGVudDE3MTI2NzI1NDI2OTY=","groupByField":"department","isChoice":true,"isPaBucket":false,"isRange":false}],"maxNumberOfGroups":10,"numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false}],"metrics":[{"aggregateFunction":"COUNT","axisId":"primary","dataSource":"dGFibGVpbmNpZGVudDE3MTI2NzI1NDI2OTY=","id":"ZEdGaWJHVnBibU5wWkdWdWRERTNNVEkyTnpJMU5ESTJPVFk9MTcxMjY3MjU0NDYxNg==","numberFormat":{"customFormat":false}}],"sortBy":"value","headerTitle":"STUDENT DISTRIBUTUION BY DEPARTMENT","headerColor":{"themeVariable":"--now-color_alert--info-0","value":"#bddcf2"},"titleColor":{"themeVariable":"--now-color_text--primary","value":"#172b31"},"chartInteractionAction":"goToData"}</component_props>
+        <h>17</h>
+        <name>STUDENT DISTRIBUTUION BY DEPARTMENT</name>
+        <required_translations>[{"comment":"","message":"STUDENT DISTRIBUTUION BY DEPARTMENT","code":"PAR_DASHBOARD.0f42417193e903545c2033ddfaba10df.139649f993e903545c2033ddfaba105f"},{"comment":"","message":"No data available.","code":"PAR_DASHBOARD.0f42417193e903545c2033ddfaba10df.139649f993e903545c2033ddfaba105f"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_DASHBOARD.0f42417193e903545c2033ddfaba10df.139649f993e903545c2033ddfaba105f"}]</required_translations>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 18:24:22</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>139649f993e903545c2033ddfaba105f</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>STUDENT DISTRIBUTUION BY DEPARTMENT</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name>par_dashboard_widget_139649f993e903545c2033ddfaba105f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 18:37:51</sys_updated_on>
+        <visualization/>
+        <w>12</w>
+        <widget_props/>
+        <x>31</x>
+        <y>0</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</application>
+        <file_path/>
+        <instance_id>f911938e932c4b5cd9f6ddd548373c59</instance_id>
+        <instance_name>dev395416</instance_name>
+        <name>par_dashboard_widget_139649f993e903545c2033ddfaba105f</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">0f42417193e903545c2033ddfaba10df</canvas><component display_value="Horizontal bar">85855283b7e03010097cb81cde11a91d</component><component_props>{"chartVariation":"stacked","yAxisPosition":"bottom","yAxisShowGrid":true,"xAxisWrapLabels":false,"xAxisMaxLabelSize":100,"showClosestSeriesOnHover":true,"xAxisTruncationType":"end","yAxisStyle":"clean","showLegend":true,"showLegendValue":false,"legendPosition":"bottom","legendHorizontalAlignment":"center","legendExpandToFit":false,"showDataLabels":false,"dataLabelPosition":"middle","showStackedValues":"none","showOverlappingLabels":false,"showPercentageOfTotalInTooltip":true,"yAxisHidden":false,"xAxisHidden":false,"newReporting":false,"enableAddZerosAtApi":true,"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"start","wrapTitle":true,"showLoadingIndicator":false,"showHeaderSeparator":true,"headingLevel":2,"showBorder":true,"bareBorder":false,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"sortByOrder":"desc","showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","hideDevSettings":false,"showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"showChangeFrom":"previous","useCurrentDateForEnd":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","colorConfig":{"type":"default"},"componentId":"j2v5l2xh","configVersion":"23.0.0-ci-SNAPSHOT","dataSources":[{"allowRealTime":true,"dataCategories":["group","simple","trend"],"id":"dGFibGVpbmNpZGVudDE3MTI2NzI1NDI2OTY=","isDatabaseView":false,"preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"sourceType":"table","tableOrViewName":"x_1920005_smart_0_student","metadataLabel":"student"}],"filterConfigurations":"@state.parFilters","groupBy":[{"disableRanges":false,"groupBy":[{"dataSource":"dGFibGVpbmNpZGVudDE3MTI2NzI1NDI2OTY=","groupByField":"department","isChoice":true,"isPaBucket":false,"isRange":false}],"maxNumberOfGroups":10,"numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false}],"metrics":[{"aggregateFunction":"COUNT","axisId":"primary","dataSource":"dGFibGVpbmNpZGVudDE3MTI2NzI1NDI2OTY=","id":"ZEdGaWJHVnBibU5wWkdWdWRERTNNVEkyTnpJMU5ESTJPVFk9MTcxMjY3MjU0NDYxNg==","numberFormat":{"customFormat":false}}],"sortBy":"value","headerTitle":"STUDENT DISTRIBUTUION BY DEPARTMENT","headerColor":{"themeVariable":"--now-color_alert--info-0","value":"#bddcf2"},"titleColor":{"themeVariable":"--now-color_text--primary","value":"#172b31"},"chartInteractionAction":"goToData"}</component_props><h>17</h><name>STUDENT DISTRIBUTUION BY DEPARTMENT</name><required_translations>[{"comment":"","message":"STUDENT DISTRIBUTUION BY DEPARTMENT","code":"PAR_DASHBOARD.0f42417193e903545c2033ddfaba10df.139649f993e903545c2033ddfaba105f"},{"comment":"","message":"No data available.","code":"PAR_DASHBOARD.0f42417193e903545c2033ddfaba10df.139649f993e903545c2033ddfaba105f"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_DASHBOARD.0f42417193e903545c2033ddfaba10df.139649f993e903545c2033ddfaba105f"}]</required_translations><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-18 18:24:22</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>139649f993e903545c2033ddfaba105f</sys_id><sys_mod_count>6</sys_mod_count><sys_name>STUDENT DISTRIBUTUION BY DEPARTMENT</sys_name><sys_overrides/><sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package><sys_policy/><sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope><sys_update_name>par_dashboard_widget_139649f993e903545c2033ddfaba105f</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-18 18:37:51</sys_updated_on><visualization/><w>12</w><widget_props/><x>31</x><y>0</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>-1500641654</payload_hash>
+        <record_name>STUDENT DISTRIBUTUION BY DEPARTMENT</record_name>
+        <reverted_from/>
+        <source>6098403f93d503145c2033ddfaba106c</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 18:37:51</sys_created_on>
+        <sys_id>c9b985b1932d03545c2033ddfaba10a5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19edc06775b0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 18:37:51</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>89b985b1292d03548d4ed4d76c8afca4</update_guid>
+        <update_guid_history>89b985b1292d03548d4ed4d76c8afca4:-1500641654,11f8cd314b2d03545c43d9cf37b62598:-1633517631,2eb8c531852d035408222e59519fac2e:287714806,a95809fd76e903543a305bb3260ddda0:406613026,263845fd0be90354768a736bf7362139:-811674210,11084dbd1ee90354a232cdfa225aee0c:-104428135,af9649f9c0e903542ce1d20673df5561:1058066644</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="STUDENT DISTRIBUTUION BY DEPARTMENT">42ba0935932d03545c2033ddfaba10f7</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 18:42:17</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>231a7785d1084ad7be9d257485204fe9</sys_id>
+        <sys_metadata>139649f993e903545c2033ddfaba105f</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>STUDENT DISTRIBUTUION BY DEPARTMENT</sys_name>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_scope_delete display_value="">537d053a82fa48fc8d4b2401442beea4</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_139649f993e903545c2033ddfaba105f</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_139649f993e903545c2033ddfaba105f">c9b985b1932d03545c2033ddfaba10a5</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 18:42:17</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

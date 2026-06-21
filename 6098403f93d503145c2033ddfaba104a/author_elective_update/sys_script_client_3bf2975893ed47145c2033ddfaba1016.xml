@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="DELETE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field/>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>expiry date validation</name>
+        <order/>
+        <script><![CDATA[function onSubmit() {
+    var startDate = g_form.getValue('actual_start'); 
+    var expiryDate = g_form.getValue('expiry');   
+
+    if (startDate && expiryDate && expiryDate < startDate) {
+        g_form.addErrorMessage('Expiry date must be greater than or equal to the start date.');
+        return false;
+    }
+    return true;
+}
+]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-14 12:48:49</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>3bf2975893ed47145c2033ddfaba1016</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>expiry date validation</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name>sys_script_client_3bf2975893ed47145c2033ddfaba1016</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-14 12:48:49</sys_updated_on>
+        <table>x_1920005_smart_0_gatepass</table>
+        <type>onSubmit</type>
+        <ui_type>0</ui_type>
+        <view/>
+    </sys_script_client>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</application>
+        <file_path/>
+        <instance_id>f911938e932c4b5cd9f6ddd548373c59</instance_id>
+        <instance_name>dev395416</instance_name>
+        <name>sys_script_client_3bf2975893ed47145c2033ddfaba1016</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field/&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;expiry date validation&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onSubmit() {
+    var startDate = g_form.getValue('actual_start'); 
+    var expiryDate = g_form.getValue('expiry');   
+
+    if (startDate &amp;&amp; expiryDate &amp;&amp; expiryDate &lt; startDate) {
+        g_form.addErrorMessage('Expiry date must be greater than or equal to the start date.');
+        return false;
+    }
+    return true;
+}
+]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-14 12:48:49&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;3bf2975893ed47145c2033ddfaba1016&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;expiry date validation&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0"&gt;6098403f93d503145c2033ddfaba104a&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Smart Campus Gamified OS"&gt;6098403f93d503145c2033ddfaba104a&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_3bf2975893ed47145c2033ddfaba1016&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-14 12:48:49&lt;/sys_updated_on&gt;&lt;table&gt;x_1920005_smart_0_gatepass&lt;/table&gt;&lt;type&gt;onSubmit&lt;/type&gt;&lt;ui_type&gt;0&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-2087386576</payload_hash>
+        <record_name>expiry date validation</record_name>
+        <reverted_from/>
+        <source>6098403f93d503145c2033ddfaba106c</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-14 12:48:49</sys_created_on>
+        <sys_id>d9735b9893ed47145c2033ddfaba1020</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ec62d7b240000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-14 12:48:49</sys_updated_on>
+        <type>Client Script</type>
+        <update_guid>99735b9826ed4714fb10082119ec3c1f</update_guid>
+        <update_guid_history>99735b9826ed4714fb10082119ec3c1f:-2087386576</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 11:54:31</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_client">sys_script_client</sys_db_object>
+        <sys_id>6ac222e70a074e0cbd58bc472d1ef669</sys_id>
+        <sys_metadata>3bf2975893ed47145c2033ddfaba1016</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>expiry date validation</sys_name>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_parent display_value="">2dff21c893e1c3145c2033ddfaba1015</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_scope_delete display_value="">537d053a82fa48fc8d4b2401442beea4</sys_scope_delete>
+        <sys_update_name>sys_script_client_3bf2975893ed47145c2033ddfaba1016</sys_update_name>
+        <sys_update_version display_value="sys_script_client_3bf2975893ed47145c2033ddfaba1016">d9735b9893ed47145c2033ddfaba1020</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-15 11:54:31</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

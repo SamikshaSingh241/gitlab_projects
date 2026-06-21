@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="bf48329193a94f145c2033ddfaba10e1" label="Library Usage" max_length="40" name="x_1920005_smart_0_library_usage" type="collection">
+        <element label="book title" max_length="40" name="book_title" type="string"/>
+        <element label="Issue Date" max_length="40" name="issue_date" type="glide_date"/>
+        <element label="Student Id" max_length="40" name="student_id" type="string"/>
+        <element label="Return Date" max_length="40" name="return_date" type="glide_date"/>
+    </element>
+</database>

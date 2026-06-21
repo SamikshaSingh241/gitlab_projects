@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="ec8aee9493a947145c2033ddfaba1025" sys_domain="global" table="x_1920005_smart_0_badge" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-14 09:49:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>748aee9493a947145c2033ddfaba106b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1920005_smart_0_badge" name="x_1920005_smart_0_badge" sys_domain="global" view="Default view">ec8aee9493a947145c2033ddfaba1025</sys_ui_form>
+            <sys_ui_section caption="badge" display_value="badge" name="x_1920005_smart_0_badge" sys_domain="global" view="Default view">4b86e98493a1c3145c2033ddfaba1083</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-14 09:49:56</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-14 09:49:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>fc8aee9493a947145c2033ddfaba106c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1920005_smart_0_badge" name="x_1920005_smart_0_badge" sys_domain="global" view="Default view">ec8aee9493a947145c2033ddfaba1025</sys_ui_form>
+            <sys_ui_section caption="New section 1" display_value="New section 1" name="x_1920005_smart_0_badge" sys_domain="global" view="Default view">e88aee9493a947145c2033ddfaba1022</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-14 09:49:56</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_1920005_smart_0_badge</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-14 09:49:55</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>ec8aee9493a947145c2033ddfaba1025</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1920005_smart_0_badge</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+            <sys_update_name>sys_ui_form_sections_ec8aee9493a947145c2033ddfaba1025</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-14 09:49:55</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

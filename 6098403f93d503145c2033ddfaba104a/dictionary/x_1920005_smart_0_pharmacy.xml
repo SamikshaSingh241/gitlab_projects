@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="ad19321593a94f145c2033ddfaba100f" label="pharmacy" max_length="40" name="x_1920005_smart_0_pharmacy" type="collection">
+        <element label="Expiry date" max_length="40" name="expiry_date" type="glide_date"/>
+        <element label="Available Quantity" max_length="40" name="available_quantity" type="integer"/>
+        <element label="Medicine name" max_length="40" name="medicine_name" type="string"/>
+    </element>
+</database>

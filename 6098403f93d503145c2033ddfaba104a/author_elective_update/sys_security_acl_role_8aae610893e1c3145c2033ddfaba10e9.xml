@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 10:49:56</sys_created_on>
+        <sys_id>8aae610893e1c3145c2033ddfaba10e9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1920005_smart_0_reward.x_1920005_smart_0.admin</sys_name>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_security_acl display_value="x_1920005_smart_0_reward">39ae610893e1c3145c2033ddfaba1089</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_8aae610893e1c3145c2033ddfaba10e9</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 10:49:56</sys_updated_on>
+        <sys_user_role display_value="x_1920005_smart_0.admin" name="x_1920005_smart_0.admin">2c98403f93d503145c2033ddfaba1083</sys_user_role>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</application>
+        <file_path/>
+        <instance_id>f911938e932c4b5cd9f6ddd548373c59</instance_id>
+        <instance_name>dev395416</instance_name>
+        <name>sys_security_acl_role_8aae610893e1c3145c2033ddfaba10e9</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-13 10:49:56</sys_created_on><sys_id>8aae610893e1c3145c2033ddfaba10e9</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1920005_smart_0_reward.x_1920005_smart_0.admin</sys_name><sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package><sys_policy/><sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope><sys_security_acl display_value="x_1920005_smart_0_reward">39ae610893e1c3145c2033ddfaba1089</sys_security_acl><sys_update_name>sys_security_acl_role_8aae610893e1c3145c2033ddfaba10e9</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-13 10:49:56</sys_updated_on><sys_user_role display_value="x_1920005_smart_0.admin" name="x_1920005_smart_0.admin">2c98403f93d503145c2033ddfaba1083</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>332617806</payload_hash>
+        <record_name>x_1920005_smart_0_reward.x_1920005_smart_0.admin</record_name>
+        <reverted_from/>
+        <source>6098403f93d503145c2033ddfaba106c</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 10:49:56</sys_created_on>
+        <sys_id>02ae610893e1c3145c2033ddfaba10f3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ec09a47240000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 10:49:56</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>ceae6108c8e1c314a112ec387c76d3f1</update_guid>
+        <update_guid_history>ceae6108c8e1c314a112ec387c76d3f1:332617806</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_1920005_smart_0_reward.x_1920005_smart_0.admin">c1efb516936147545c2033ddfaba108f</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-20 11:51:34</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>16c645b1b5fc43d186aaa13bd94e5dc9</sys_id>
+        <sys_metadata>8aae610893e1c3145c2033ddfaba10e9</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1920005_smart_0_reward.x_1920005_smart_0.admin</sys_name>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_parent display_value="">39ae610893e1c3145c2033ddfaba1089</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_scope_delete display_value="">537d053a82fa48fc8d4b2401442beea4</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_8aae610893e1c3145c2033ddfaba10e9</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_8aae610893e1c3145c2033ddfaba10e9">02ae610893e1c3145c2033ddfaba10f3</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-20 11:51:34</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

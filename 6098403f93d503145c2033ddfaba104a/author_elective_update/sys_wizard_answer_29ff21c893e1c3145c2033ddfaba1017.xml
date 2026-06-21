@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_wizard_answer">
+    <sys_wizard_answer action="DELETE">
+        <active>true</active>
+        <answer>gatepass</answer>
+        <button_label/>
+        <dependent_value/>
+        <element/>
+        <name>gatepass</name>
+        <next_question/>
+        <order>100</order>
+        <payload_name/>
+        <question display_value="Task" name="Task">4fe4d024f54003100a22c0b3dfa15116</question>
+        <roles/>
+        <script/>
+        <sys_class_name>sys_wizard_answer</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 10:55:38</sys_created_on>
+        <sys_id>29ff21c893e1c3145c2033ddfaba1017</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>gatepass</sys_name>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name>sys_wizard_answer_29ff21c893e1c3145c2033ddfaba1017</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 10:55:38</sys_updated_on>
+        <table/>
+        <target_url>x_1920005_smart_0_gatepass.do</target_url>
+        <type>1</type>
+    </sys_wizard_answer>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</application>
+        <file_path/>
+        <instance_id>f911938e932c4b5cd9f6ddd548373c59</instance_id>
+        <instance_name>dev395416</instance_name>
+        <name>sys_wizard_answer_29ff21c893e1c3145c2033ddfaba1017</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_wizard_answer"><sys_wizard_answer action="INSERT_OR_UPDATE"><active>true</active><answer>gatepass</answer><button_label/><dependent_value/><element/><name>gatepass</name><next_question/><order>100</order><payload_name/><question display_value="Task" name="Task">4fe4d024f54003100a22c0b3dfa15116</question><roles/><script/><sys_class_name>sys_wizard_answer</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-13 10:55:38</sys_created_on><sys_id>29ff21c893e1c3145c2033ddfaba1017</sys_id><sys_mod_count>0</sys_mod_count><sys_name>gatepass</sys_name><sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package><sys_policy/><sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope><sys_update_name>sys_wizard_answer_29ff21c893e1c3145c2033ddfaba1017</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-13 10:55:38</sys_updated_on><table/><target_url>x_1920005_smart_0_gatepass.do</target_url><type>1</type></sys_wizard_answer></record_update>]]></payload>
+        <payload_hash>1561110773</payload_hash>
+        <record_name>gatepass</record_name>
+        <reverted_from/>
+        <source>de0e0923933003105c2033ddfaba109e</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by/>
+        <sys_created_on>2026-05-17 22:39:04</sys_created_on>
+        <sys_id>18a0d8b093e50b145c2033ddfaba1043</sys_id>
+        <sys_mod_count/>
+        <sys_recorded_at>19e3817cb400000000</sys_recorded_at>
+        <sys_updated_by/>
+        <sys_updated_on/>
+        <type>Answer</type>
+        <update_guid>d4a0d8b00ce50b14bf4ce29c2b15f543</update_guid>
+        <update_guid_history>d4a0d8b00ce50b14bf4ce29c2b15f543:1561110773</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 11:54:34</sys_created_on>
+        <sys_db_object display_value="" name="sys_wizard_answer">sys_wizard_answer</sys_db_object>
+        <sys_id>37aa956e12f94ffebb0fb5a2c274cc69</sys_id>
+        <sys_metadata>29ff21c893e1c3145c2033ddfaba1017</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>gatepass</sys_name>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_parent display_value="Task">4fe4d024f54003100a22c0b3dfa15116</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_scope_delete display_value="">537d053a82fa48fc8d4b2401442beea4</sys_scope_delete>
+        <sys_update_name>sys_wizard_answer_29ff21c893e1c3145c2033ddfaba1017</sys_update_name>
+        <sys_update_version display_value="sys_wizard_answer_29ff21c893e1c3145c2033ddfaba1017">18a0d8b093e50b145c2033ddfaba1043</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-15 11:54:34</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

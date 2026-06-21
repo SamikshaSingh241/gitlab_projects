@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ws_operation">
+    <sys_ws_operation action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <consumes/>
+        <consumes_customized>false</consumes_customized>
+        <default_operation_uri/>
+        <enforce_acl/>
+        <http_method>POST</http_method>
+        <name>API ID 'campus_wearable_api' is already </name>
+        <operation_script><![CDATA[(function process(/*RESTAPIRequest*/ request, /*RESTAPIResponse*/ response) {
+
+    // implement resource here
+	var requestBody = request.body.nextEntry();
+    
+    var studentId = requestBody.student_id;
+    var steps = requestBody.steps;
+    var heartRate = requestBody.heart_rate;
+    
+    // Wearable Data table mein insert karne ke liye
+    var gr = new GlideRecord('x_1920005_smart_0_wearable_data'); 
+    gr.initialize();
+    gr.student_id = studentId;
+    gr.steps = steps;
+    gr.heart_rate = heartRate;
+    gr.date = new GlideDateTime().getDate();
+    var insertedID = gr.insert();
+    
+    var body = {};
+    if(insertedID) {
+        body.status = "Success";
+        body.message = "Data inserted with ID: " + insertedID;
+        response.setBody(body);
+        response.setStatus(201);
+    } else {
+        body.status = "Failed";
+        response.setBody(body);
+        response.setStatus(500);
+    }
+
+})(request, response);]]></operation_script>
+        <operation_uri/>
+        <produces/>
+        <produces_customized>false</produces_customized>
+        <relative_path>/</relative_path>
+        <request_example/>
+        <requires_acl_authorization>true</requires_acl_authorization>
+        <requires_authentication>true</requires_authentication>
+        <requires_snc_internal_role>true</requires_snc_internal_role>
+        <short_description/>
+        <support_trailing_slash>false</support_trailing_slash>
+        <sys_class_name>sys_ws_operation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 14:01:03</sys_created_on>
+        <sys_id>5d300f9193e94f145c2033ddfaba10a7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>API ID 'campus_wearable_api' is already </sys_name>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name>sys_ws_operation_5d300f9193e94f145c2033ddfaba10a7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 14:01:03</sys_updated_on>
+        <web_service_definition/>
+        <web_service_version/>
+    </sys_ws_operation>
+</record_update>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_user_metadata">
+    <par_dashboard_user_metadata action="DELETE">
+        <background_color/>
+        <cache_expiration_time>24</cache_expiration_time>
+        <card_bg_image/>
+        <created_by_user display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</created_by_user>
+        <created_on>2026-06-18 17:00:15</created_on>
+        <dashboard display_value="SMART CAMPUS OS">36537471936903545c2033ddfaba10c9</dashboard>
+        <edit_locked/>
+        <enable_data_cache>false</enable_data_cache>
+        <include_custom_insights>true</include_custom_insights>
+        <include_insight_sentiment>false</include_insight_sentiment>
+        <include_key_contributors>true</include_key_contributors>
+        <include_kpi_signals>true</include_kpi_signals>
+        <include_predictive_target>true</include_predictive_target>
+        <include_predictive_thresholds>true</include_predictive_thresholds>
+        <include_process_mining>true</include_process_mining>
+        <include_severity>true</include_severity>
+        <include_target>true</include_target>
+        <include_thresholds>true</include_thresholds>
+        <include_trends>true</include_trends>
+        <include_widget_notification>true</include_widget_notification>
+        <last_deactivated_on/>
+        <last_updated_on>2026-06-18 18:37:52</last_updated_on>
+        <po_project_id_list>[]</po_project_id_list>
+        <refresh_information>false</refresh_information>
+        <refresh_interval>-1</refresh_interval>
+        <requested_by_user/>
+        <schedule_repetition>false</schedule_repetition>
+        <show_ai_insights_panel>false</show_ai_insights_panel>
+        <show_insights_panel>true</show_insights_panel>
+        <sys_class_name>par_dashboard_user_metadata</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 17:00:15</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1f5330b1936903545c2033ddfaba102e</sys_id>
+        <sys_mod_count>69</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name>par_dashboard_user_metadata_1f5330b1936903545c2033ddfaba102e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 18:41:42</sys_updated_on>
+        <updated_by_user display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</updated_by_user>
+        <use_custom_tab_colors>false</use_custom_tab_colors>
+        <widgets_margin>$now-global-space--sm</widgets_margin>
+    </par_dashboard_user_metadata>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</application>
+        <file_path/>
+        <instance_id>f911938e932c4b5cd9f6ddd548373c59</instance_id>
+        <instance_name>dev395416</instance_name>
+        <name>par_dashboard_user_metadata_1f5330b1936903545c2033ddfaba102e</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_user_metadata"><par_dashboard_user_metadata action="INSERT_OR_UPDATE"><background_color/><cache_expiration_time>24</cache_expiration_time><card_bg_image/><created_by_user display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</created_by_user><created_on>2026-06-18 17:00:15</created_on><dashboard display_value="SMART CAMPUS OS">36537471936903545c2033ddfaba10c9</dashboard><edit_locked/><enable_data_cache>false</enable_data_cache><include_custom_insights>true</include_custom_insights><include_insight_sentiment>false</include_insight_sentiment><include_key_contributors>true</include_key_contributors><include_kpi_signals>true</include_kpi_signals><include_predictive_target>true</include_predictive_target><include_predictive_thresholds>true</include_predictive_thresholds><include_process_mining>true</include_process_mining><include_severity>true</include_severity><include_target>true</include_target><include_thresholds>true</include_thresholds><include_trends>true</include_trends><include_widget_notification>true</include_widget_notification><last_deactivated_on/><last_updated_on>2026-06-18 18:37:52</last_updated_on><po_project_id_list>[]</po_project_id_list><refresh_information>false</refresh_information><refresh_interval>-1</refresh_interval><requested_by_user/><schedule_repetition>false</schedule_repetition><show_ai_insights_panel>false</show_ai_insights_panel><show_insights_panel>true</show_insights_panel><sys_class_name>par_dashboard_user_metadata</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-18 17:00:15</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>1f5330b1936903545c2033ddfaba102e</sys_id><sys_mod_count>69</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package><sys_policy/><sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope><sys_update_name>par_dashboard_user_metadata_1f5330b1936903545c2033ddfaba102e</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-18 18:41:42</sys_updated_on><updated_by_user display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</updated_by_user><use_custom_tab_colors>false</use_custom_tab_colors><widgets_margin>$now-global-space--sm</widgets_margin></par_dashboard_user_metadata></record_update>]]></payload>
+        <payload_hash>1743920455</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>6098403f93d503145c2033ddfaba106c</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 18:41:42</sys_created_on>
+        <sys_id>919ac5b1932d03545c2033ddfaba102e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19edc09fc6a0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 18:41:42</sys_updated_on>
+        <type>PAR Dashboard Metadata</type>
+        <update_guid>519ac5b1ed2d03540b19a85c942dec2d</update_guid>
+        <update_guid_history>519ac5b1ed2d03540b19a85c942dec2d:1743920455,180a01f1302d03547a8c35ec13f54ac8:-1817528489,980a8931722d0354d2aaffabc211350a:1145399764,25f9cdb1f12d0354f729ce1102c78848:1743920455,e0c909b1c72d035493d91f63f270339f:792189078,64c9c1fd3fe903544e789acba4925e1c:-59506857,adb985b1f52d0354e7afb030a50b4de5:1743920455,91b985b13b2d035448341463dd32eecf:1670441664,b519c1718e2d0354708bc0de13fdb0d2:812258682,bd198171752d0354089265465dc0c619:-1926759325,6df8cd31362d0354fceca6e1d52922a5:-1573456801,9df88931e12d03548678ed565b65266f:-837167344,ccc8c531642d03549f6687f54d4d46e2:-1395200896,0cc8c531e42d03549e34dcd0ca9e6add:-145850492,4bb84531e22d0354d82ddad7e333c4a9:-837167344,e6b8c531972d0354f6131f7beecf6d3c:604365360,f46889fdfde9035469b6430fd7a20c60:-399642817,346889fdd5e90354d805e821ec75255b:524410133,f95809fd94e90354f0ab9aefc08a4bdd:629067662,655809fddce903540b8594c6cbde30ae:-1260595032,684885fda5e903543c74467ace950963:-805900579,184845fd5fe9035476603371c6f6787e:-1640571334,763845fd2fe90354e04506c7a9eb4276:-1220952782,a63845fd49e90354427863c76e138b53:-1744997941,412801fd77e90354879f50300ba765ba:-1799317352,8d2801fd9be90354df4c2a3044f578b4:-1937337826,5208c9bd8fe903544469cc05bae28d94:-688215314,e9084dbd5be90354f72d48651e0a9d33:345000520,b4370d3d0ce90354a726dc5f9c0f2575:-1174352457,7837c9f9f3e90354240779b945e98c0b:815120695,24a6c5f951e90354c5a6d1a2543e629f:1721046476,ab9649f967e90354f47e390d94d4b9d6:33095496,e38645f916e90354b893c209351865e3:-1535441864,238645f970e903540de7bac5feb084de:-761087464,5b76c1f9efe903547c0d0be8711380d3:-1850899925,357681f906e90354cd759e860fe276d3:901763975,6305c5f55ae90354fe1a315139e86950:108158643,ef05c5f595e90354357390612b3fd74a:1252775061,98f409b521e903547ce8f906e1f388d3:-989590970,43d401f527e90354ca1fc0594dc7034d:1576973667,d083cdf1d6e9035425791a357c12a404:-105884771,50838df12be90354365c1369aa6284ff:-2147342980,81738df1bde90354a582f5bf7ecac635:624474590,5b630df160e90354756ca8ba7a05b789:-839156154,fc62c5714fe90354cb13ce1e8e297c01:347846225,7c628571b8e903541aaaede5820e31fc:-375251343,4a5281713ae903549e064a6351f641d5:-839156154,c3424171b9e9035470993cc089f2b2eb:201530765,a70289319ce90354f828f747da9d4392:-455182876,170289319be9035469ceffcc74a7218d:1965231233,7e020531dde9035489f23af4fed4d5fa:1181618828,cde1053168e9035453c8f1645d2879f2:-2054848101,4de10531c6e903543fa8ea4e4edc00ed:590385771,bbd105318de903544c43df3e5c4c9b57:1181618828,fed1c1313ae90354ba988d1f6f4420f6:374342326,317ff0f994a903543fe1d0d181a2debe:-1672447327,e42ef839e7a903542670a852b0a40d3c:1265812683,642ef83903a90354a8ee9e8b08a50837:1220666827,7a1ef8f9f9690354e85052f62eefafb2:1628258064,b11db8b5baa9035471205779afc0cf22:86097387,ffd5b8f56769035428f18eb147af0678:-449345517,efd5f0b554690354b581663fd375b55f:600703989,ead5fcb5556903547c66922116720608:-464696921,6c447cf11a69035426033b526f9298bb:-124617418,1c447cf1e169035450a6e7182ffb429d:-2141897416,c7343cf116690354f8b258aa0983eea3:-464696921,29e3b0f1f26903544db17967d1ea3af6:255730941,55e3b0f1306903547a1e296264e324f1:-1473986916,1ce370f1ef690354281157ef9eed49db:-464696921,9b5330b1a969035412349c0be4732767:-1017387048</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">92ba4935932d03545c2033ddfaba10b7</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 18:42:19</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_user_metadata">par_dashboard_user_metadata</sys_db_object>
+        <sys_id>33474e7476914450b055589c16c05040</sys_id>
+        <sys_metadata>1f5330b1936903545c2033ddfaba102e</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_scope_delete display_value="">537d053a82fa48fc8d4b2401442beea4</sys_scope_delete>
+        <sys_update_name>par_dashboard_user_metadata_1f5330b1936903545c2033ddfaba102e</sys_update_name>
+        <sys_update_version display_value="par_dashboard_user_metadata_1f5330b1936903545c2033ddfaba102e">919ac5b1932d03545c2033ddfaba102e</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 18:42:19</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

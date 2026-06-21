@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="reward" section_id="0daeedc493e1c3145c2033ddfaba1067" sys_domain="global" table="x_1920005_smart_0_reward" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>name</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-14 12:12:07</sys_created_on>
+            <sys_id>e30b4b5893ad47145c2033ddfaba10a0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="reward" display_value="reward" name="x_1920005_smart_0_reward" sys_domain="global" view="Default view">0daeedc493e1c3145c2033ddfaba1067</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-14 12:12:07</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>description</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-14 12:12:07</sys_created_on>
+            <sys_id>ab0b4b5893ad47145c2033ddfaba10a1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="reward" display_value="reward" name="x_1920005_smart_0_reward" sys_domain="global" view="Default view">0daeedc493e1c3145c2033ddfaba1067</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-14 12:12:07</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>eligibiity_rank</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-14 12:12:07</sys_created_on>
+            <sys_id>230b8b5893ad47145c2033ddfaba1006</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="reward" display_value="reward" name="x_1920005_smart_0_reward" sys_domain="global" view="Default view">0daeedc493e1c3145c2033ddfaba1067</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-14 12:12:07</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>status</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-14 12:12:07</sys_created_on>
+            <sys_id>af0b8b5893ad47145c2033ddfaba1006</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="reward" display_value="reward" name="x_1920005_smart_0_reward" sys_domain="global" view="Default view">0daeedc493e1c3145c2033ddfaba1067</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-14 12:12:07</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption>reward</caption>
+            <header>false</header>
+            <name>x_1920005_smart_0_reward</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-13 10:49:52</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>0daeedc493e1c3145c2033ddfaba1067</sys_id>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_name>x_1920005_smart_0_reward</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+            <sys_update_name>sys_ui_section_0daeedc493e1c3145c2033ddfaba1067</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-13 10:54:02</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</application>
+        <file_path/>
+        <instance_id>f911938e932c4b5cd9f6ddd548373c59</instance_id>
+        <instance_name>dev395416</instance_name>
+        <name>sys_ui_section_0daeedc493e1c3145c2033ddfaba1067</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="reward" section_id="0daeedc493e1c3145c2033ddfaba1067" sys_domain="global" table="x_1920005_smart_0_reward" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>name</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-14 12:12:07</sys_created_on><sys_id>e30b4b5893ad47145c2033ddfaba10a0</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="reward" display_value="reward" name="x_1920005_smart_0_reward" sys_domain="global" view="Default view">0daeedc493e1c3145c2033ddfaba1067</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-14 12:12:07</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>description</element><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-14 12:12:07</sys_created_on><sys_id>ab0b4b5893ad47145c2033ddfaba10a1</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="reward" display_value="reward" name="x_1920005_smart_0_reward" sys_domain="global" view="Default view">0daeedc493e1c3145c2033ddfaba1067</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-14 12:12:07</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>eligibiity_rank</element><position>2</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-14 12:12:07</sys_created_on><sys_id>230b8b5893ad47145c2033ddfaba1006</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="reward" display_value="reward" name="x_1920005_smart_0_reward" sys_domain="global" view="Default view">0daeedc493e1c3145c2033ddfaba1067</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-14 12:12:07</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>status</element><position>3</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-14 12:12:07</sys_created_on><sys_id>af0b8b5893ad47145c2033ddfaba1006</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="reward" display_value="reward" name="x_1920005_smart_0_reward" sys_domain="global" view="Default view">0daeedc493e1c3145c2033ddfaba1067</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-14 12:12:07</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>reward</caption><header>false</header><name>x_1920005_smart_0_reward</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-13 10:49:52</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>0daeedc493e1c3145c2033ddfaba1067</sys_id><sys_mod_count>1</sys_mod_count><sys_name>x_1920005_smart_0_reward</sys_name><sys_overrides/><sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package><sys_policy/><sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope><sys_update_name>sys_ui_section_0daeedc493e1c3145c2033ddfaba1067</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-13 10:54:02</sys_updated_on><sys_user/><title>true</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>1315633375</payload_hash>
+        <record_name>Reward </record_name>
+        <reverted_from/>
+        <source>6098403f93d503145c2033ddfaba106c</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-14 12:12:07</sys_created_on>
+        <sys_id>670b8b5893ad47145c2033ddfaba100b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ec60bdf7b0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-14 12:12:07</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>670b8b580dad4714694235ea798e930a</update_guid>
+        <update_guid_history>670b8b580dad4714694235ea798e930a:1315633375,469fe18806e1c314dfcb66f2f4f5e9be:-1937429622,c1aeedc4e0e1c3140ae392a3f7073f6c:189863430</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-20 11:51:37</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>001db1a497874a008000046c052b9000</sys_id>
+        <sys_metadata>0daeedc493e1c3145c2033ddfaba1067</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>reward</sys_name>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_parent display_value="">54aeedc493e1c3145c2033ddfaba108e</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_scope_delete display_value="">537d053a82fa48fc8d4b2401442beea4</sys_scope_delete>
+        <sys_update_name>sys_ui_section_0daeedc493e1c3145c2033ddfaba1067</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_0daeedc493e1c3145c2033ddfaba1067">670b8b5893ad47145c2033ddfaba100b</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-20 11:51:37</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

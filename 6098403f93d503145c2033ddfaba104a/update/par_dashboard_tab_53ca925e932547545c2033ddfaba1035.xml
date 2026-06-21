@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_tab">
+    <par_dashboard_tab action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <background_color>#4C83AA87</background_color>
+        <dashboard display_value="SMART CAMPUS OS">90eac5b1932d03545c2033ddfaba10e8</dashboard>
+        <name>STUDENT LEADERBOARD </name>
+        <order>3</order>
+        <sys_class_name>par_dashboard_tab</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-20 13:49:08</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>53ca925e932547545c2033ddfaba1035</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>STUDENT LEADERBOARD </sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name>par_dashboard_tab_53ca925e932547545c2033ddfaba1035</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-20 14:04:53</sys_updated_on>
+    </par_dashboard_tab>
+</record_update>

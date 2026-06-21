@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="engagement_score" label="engagement_score" language="en" table="x_1920005_smart_0_student">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>engagement_score</element>
+            <help/>
+            <hint/>
+            <label>engagement_score</label>
+            <language>en</language>
+            <name>x_1920005_smart_0_student</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-12 14:15:50</sys_created_on>
+            <sys_mod_count>12</sys_mod_count>
+            <sys_name>engagement_score</sys_name>
+            <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+            <sys_update_name>sys_documentation_x_1920005_smart_0_student_engagement_score_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-14 10:21:35</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

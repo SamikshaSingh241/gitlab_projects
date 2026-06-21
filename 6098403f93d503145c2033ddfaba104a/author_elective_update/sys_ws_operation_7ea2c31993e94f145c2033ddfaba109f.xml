@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ws_operation">
+    <sys_ws_operation action="DELETE">
+        <active>true</active>
+        <consumes/>
+        <consumes_customized>false</consumes_customized>
+        <default_operation_uri/>
+        <enforce_acl/>
+        <http_method>POST</http_method>
+        <name>Insert Library Data</name>
+        <operation_script><![CDATA[(function process(/*RESTAPIRequest*/ request, /*RESTAPIResponse*/ response) {
+
+
+	var requestBody = request.body.nextEntry();
+    var studentId = requestBody.student_id;
+    var bookTitle = requestBody.book_title;
+    
+    // Library Usage table mein data insert karne ke liye
+    var gr = new GlideRecord('x_1920005_smart_0_library_usage'); 
+    gr.initialize();
+    gr.student_id = studentId; 
+    gr.book_title = bookTitle;
+    gr.issue_date = new GlideDateTime().getDate();
+    var insertedID = gr.insert();
+    
+    var body = {};
+    if(insertedID) {
+        body.status = "Success";
+        body.message = "Library record created with ID: " + insertedID;
+        response.setBody(body);
+        response.setStatus(201);
+    } else {
+        body.status = "Failed";
+        response.setBody(body);
+        response.setStatus(500);
+    }
+
+
+})(request, response);]]></operation_script>
+        <operation_uri/>
+        <produces/>
+        <produces_customized>false</produces_customized>
+        <relative_path>/library</relative_path>
+        <request_example/>
+        <requires_acl_authorization>true</requires_acl_authorization>
+        <requires_authentication>true</requires_authentication>
+        <requires_snc_internal_role>true</requires_snc_internal_role>
+        <short_description/>
+        <support_trailing_slash>false</support_trailing_slash>
+        <sys_class_name>sys_ws_operation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 14:11:53</sys_created_on>
+        <sys_id>7ea2c31993e94f145c2033ddfaba109f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Insert Library Data</sys_name>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name>sys_ws_operation_7ea2c31993e94f145c2033ddfaba109f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 14:11:53</sys_updated_on>
+        <web_service_definition/>
+        <web_service_version/>
+    </sys_ws_operation>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</application>
+        <file_path/>
+        <instance_id>f911938e932c4b5cd9f6ddd548373c59</instance_id>
+        <instance_name>dev395416</instance_name>
+        <name>sys_ws_operation_7ea2c31993e94f145c2033ddfaba109f</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_ws_operation"&gt;&lt;sys_ws_operation action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;consumes/&gt;&lt;consumes_customized&gt;false&lt;/consumes_customized&gt;&lt;default_operation_uri/&gt;&lt;enforce_acl/&gt;&lt;http_method&gt;POST&lt;/http_method&gt;&lt;name&gt;Insert Library Data&lt;/name&gt;&lt;operation_script&gt;&lt;![CDATA[(function process(/*RESTAPIRequest*/ request, /*RESTAPIResponse*/ response) {
+
+
+	var requestBody = request.body.nextEntry();
+    var studentId = requestBody.student_id;
+    var bookTitle = requestBody.book_title;
+    
+    // Library Usage table mein data insert karne ke liye
+    var gr = new GlideRecord('x_1920005_smart_0_library_usage'); 
+    gr.initialize();
+    gr.student_id = studentId; 
+    gr.book_title = bookTitle;
+    gr.issue_date = new GlideDateTime().getDate();
+    var insertedID = gr.insert();
+    
+    var body = {};
+    if(insertedID) {
+        body.status = "Success";
+        body.message = "Library record created with ID: " + insertedID;
+        response.setBody(body);
+        response.setStatus(201);
+    } else {
+        body.status = "Failed";
+        response.setBody(body);
+        response.setStatus(500);
+    }
+
+
+})(request, response);]]&gt;&lt;/operation_script&gt;&lt;operation_uri/&gt;&lt;produces/&gt;&lt;produces_customized&gt;false&lt;/produces_customized&gt;&lt;relative_path&gt;/library&lt;/relative_path&gt;&lt;request_example/&gt;&lt;requires_acl_authorization&gt;true&lt;/requires_acl_authorization&gt;&lt;requires_authentication&gt;true&lt;/requires_authentication&gt;&lt;requires_snc_internal_role&gt;true&lt;/requires_snc_internal_role&gt;&lt;short_description/&gt;&lt;support_trailing_slash&gt;false&lt;/support_trailing_slash&gt;&lt;sys_class_name&gt;sys_ws_operation&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-17 14:11:53&lt;/sys_created_on&gt;&lt;sys_id&gt;7ea2c31993e94f145c2033ddfaba109f&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Insert Library Data&lt;/sys_name&gt;&lt;sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0"&gt;6098403f93d503145c2033ddfaba104a&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Smart Campus Gamified OS"&gt;6098403f93d503145c2033ddfaba104a&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ws_operation_7ea2c31993e94f145c2033ddfaba109f&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-17 14:11:53&lt;/sys_updated_on&gt;&lt;web_service_definition/&gt;&lt;web_service_version/&gt;&lt;/sys_ws_operation&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-1592398043</payload_hash>
+        <record_name>Insert Library Data</record_name>
+        <reverted_from/>
+        <source>6098403f93d503145c2033ddfaba106c</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 14:11:53</sys_created_on>
+        <sys_id>9b33475993e94f145c2033ddfaba1082</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ed5ec99710000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 14:11:53</sys_updated_on>
+        <type>Scripted REST Resource</type>
+        <update_guid>4b334759dde94f14b9aad227df1a2481</update_guid>
+        <update_guid_history>4b334759dde94f14b9aad227df1a2481:-1592398043</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 14:12:40</sys_created_on>
+        <sys_db_object display_value="" name="sys_ws_operation">sys_ws_operation</sys_db_object>
+        <sys_id>1f0e9b679367424489f47433d16bda84</sys_id>
+        <sys_metadata>7ea2c31993e94f145c2033ddfaba109f</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Insert Library Data</sys_name>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_scope_delete display_value="">537d053a82fa48fc8d4b2401442beea4</sys_scope_delete>
+        <sys_update_name>sys_ws_operation_7ea2c31993e94f145c2033ddfaba109f</sys_update_name>
+        <sys_update_version display_value="sys_ws_operation_7ea2c31993e94f145c2033ddfaba109f">9b33475993e94f145c2033ddfaba1082</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 14:12:40</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

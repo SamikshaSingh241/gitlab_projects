@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="ba17f6dd93694f145c2033ddfaba10ab" label="Wearable data" max_length="40" name="x_1920005_smart_0_wearable_data" type="collection">
+        <element label="steps" max_length="40" name="steps" type="integer"/>
+        <element label="Date" max_length="40" name="date" type="string"/>
+        <element label="heart rate" max_length="40" name="heart_rate" type="integer"/>
+        <element label="Student_id" max_length="40" name="student_id" type="string"/>
+    </element>
+</database>

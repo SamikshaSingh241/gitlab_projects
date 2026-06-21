@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="fc225dfb931143145c2033ddfaba10aa" label="student" max_length="40" name="x_1920005_smart_0_student" type="collection">
+        <element choice="1" label="class" mandatory="true" max_length="40" name="class" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="CLASS B" sequence="1" value="class_b"/>
+                <element inactive_on_update="false" label="CLASS A" sequence="0" value="class_a"/>
+                <element inactive_on_update="false" label="CLASS C" sequence="2" value="class_c"/>
+            </choice>
+        </element>
+        <element choice="3" default="pending" label="admission status" max_length="40" name="admission_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Pending" sequence="1" value="pending"/>
+                <element inactive_on_update="false" label="Approved" sequence="0" value="approved"/>
+                <element inactive_on_update="false" label="Rejected" sequence="2" value="rejected"/>
+                <element inactive_on_update="false" label="Requested" sequence="3" value="Requested"/>
+            </choice>
+        </element>
+        <element choice="3" label="Department" mandatory="true" max_length="40" name="department" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Commerce" sequence="1" value="commerce"/>
+                <element inactive_on_update="false" label="Computer Science" sequence="0" value="computer_science"/>
+                <element inactive_on_update="false" label="Civil" sequence="5" value="civil"/>
+                <element inactive_on_update="false" label="Mechanical" sequence="3" value="mechanical"/>
+                <element inactive_on_update="false" label="Electrical" sequence="4" value="electrical"/>
+                <element inactive_on_update="false" label="Arts" sequence="2" value="arts"/>
+                <element inactive_on_update="false" label="Management" sequence="6" value="management"/>
+            </choice>
+        </element>
+        <element label="Email" mandatory="true" max_length="40" name="email" type="string"/>
+        <element choice="1" label="course" mandatory="true" max_length="40" name="course" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="M.Tech" sequence="3" value="m_tech"/>
+                <element inactive_on_update="false" label="B.A" sequence="5" value="b_a"/>
+                <element inactive_on_update="false" label="Diploma" sequence="4" value="diploma"/>
+                <element inactive_on_update="false" label="B.com" sequence="2" value="b_com"/>
+                <element inactive_on_update="false" label="MBA" sequence="1" value="mba"/>
+                <element inactive_on_update="false" label="B.Tech" sequence="0" value="b_tech"/>
+            </choice>
+        </element>
+        <element display="true" label="student name" mandatory="true" max_length="100" name="student_name" type="string"/>
+        <element default="0" label="engagement_score" max_length="40" name="engagement_score" type="integer"/>
+        <element label="faculty_advisor" max_length="32" name="faculty_advisor" reference="sys_user" type="reference"/>
+        <element label="roll no" max_length="20" name="roll_no" type="string"/>
+        <element label="hostel" max_length="40" name="hostel" type="string"/>
+        <element label="user_ref" max_length="32" name="user_ref" reference="sys_user" type="reference"/>
+        <index name="index">
+            <element name="faculty_advisor"/>
+        </index>
+        <index name="index2">
+            <element name="user_ref"/>
+        </index>
+    </element>
+</database>

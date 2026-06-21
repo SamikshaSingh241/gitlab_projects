@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="DELETE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>course</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Department and course mapping</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+    var courseField = 'course';
+
+    if (newValue === '') {
+        g_form.clearOptions(courseField);
+        g_form.addOption(courseField, '', '-- Select Course --');
+        g_form.setValue(courseField, '');
+        return;
+    }
+
+    var courseChoices = {
+        'Computer Science': ['B.Tech (CS)', 'M.Tech (CS)', 'Diploma (CS)'],
+        'Mechanical': ['B.Tech (ME)', 'M.Tech (ME)', 'Diploma (ME)'],
+        'Electrical': ['B.Tech (EE)', 'M.Tech (EE)', 'Diploma (EE)'],
+        'Civil': ['B.Tech (CE)', 'M.Tech (CE)', 'Diploma (CE)'],
+        'Commerce': ['B.Com', 'M.Com'],
+        'Arts': ['B.A', 'M.A'],
+        'Management': ['BBA', 'MBA']
+    };
+
+    var deptCourses = courseChoices[newValue];
+    if (!deptCourses) {
+        return;
+    }
+
+    g_form.clearOptions(courseField);
+    g_form.addOption(courseField, '', '-- Select Course --');
+
+    for (var i = 0; i < deptCourses.length; i++) {
+        g_form.addOption(courseField, deptCourses[i], deptCourses[i]);
+    }
+
+    if (!isLoading) {
+        g_form.setValue(courseField, '');
+    }
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 12:59:12</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a8bbce4c93a5c3145c2033ddfaba10ed</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>Department and course mapping</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name>sys_script_client_a8bbce4c93a5c3145c2033ddfaba10ed</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 13:29:28</sys_updated_on>
+        <table>x_1920005_smart_0_student</table>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</application>
+        <file_path/>
+        <instance_id>f911938e932c4b5cd9f6ddd548373c59</instance_id>
+        <instance_name>dev395416</instance_name>
+        <name>sys_script_client_a8bbce4c93a5c3145c2033ddfaba10ed</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;course&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Department and course mapping&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+    var courseField = 'course';
+
+    if (newValue === '') {
+        g_form.clearOptions(courseField);
+        g_form.addOption(courseField, '', '-- Select Course --');
+        g_form.setValue(courseField, '');
+        return;
+    }
+
+    var courseChoices = {
+        'Computer Science': ['B.Tech (CS)', 'M.Tech (CS)', 'Diploma (CS)'],
+        'Mechanical': ['B.Tech (ME)', 'M.Tech (ME)', 'Diploma (ME)'],
+        'Electrical': ['B.Tech (EE)', 'M.Tech (EE)', 'Diploma (EE)'],
+        'Civil': ['B.Tech (CE)', 'M.Tech (CE)', 'Diploma (CE)'],
+        'Commerce': ['B.Com', 'M.Com'],
+        'Arts': ['B.A', 'M.A'],
+        'Management': ['BBA', 'MBA']
+    };
+
+    var deptCourses = courseChoices[newValue];
+    if (!deptCourses) {
+        return;
+    }
+
+    g_form.clearOptions(courseField);
+    g_form.addOption(courseField, '', '-- Select Course --');
+
+    for (var i = 0; i &lt; deptCourses.length; i++) {
+        g_form.addOption(courseField, deptCourses[i], deptCourses[i]);
+    }
+
+    if (!isLoading) {
+        g_form.setValue(courseField, '');
+    }
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-13 12:59:12&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;a8bbce4c93a5c3145c2033ddfaba10ed&lt;/sys_id&gt;&lt;sys_mod_count&gt;4&lt;/sys_mod_count&gt;&lt;sys_name&gt;Department and course mapping&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0"&gt;6098403f93d503145c2033ddfaba104a&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Smart Campus Gamified OS"&gt;6098403f93d503145c2033ddfaba104a&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_a8bbce4c93a5c3145c2033ddfaba10ed&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-13 13:29:28&lt;/sys_updated_on&gt;&lt;table&gt;x_1920005_smart_0_student&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;10&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>1807362985</payload_hash>
+        <record_name>Department and course mapping</record_name>
+        <reverted_from/>
+        <source>6098403f93d503145c2033ddfaba106c</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 13:29:28</sys_created_on>
+        <sys_id>4b235a049329c3145c2033ddfaba10f1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ec12c565b0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 13:29:28</sys_updated_on>
+        <type>Client Script</type>
+        <update_guid>0b235a045729c3145712591644b333f0</update_guid>
+        <update_guid_history>0b235a045729c3145712591644b333f0:1807362985,7892928c08e5c31413b42a037131bffa:-1016673966,827292c0f729c3140d7b77efabe899b7:-830375667,0aff020c2ae5c314cfc5b18fec76bdbb:1302680207,bb3c4644b7e5c3143ace8ca4538173ca:1928876234</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 13:43:47</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_client">sys_script_client</sys_db_object>
+        <sys_id>245e9315d566451b894f8a41784a8141</sys_id>
+        <sys_metadata>a8bbce4c93a5c3145c2033ddfaba10ed</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Department and course mapping</sys_name>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_parent display_value="Smart 0 Student">fc225dfb931143145c2033ddfaba10aa</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_scope_delete display_value="">537d053a82fa48fc8d4b2401442beea4</sys_scope_delete>
+        <sys_update_name>sys_script_client_a8bbce4c93a5c3145c2033ddfaba10ed</sys_update_name>
+        <sys_update_version display_value="sys_script_client_a8bbce4c93a5c3145c2033ddfaba10ed">4b235a049329c3145c2033ddfaba10f1</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 13:43:47</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

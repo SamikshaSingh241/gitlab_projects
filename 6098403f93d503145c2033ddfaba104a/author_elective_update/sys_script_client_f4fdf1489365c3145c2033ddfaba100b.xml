@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="DELETE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>admission_status</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Toggle Advisor and Roll No on Approva</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+    if (isLoading || newValue === '') {
+        return;
+    }
+    var rollNoField = 'roll_no';
+    var advisorField = 'faculty_advisor';
+    if (newValue === 'Approved') {
+        g_form.setReadOnly(rollNoField, true);
+        g_form.setVisible(advisorField, true);
+    } else {
+        g_form.setReadOnly(rollNoField, false);
+        g_form.setVisible(advisorField, false);
+    }
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 11:57:44</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>f4fdf1489365c3145c2033ddfaba100b</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>Toggle Advisor and Roll No on Approva</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name>sys_script_client_f4fdf1489365c3145c2033ddfaba100b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 14:20:07</sys_updated_on>
+        <table>x_1920005_smart_0_student</table>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</application>
+        <file_path/>
+        <instance_id>f911938e932c4b5cd9f6ddd548373c59</instance_id>
+        <instance_name>dev395416</instance_name>
+        <name>sys_script_client_f4fdf1489365c3145c2033ddfaba100b</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;admission_status&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Toggle Advisor and Roll No on Approva&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+    if (isLoading || newValue === '') {
+        return;
+    }
+    var rollNoField = 'roll_no';
+    var advisorField = 'faculty_advisor';
+    if (newValue === 'Approved') {
+        g_form.setReadOnly(rollNoField, true);
+        g_form.setVisible(advisorField, true);
+    } else {
+        g_form.setReadOnly(rollNoField, false);
+        g_form.setVisible(advisorField, false);
+    }
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-13 11:57:44&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;f4fdf1489365c3145c2033ddfaba100b&lt;/sys_id&gt;&lt;sys_mod_count&gt;5&lt;/sys_mod_count&gt;&lt;sys_name&gt;Toggle Advisor and Roll No on Approva&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0"&gt;6098403f93d503145c2033ddfaba104a&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Smart Campus Gamified OS"&gt;6098403f93d503145c2033ddfaba104a&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_f4fdf1489365c3145c2033ddfaba100b&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-13 14:20:07&lt;/sys_updated_on&gt;&lt;table&gt;x_1920005_smart_0_student&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;10&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>2076219958</payload_hash>
+        <record_name>Toggle Advisor and Roll No on Approva</record_name>
+        <reverted_from/>
+        <source>6098403f93d503145c2033ddfaba106c</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 14:20:07</sys_created_on>
+        <sys_id>f0ce564c9369c3145c2033ddfaba1057</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ec15ab3280000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 14:20:07</sys_updated_on>
+        <type>Client Script</type>
+        <update_guid>b0ce564c7b69c314e301ce2bd8e14e56</update_guid>
+        <update_guid_history>b0ce564c7b69c314e301ce2bd8e14e56:2076219958,a6bed6c89369c314eb0e201d42ab6816:958008005,724d9248e069c314e0dbe278f8fe625a:908429077,29ac52483c69c314697dc0a5ee8260fd:1780856509,a9a21a00aa29c3144585ee628db64931:-717068240,d32e3d84f565c3142617613f28d9209b:981081693</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 14:24:14</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_client">sys_script_client</sys_db_object>
+        <sys_id>24a9fe4b3b374c54a3748b28f889ab44</sys_id>
+        <sys_metadata>f4fdf1489365c3145c2033ddfaba100b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Toggle Advisor and Roll No on Approva</sys_name>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_parent display_value="Smart 0 Student">fc225dfb931143145c2033ddfaba10aa</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_scope_delete display_value="">537d053a82fa48fc8d4b2401442beea4</sys_scope_delete>
+        <sys_update_name>sys_script_client_f4fdf1489365c3145c2033ddfaba100b</sys_update_name>
+        <sys_update_version display_value="sys_script_client_f4fdf1489365c3145c2033ddfaba100b">f0ce564c9369c3145c2033ddfaba1057</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 14:24:14</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

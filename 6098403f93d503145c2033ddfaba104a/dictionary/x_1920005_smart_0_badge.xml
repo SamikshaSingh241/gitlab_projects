@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="e286e98493a1c3145c2033ddfaba1050" label="Badge" max_length="40" name="x_1920005_smart_0_badge" type="collection">
+        <element label="criteria" max_length="225" name="criteria" type="string"/>
+        <element label="icon" max_length="40" name="icon" type="icon"/>
+        <element label="name" max_length="40" name="name" type="string"/>
+        <element label="badge_type" max_length="40" name="badge_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Responible" sequence="1" value="responible"/>
+                <element inactive_on_update="false" label="Orientation" sequence="0" value="orientation"/>
+                <element inactive_on_update="false" label="Fast Track" sequence="2" value="fast_track"/>
+            </choice>
+        </element>
+        <element label="description" max_length="225" name="description" type="string"/>
+    </element>
+</database>

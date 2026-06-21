@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ws_definition">
+    <sys_ws_definition action="DELETE">
+        <active>true</active>
+        <base_uri>/api/x_1920005_smart_0/library_data</base_uri>
+        <consumes>application/json,application/xml,text/xml</consumes>
+        <consumes_customized>false</consumes_customized>
+        <default_version>No active default version</default_version>
+        <doc_link/>
+        <enforce_acl>e64247d593e94f145c2033ddfaba108e</enforce_acl>
+        <is_versioned>false</is_versioned>
+        <name>Library_data</name>
+        <namespace>x_1920005_smart_0</namespace>
+        <produces>application/json,application/xml,text/xml</produces>
+        <produces_customized>false</produces_customized>
+        <service_id>library_data</service_id>
+        <short_description/>
+        <sys_class_name>sys_ws_definition</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 14:09:12</sys_created_on>
+        <sys_id>8822cbd193e94f145c2033ddfaba103a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Library_data</sys_name>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name>sys_ws_definition_8822cbd193e94f145c2033ddfaba103a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 14:09:12</sys_updated_on>
+    </sys_ws_definition>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</application>
+        <file_path/>
+        <instance_id>f911938e932c4b5cd9f6ddd548373c59</instance_id>
+        <instance_name>dev395416</instance_name>
+        <name>sys_ws_definition_8822cbd193e94f145c2033ddfaba103a</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ws_definition"><sys_ws_definition action="INSERT_OR_UPDATE"><active>true</active><base_uri>/api/x_1920005_smart_0/library_data</base_uri><consumes>application/json,application/xml,text/xml</consumes><consumes_customized>false</consumes_customized><default_version>No active default version</default_version><doc_link/><enforce_acl>e64247d593e94f145c2033ddfaba108e</enforce_acl><is_versioned>false</is_versioned><name>Library_data</name><namespace>x_1920005_smart_0</namespace><produces>application/json,application/xml,text/xml</produces><produces_customized>false</produces_customized><service_id>library_data</service_id><short_description/><sys_class_name>sys_ws_definition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-17 14:09:12</sys_created_on><sys_id>8822cbd193e94f145c2033ddfaba103a</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Library_data</sys_name><sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package><sys_policy/><sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope><sys_update_name>sys_ws_definition_8822cbd193e94f145c2033ddfaba103a</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-17 14:09:12</sys_updated_on></sys_ws_definition></record_update>]]></payload>
+        <payload_hash>-2083955424</payload_hash>
+        <record_name>Library_data</record_name>
+        <reverted_from/>
+        <source>6098403f93d503145c2033ddfaba106c</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 14:09:12</sys_created_on>
+        <sys_id>7392cfd593e94f145c2033ddfaba10e4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ed5ea245a0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 14:09:12</sys_updated_on>
+        <type>Scripted REST API</type>
+        <update_guid>3392cfd580e94f148669bbd127feede3</update_guid>
+        <update_guid_history>3392cfd580e94f148669bbd127feede3:-2083955424</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 14:13:01</sys_created_on>
+        <sys_db_object display_value="" name="sys_ws_definition">sys_ws_definition</sys_db_object>
+        <sys_id>0def738395f64d70951ac789719ec040</sys_id>
+        <sys_metadata>8822cbd193e94f145c2033ddfaba103a</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Library_data</sys_name>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_scope_delete display_value="">537d053a82fa48fc8d4b2401442beea4</sys_scope_delete>
+        <sys_update_name>sys_ws_definition_8822cbd193e94f145c2033ddfaba103a</sys_update_name>
+        <sys_update_version display_value="sys_ws_definition_8822cbd193e94f145c2033ddfaba103a">7392cfd593e94f145c2033ddfaba10e4</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 14:13:01</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list action="DELETE" parent="" relationship="" sys_domain="global" table="x_1920005_smart_0_student" version="2" view="RPT9f6ba471932903545c2033ddfaba1080">
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>student_name</element>
+            <list_id display_value="x_1920005_smart_0_student" element="NULL" name="x_1920005_smart_0_student" parent="NULL" relationship="NULL" sys_domain="global" view="eb6be471932903545c2033ddfaba10f6">676be471932903545c2033ddfaba10f8</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>0</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-18 16:25:36</sys_created_on>
+            <sys_id>a36be471932903545c2033ddfaba10f9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-18 16:25:36</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>admission_status</element>
+            <list_id display_value="x_1920005_smart_0_student" element="NULL" name="x_1920005_smart_0_student" parent="NULL" relationship="NULL" sys_domain="global" view="eb6be471932903545c2033ddfaba10f6">676be471932903545c2033ddfaba10f8</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>1</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-18 16:25:36</sys_created_on>
+            <sys_id>2b6be471932903545c2033ddfaba10f9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-18 16:25:36</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>department</element>
+            <list_id display_value="x_1920005_smart_0_student" element="NULL" name="x_1920005_smart_0_student" parent="NULL" relationship="NULL" sys_domain="global" view="eb6be471932903545c2033ddfaba10f6">676be471932903545c2033ddfaba10f8</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>2</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-18 16:25:36</sys_created_on>
+            <sys_id>af6be471932903545c2033ddfaba10f9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-18 16:25:36</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>course</element>
+            <list_id display_value="x_1920005_smart_0_student" element="NULL" name="x_1920005_smart_0_student" parent="NULL" relationship="NULL" sys_domain="global" view="eb6be471932903545c2033ddfaba10f6">676be471932903545c2033ddfaba10f8</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>3</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-18 16:25:36</sys_created_on>
+            <sys_id>276be471932903545c2033ddfaba10fa</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-18 16:25:36</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>sys_created_on</element>
+            <list_id display_value="x_1920005_smart_0_student" element="NULL" name="x_1920005_smart_0_student" parent="NULL" relationship="NULL" sys_domain="global" view="eb6be471932903545c2033ddfaba10f6">676be471932903545c2033ddfaba10f8</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>4</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-18 16:25:36</sys_created_on>
+            <sys_id>ab6be471932903545c2033ddfaba10fa</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-18 16:25:36</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>sys_created_by</element>
+            <list_id display_value="x_1920005_smart_0_student" element="NULL" name="x_1920005_smart_0_student" parent="NULL" relationship="NULL" sys_domain="global" view="eb6be471932903545c2033ddfaba10f6">676be471932903545c2033ddfaba10f8</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>5</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-18 16:25:36</sys_created_on>
+            <sys_id>236be471932903545c2033ddfaba10fb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-18 16:25:36</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>sys_updated_on</element>
+            <list_id display_value="x_1920005_smart_0_student" element="NULL" name="x_1920005_smart_0_student" parent="NULL" relationship="NULL" sys_domain="global" view="eb6be471932903545c2033ddfaba10f6">676be471932903545c2033ddfaba10f8</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>6</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-18 16:25:36</sys_created_on>
+            <sys_id>a76be471932903545c2033ddfaba10fb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-18 16:25:36</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>sys_updated_by</element>
+            <list_id display_value="x_1920005_smart_0_student" element="NULL" name="x_1920005_smart_0_student" parent="NULL" relationship="NULL" sys_domain="global" view="eb6be471932903545c2033ddfaba10f6">676be471932903545c2033ddfaba10f8</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>7</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-18 16:25:36</sys_created_on>
+            <sys_id>2f6be471932903545c2033ddfaba10fb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-18 16:25:36</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>x_1920005_smart_0_student</name>
+            <parent/>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-18 16:25:36</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>676be471932903545c2033ddfaba10f8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1920005_smart_0_student</sys_name>
+            <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+            <sys_update_name>sys_ui_list_x_1920005_smart_0_student_RPT9f6ba471932903545c2033ddfaba1080</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-18 16:25:36</sys_updated_on>
+            <sys_user/>
+            <view display_value="Rpt9f6ba471932903545c2033ddfaba1080" name="RPT9f6ba471932903545c2033ddfaba1080">eb6be471932903545c2033ddfaba10f6</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</application>
+        <file_path/>
+        <instance_id>f911938e932c4b5cd9f6ddd548373c59</instance_id>
+        <instance_name>dev395416</instance_name>
+        <name>sys_ui_list_x_1920005_smart_0_student_RPT9f6ba471932903545c2033ddfaba1080</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_list parent="" relationship="" sys_domain="global" table="x_1920005_smart_0_student" version="2" view="RPT9f6ba471932903545c2033ddfaba1080"><sys_ui_list_element action="INSERT_OR_UPDATE"><average_value>false</average_value><element>student_name</element><list_id display_value="x_1920005_smart_0_student" element="NULL" name="x_1920005_smart_0_student" parent="NULL" relationship="NULL" sys_domain="global" view="eb6be471932903545c2033ddfaba10f6">676be471932903545c2033ddfaba10f8</list_id><max_value>false</max_value><min_value>false</min_value><position>0</position><sum>false</sum><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-18 16:25:36</sys_created_on><sys_id>a36be471932903545c2033ddfaba10f9</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-18 16:25:36</sys_updated_on></sys_ui_list_element><sys_ui_list_element action="INSERT_OR_UPDATE"><average_value>false</average_value><element>admission_status</element><list_id display_value="x_1920005_smart_0_student" element="NULL" name="x_1920005_smart_0_student" parent="NULL" relationship="NULL" sys_domain="global" view="eb6be471932903545c2033ddfaba10f6">676be471932903545c2033ddfaba10f8</list_id><max_value>false</max_value><min_value>false</min_value><position>1</position><sum>false</sum><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-18 16:25:36</sys_created_on><sys_id>2b6be471932903545c2033ddfaba10f9</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-18 16:25:36</sys_updated_on></sys_ui_list_element><sys_ui_list_element action="INSERT_OR_UPDATE"><average_value>false</average_value><element>department</element><list_id display_value="x_1920005_smart_0_student" element="NULL" name="x_1920005_smart_0_student" parent="NULL" relationship="NULL" sys_domain="global" view="eb6be471932903545c2033ddfaba10f6">676be471932903545c2033ddfaba10f8</list_id><max_value>false</max_value><min_value>false</min_value><position>2</position><sum>false</sum><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-18 16:25:36</sys_created_on><sys_id>af6be471932903545c2033ddfaba10f9</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-18 16:25:36</sys_updated_on></sys_ui_list_element><sys_ui_list_element action="INSERT_OR_UPDATE"><average_value>false</average_value><element>course</element><list_id display_value="x_1920005_smart_0_student" element="NULL" name="x_1920005_smart_0_student" parent="NULL" relationship="NULL" sys_domain="global" view="eb6be471932903545c2033ddfaba10f6">676be471932903545c2033ddfaba10f8</list_id><max_value>false</max_value><min_value>false</min_value><position>3</position><sum>false</sum><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-18 16:25:36</sys_created_on><sys_id>276be471932903545c2033ddfaba10fa</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-18 16:25:36</sys_updated_on></sys_ui_list_element><sys_ui_list_element action="INSERT_OR_UPDATE"><average_value>false</average_value><element>sys_created_on</element><list_id display_value="x_1920005_smart_0_student" element="NULL" name="x_1920005_smart_0_student" parent="NULL" relationship="NULL" sys_domain="global" view="eb6be471932903545c2033ddfaba10f6">676be471932903545c2033ddfaba10f8</list_id><max_value>false</max_value><min_value>false</min_value><position>4</position><sum>false</sum><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-18 16:25:36</sys_created_on><sys_id>ab6be471932903545c2033ddfaba10fa</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-18 16:25:36</sys_updated_on></sys_ui_list_element><sys_ui_list_element action="INSERT_OR_UPDATE"><average_value>false</average_value><element>sys_created_by</element><list_id display_value="x_1920005_smart_0_student" element="NULL" name="x_1920005_smart_0_student" parent="NULL" relationship="NULL" sys_domain="global" view="eb6be471932903545c2033ddfaba10f6">676be471932903545c2033ddfaba10f8</list_id><max_value>false</max_value><min_value>false</min_value><position>5</position><sum>false</sum><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-18 16:25:36</sys_created_on><sys_id>236be471932903545c2033ddfaba10fb</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-18 16:25:36</sys_updated_on></sys_ui_list_element><sys_ui_list_element action="INSERT_OR_UPDATE"><average_value>false</average_value><element>sys_updated_on</element><list_id display_value="x_1920005_smart_0_student" element="NULL" name="x_1920005_smart_0_student" parent="NULL" relationship="NULL" sys_domain="global" view="eb6be471932903545c2033ddfaba10f6">676be471932903545c2033ddfaba10f8</list_id><max_value>false</max_value><min_value>false</min_value><position>6</position><sum>false</sum><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-18 16:25:36</sys_created_on><sys_id>a76be471932903545c2033ddfaba10fb</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-18 16:25:36</sys_updated_on></sys_ui_list_element><sys_ui_list_element action="INSERT_OR_UPDATE"><average_value>false</average_value><element>sys_updated_by</element><list_id display_value="x_1920005_smart_0_student" element="NULL" name="x_1920005_smart_0_student" parent="NULL" relationship="NULL" sys_domain="global" view="eb6be471932903545c2033ddfaba10f6">676be471932903545c2033ddfaba10f8</list_id><max_value>false</max_value><min_value>false</min_value><position>7</position><sum>false</sum><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-18 16:25:36</sys_created_on><sys_id>2f6be471932903545c2033ddfaba10fb</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-18 16:25:36</sys_updated_on></sys_ui_list_element><sys_ui_list action="INSERT_OR_UPDATE"><average_value>false</average_value><element/><max_value>false</max_value><min_value>false</min_value><name>x_1920005_smart_0_student</name><parent/><position/><relationship/><sum>false</sum><sys_class_name>sys_ui_list</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-18 16:25:36</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>676be471932903545c2033ddfaba10f8</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1920005_smart_0_student</sys_name><sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package><sys_policy/><sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope><sys_update_name>sys_ui_list_x_1920005_smart_0_student_RPT9f6ba471932903545c2033ddfaba1080</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-18 16:25:36</sys_updated_on><sys_user/><view display_value="Rpt9f6ba471932903545c2033ddfaba1080" name="RPT9f6ba471932903545c2033ddfaba1080">eb6be471932903545c2033ddfaba10f6</view><view_name/></sys_ui_list></sys_ui_list></record_update>]]></payload>
+        <payload_hash>-2091558158</payload_hash>
+        <record_name>student</record_name>
+        <reverted_from/>
+        <source>6098403f93d503145c2033ddfaba106c</source>
+        <source_table>sys_update_set</source_table>
+        <state>current</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 16:25:36</sys_created_on>
+        <sys_id>2b6b2871932903545c2033ddfaba1018</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19edb8d615b0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 16:25:36</sys_updated_on>
+        <type>List Layout</type>
+        <update_guid>eb6b287158290354dc665a75a6e32017</update_guid>
+        <update_guid_history>eb6b287158290354dc665a75a6e32017:-2091558158</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 16:29:33</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_list">sys_ui_list</sys_db_object>
+        <sys_id>1d143622e54c46b883e47632ab159f10</sys_id>
+        <sys_metadata>676be471932903545c2033ddfaba10f8</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1920005_smart_0_student</sys_name>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_parent display_value="Smart 0 Student">fc225dfb931143145c2033ddfaba10aa</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_scope_delete display_value="">537d053a82fa48fc8d4b2401442beea4</sys_scope_delete>
+        <sys_update_name>sys_ui_list_x_1920005_smart_0_student_RPT9f6ba471932903545c2033ddfaba1080</sys_update_name>
+        <sys_update_version display_value="sys_ui_list_x_1920005_smart_0_student_RPT9f6ba471932903545c2033ddfaba1080">2b6b2871932903545c2033ddfaba1018</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 16:29:33</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

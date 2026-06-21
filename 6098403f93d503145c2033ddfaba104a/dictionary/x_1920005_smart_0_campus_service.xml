@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="c1f2fd809325c3145c2033ddfaba101f" label="Campus_service" max_length="40" name="x_1920005_smart_0_campus_service" type="collection">
+        <element label="owner" max_length="32" name="owner" reference="sys_user" type="reference"/>
+        <element default="connected" label="integration_status" max_length="40" name="integration_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Connected" sequence="1" value="connected"/>
+                <element inactive_on_update="false" label="Offline" sequence="0" value="offline"/>
+                <element inactive_on_update="false" label="Mocked" sequence="2" value="mocked"/>
+            </choice>
+        </element>
+        <element label="service_code" max_length="20" name="service_code" type="string"/>
+        <element label="last_sync" max_length="40" name="last_sync" type="glide_date_time"/>
+        <element label="service_type" mandatory="true" max_length="40" name="service_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Cafeteria" sequence="0" value="cafeteria"/>
+                <element inactive_on_update="false" label="Hostel" sequence="2" value="hostel"/>
+                <element inactive_on_update="false" label="Events" sequence="3" value="events"/>
+                <element inactive_on_update="false" label="Library" sequence="1" value="library"/>
+            </choice>
+        </element>
+        <element label="service_name" mandatory="true" max_length="40" name="service_name" type="string"/>
+        <index name="index">
+            <element name="owner"/>
+        </index>
+    </element>
+</database>

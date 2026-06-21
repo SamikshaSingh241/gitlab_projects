@@ -1,0 +1,1258 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=189149000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Automate leave request flow.</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>leave_request_approval_flow</internal_name>
+        <label_cache>[{"name":"{{static.a8f98bb0eb32010045e1a5115206fe3a}}","label":"Abraham Lincoln","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"cf02d92c-793a-4e33-bbbe-1674082a3499":["approval_conditions"]}},{"name":"Created or Updated_1.current","label":"Trigger - Record Created or Updated➛leave request Record","reference":"x_1920005_smart_0_leave_request","reference_display":"leave request","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"c533eae8-8d95-4b43-b148-18bb8da9c102":["record"],"4815c60e-dfe4-4242-8bc5-c02511c92403":["record"],"b4fd8143-aed1-4cbe-bff7-bb84ace355bd":["record"],"1c49d71a-b505-43df-9d44-5cbeebbdbdc1":["record"],"ec1b2a08-6a96-45ce-8e35-067664555dd4":["record"],"91cdb85d-90c4-4fed-a89c-587430025fe7":["record"],"cf02d92c-793a-4e33-bbbe-1674082a3499":["record"]},"attributes":{"":""}},{"name":"Created or Updated_1.current.emai0.email","label":"Trigger - Record Created or Updated➛leave request Record➛email (emai0)➛Email","reference":"","reference_display":"Email","type":"string","base_type":"string","parent_table_name":"x_1920005_smart_0_student","column_name":"email","choices":[{"order":0.0}],"usedInstances":{"4815c60e-dfe4-4242-8bc5-c02511c92403":["ah_to"],"fc270f67-6777-4f08-ac73-da13e67a37e6":["ah_to"]}},{"name":"{{static.62826bf03710200044e0bfc8bcbe5df1}}","label":"Abel Tuter","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"cf02d92c-793a-4e33-bbbe-1674082a3499":["approval_conditions"]}},{"name":"Created or Updated_1.current.studen0","label":"Trigger - Record Created or Updated➛leave request Record➛student (studen0)","reference":"x_1920005_smart_0_student","reference_display":"student","type":"reference","base_type":"reference","parent_table_name":"x_1920005_smart_0_leave_request","column_name":"studen0","choices":[{"order":0.0}],"usedInstances":{"4815c60e-dfe4-4242-8bc5-c02511c92403":["ah_to"]}},{"name":"Created or Updated_1.current.studen1","label":"Trigger - Record Created or Updated➛leave request Record➛student (studen1)","reference":"x_1920005_smart_0_student","reference_display":"student","type":"reference","base_type":"reference","parent_table_name":"x_1920005_smart_0_leave_request","column_name":"studen1","choices":[{"order":0.0}],"usedInstances":{"4815c60e-dfe4-4242-8bc5-c02511c92403":["ah_to"]}},{"name":"Created or Updated_1.current.studen0.student_name","label":"Trigger - Record Created or Updated➛leave request Record➛student (studen0)➛student name","reference":"","reference_display":"student name","type":"string","base_type":"string","parent_table_name":"x_1920005_smart_0_student","column_name":"student_name","choices":[{"order":0.0}],"usedInstances":{"fc270f67-6777-4f08-ac73-da13e67a37e6":["ah_to"]}},{"name":"cf02d92c-793a-4e33-bbbe-1674082a3499.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created or Updated_1.current.student.student_name","label":"Trigger - Record Created or Updated➛leave request Record➛student (student)➛student name","reference":"","reference_display":"student name","type":"string","base_type":"string","parent_table_name":"x_1920005_smart_0_student","column_name":"student_name","choices":[{"order":0.0}],"usedInstances":{"fc270f67-6777-4f08-ac73-da13e67a37e6":["ah_to"]}}]</label_cache>
+        <master_snapshot>ee01be9193694f145c2033ddfaba10a5</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Leave Request Approval Flow.</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>522136d193694f145c2033ddfaba10cb</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 08:20:22</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>6e9fdfa493210b145c2033ddfaba10ab</sys_id>
+        <sys_mod_count>71</sys_mod_count>
+        <sys_name>Leave Request Approval Flow.</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name>sys_hub_flow_6e9fdfa493210b145c2033ddfaba10ab</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:55</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>b62176d193694f145c2033ddfaba1069</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=6e9fdfa493210b145c2033ddfaba10ab"/>
+    <sys_variable_value action="delete_multiple" query="document_key=6e9fdfa493210b145c2033ddfaba10ab"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_1920005_smart_0_leave_request">approval=requested<item display_value="Requested" endquery="false" field="approval" goto="false" newquery="false" operator="=" or="false" value="requested"/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>true</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 12:52:55</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>522136d193694f145c2033ddfaba10cb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:55</sys_updated_on>
+        <table>x_1920005_smart_0_leave_request</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>6e9fdfa493210b145c2033ddfaba10ab</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 12:52:55</sys_created_on>
+        <sys_id>5e2136d193694f145c2033ddfaba10cb</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:55</sys_updated_on>
+        <trigger display_value="">522136d193694f145c2033ddfaba10cb</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=6e9fdfa493210b145c2033ddfaba10ab^sys_idNOT IN5e2136d193694f145c2033ddfaba10cb"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=6e9fdfa493210b145c2033ddfaba10ab"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=6e9fdfa493210b145c2033ddfaba10ab^sys_idNOT IN669fdfa493210b145c2033ddfaba10ad"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>6e9fdfa493210b145c2033ddfaba10ab</id>
+        <name>Leave Request Approval Flow.</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 08:20:22</sys_created_on>
+        <sys_id>669fdfa493210b145c2033ddfaba10ad</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-15 08:20:22</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=669fdfa493210b145c2033ddfaba10ad"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=6e9fdfa493210b145c2033ddfaba10ab^sys_idNOT IN14bf93e493210b145c2033ddfaba10d7,d4bfd3e493210b145c2033ddfaba1007,e0bfd3e493210b145c2033ddfaba1013"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Leave Request Approval Flow.">6e9fdfa493210b145c2033ddfaba10ab</model>
+        <model_id>6e9fdfa493210b145c2033ddfaba10ab</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_6e9fdfa493210b145c2033ddfaba10ab</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 08:20:46</sys_created_on>
+        <sys_id>14bf93e493210b145c2033ddfaba10d7</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:20</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=14bf93e493210b145c2033ddfaba10d7"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Leave Request Approval Flow.">6e9fdfa493210b145c2033ddfaba10ab</model>
+        <model_id>6e9fdfa493210b145c2033ddfaba10ab</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_6e9fdfa493210b145c2033ddfaba10ab</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 08:20:46</sys_created_on>
+        <sys_id>d4bfd3e493210b145c2033ddfaba1007</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:20</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=d4bfd3e493210b145c2033ddfaba1007"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="Leave Request Approval Flow.">6e9fdfa493210b145c2033ddfaba10ab</model>
+        <model_id>6e9fdfa493210b145c2033ddfaba10ab</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_6e9fdfa493210b145c2033ddfaba10ab</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 08:20:46</sys_created_on>
+        <sys_id>e0bfd3e493210b145c2033ddfaba1013</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-15 08:20:46</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=e0bfd3e493210b145c2033ddfaba1013"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=6e9fdfa493210b145c2033ddfaba10ab"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=6e9fdfa493210b145c2033ddfaba10ab"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=6e9fdfa493210b145c2033ddfaba10ab^sys_idNOT IN48bf93e493210b145c2033ddfaba1051"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Leave Request Approval Flow.">6e9fdfa493210b145c2033ddfaba10ab</flow>
+        <generation_source/>
+        <name>Created or Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 08:20:45</sys_created_on>
+        <sys_id>48bf93e493210b145c2033ddfaba1051</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:51</sys_updated_on>
+        <trigger_definition display_value="Created or Updated">a45d9180c32222002841b63b12d3aea7</trigger_definition>
+        <trigger_inputs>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</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create_or_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=6e9fdfa493210b145c2033ddfaba10ab^sys_idNOT IN08746f2093610b145c2033ddfaba1054,50e46f6093610b145c2033ddfaba1063,aa25a7a093610b145c2033ddfaba1068,ac80abe493210b145c2033ddfaba10d1,ce55636093610b145c2033ddfaba10d6"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Leave Request Approval Flow.">6e9fdfa493210b145c2033ddfaba10ab</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>fafc58b4-b134-4793-bfd1-6f744b6872ac</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 08:41:30</sys_created_on>
+        <sys_id>08746f2093610b145c2033ddfaba1054</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:21</sys_updated_on>
+        <ui_id>91cdb85d-90c4-4fed-a89c-587430025fe7</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1SXWvbMBT9K0bPxshxEpq8jYXAHtZCt/WlK0KWbhKBbLmynCYL+e+7suUka5cSSscYzE++X+eec3Xud0RJMiVDkDSdpGORpVk2oHRwNUzzcZanA5lxgJTEpOQFYKcFYazEeM114xO73UcL3IGMjI2+VdL/sjQRjbVQuv0eW6WqK823d2ECM2KltMQ6md4/xKTiFsEdWDLdPSu5bQVM8xw0Ds6MaAoEjT7NEONS4v30bc/8uRK/A2MZ0JnySSx5PimNCWwclBJw3YLrGmJS8BJlGrslU2cbTOAB5E2pt4eOlSpdp7Tgm1r9QPwh9X0LQGkiXOEQsnCh/jhGCbipnDJll3E81/3ljG6K8rqT4G8LC95od3LbpkY8qDxlT6JjuPiyMk+3/b65Klt1ga02gutDxJ2zKm8c1P45QEN7lIJXlSqXrLJmrdphpFIkS41BstDmCXfWalkmXHjeCR6IJ3PMz9r0HbfKi/iMMDi8b8Wzx8bv7WQEwqzV3Apm7UNhay2sqtwHBF5DoLmPg3Pp4FUDwPG9W8PWJ85FKiiG6+8NpZnsIpAv/Xq2720u/goFojuIOvz4Yh09wFyBlvVvhAUju7CArcOCg5ffzczpmLbff0v/AUvno9esICbHlz/BPNp6w9IJTtERqwtuHaNMA18Ds/CINnEv/d2Wo2P5jbb2XKLrjsulOn4ZPqOrd/VpLjh69G6GvvpLVg6M/jEvn3Pww0+vjcjNUAgAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=08746f2093610b145c2033ddfaba1054"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Leave Request Approval Flow.">6e9fdfa493210b145c2033ddfaba10ab</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>fafc58b4-b134-4793-bfd1-6f744b6872ac</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 08:43:26</sys_created_on>
+        <sys_id>50e46f6093610b145c2033ddfaba1063</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:21</sys_updated_on>
+        <ui_id>4815c60e-dfe4-4242-8bc5-c02511c92403</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y227bOBD9FULPXle+x3nLJggaoBcg9XYfmkKgSMrmlhJVkorjDfzvO6QoWY4d13DctAv4xRAvQ56ZOWdI+stjwGlwHgzGZ+EwTvp4FPa6vTA8647HcW+chGejcdihOGgFGU4ZzMSzyEho3mNR2Pbj46Vi2DCKpEJ/5dR+Rp02KZRimWmzFPPQ/YrlEoEd5ToXePH5QHMy44LCUHD+5WsryLECVIap4PzxyZBZ5CwSOGYCdvlkFM+mYL6vs5XhRG56bleGpq7WlIpaAL1WwB4MyyiDPRIsNGsFKc7AI6kWwblRBXSAr/RjJhaNGQ+a/wvrnYVhaMcTBi4Qu0HQaEY+bGU3mUlO2MfccJmVPQbHwtsQKYo0+1BitgFnCS6EqQIOPYWG9VhuoWamRpJ8msn5bbXhNc+cV35QSIJF3cIGfI8Lw7SNOxMshYWiFOc5RCTKlbznzhiwpO2pgEY7EXIOm2o+zdqYWOBtiAxuX0P/lev+jBW3XryHZcDYAhc85S65gY1esHQBib4XFkrpmnciKuMAEzRRPDcXsMM9q/GWnRZrmUP42DJvuVy2vBzC4TCOh/Fg1FsxZEwSOoqTIR6R3ooUcyCsSrH6FjmSNoTR2SS78+JQDk/A+M21BVrxeA+UlfFNRkRBGfq7grvLA0/wWErBcLZieHc3w33PBsVn3LIsKOmKjESQYLFAGNU7204zY8gBgC9sENdI2wKAJhJxD75h0UILWaC00AamGRgxWE3hQzECYNtBQ1j9V5GVT63vvdqa9/+F7g4UWS2dDt1VXNlwrZ7GhDQUsymYIxX8PTBVhn9eXm5B+EzJHxwmiFPN/+k1v6Zjf2fqCV0luywde99slssj0vVKksLGE91cVZzdA3h9MpS177Zy4KlDnr3UbxJxuqJw+KKafqG1JBwCoxv1e87NDCryllLc666zHQo7d3zczvqb1fBx2V/exQ4mP4FjUUVPiOhr/K8pyi4Ykcv7D/SAd9Iq6a4XP0kXDUHcFWHYIzmyWP8wPFukhCkpTQzB+uYG6V1wV05jb7k7oxWCYN0zYMP3gsFpPcMaxYxl9hIAoWG0jS7QFBiEcqw1cEcIGEdTljHltJeA+Nw64DJWplCshPEmL/fZVKGH+eowDpP+28n7d5Xm90hOfU6VqdnIldf6zKRiJfLRC8+p4WDQG54OquZBlc9plyqZ5963oxxWnd0P0/4q4Q3Br/T5EHXGXbhSDCINd2QThZEjfeRJv6mUNU0c/jCxWNCHEsu+fqwZP+OX5/Jan2d050XH1gTOqrUHAzIeRuNqduJ7k+9cRyVzvW9u8xcTfrD7Yk7WKpwu4n8YMQ3Cv3P8vfU1/cKVciw2ef7svKP8m/RjH2rD2oNtXj3zyBie/lf6nd63dGdtY+Facl/nebsHpMrwyet21+O2f3rc/q6P26//ASdAEKO3FwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=50e46f6093610b145c2033ddfaba1063"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Leave Request Approval Flow.">6e9fdfa493210b145c2033ddfaba10ab</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>e792e2b1-9e96-444a-88cc-7fc14464d5eb</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 08:44:40</sys_created_on>
+        <sys_id>aa25a7a093610b145c2033ddfaba1068</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:21</sys_updated_on>
+        <ui_id>b4fd8143-aed1-4cbe-bff7-bb84ace355bd</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2SXWvbMBSG/4rRtTFynIQmd6MhsIu10G296YqQpZNEQ5ZdWU6Thfz3HdlykrVrCaVjDOYr6+h8vO/Rc7cjSpIpGYKk6SQdiyzNsgGlg4thmo+zPB3IjAOkJCaGF4CZFkRpJZ7XXDc+sNtdWuAOZFTa6Gsl/S9LE9FYC8bt95gqVV1pvr0NFRgRK6Ul3pPp3X1MKm6xuQNLprsnV25bAdM8B42Fs1I0BTaNPs6wx7nC++qbXvlTJ34GnmXozpQP4pXXk9KYwMaBkYDjFlzXEJOCG7RZ2i2ZOttgABcgr43eHjJWyrjOacE3tfqB/YfU5y0ArYmwhcORhQ31yymVgOvKqdJ0Ecdz3W+u1E1hrjoLfrew4I12J7ttauwHlZfsRXQKF59X5eNNP2+uTOsuqNWl4Ppw4s5ZlTcOav8coKFdSsGrSpklq2y5Vm0xSimSpcZDstDlI86s1dIkXHjdCS6IJ3OMz9rwLbfKm/iEbbB435pnD42f29kIglnruTXM2ofC1FpYVbkP2HgNQeY+DuTSwasAwPG9W2DrE3JRCprh+ltDaYbIfQeB7D7n9cW8t1H8BQrs7iDq+sdn++gbzBVoWf/GWADZhQFsHQYcWH43mNMxbb//SP8BpPPRayiIyfHlT3oesd6wdIJVdMTqglvHKNPA18AsPCAm7jnf7XV0vH4j1l5LdNVpOdfHL8Uv+OqpPo0FokfvBvTFX0I5KPrHWH6J4Pufl09FnFAIAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=aa25a7a093610b145c2033ddfaba1068"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Leave Request Approval Flow.">6e9fdfa493210b145c2033ddfaba10ab</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 08:24:20</sys_created_on>
+        <sys_id>ac80abe493210b145c2033ddfaba10d1</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:21</sys_updated_on>
+        <ui_id>cf02d92c-793a-4e33-bbbe-1674082a3499</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YXW+bShD9KxbPju8CBuO8RY0iteqHlI++xBFadod4KwyUhTS+lv97Z9nFELshVuyqrZQXyzuzszNz9hwY+3ZlCW6dWjD2XQ8/JrFLbMcmAfhBwKaEssD3vbFrDa2ULgB30jwvsgeahAVQmaXowEWlPB+BPsDgEr5XIMsBfhZL9HIh84Quv/ZuYnOR8AJS6/T2bmjltMBcJRTW6WrLVS5zCBMaQYJnXZWFSO8xfN8WmsAz0wPWYXp4tjmVEB2ySZUVXNXlDC14LCHlgKljmkgYWguaclpm2FBjwVP4lzRpDXORlniapTY/SvE/Hm37RG2MAXtkoJ2bZWjQ02Y2zwSDL3kpsLTaUtIoMTEsS6pF+ln3oXCHmFZJ2eCOlkrieZCrolUVpqT4ap79uGwSXoi07s84k4zRZLOiJaIQVSVIdTGVuN7CRls+bt8OJLDAjOEC0UVLqCAWdRYsejG6T3AxipPsB1YnxX06okx1OEIw6egC7ee1+SsthGr3Ex6DwSrdTSqQQe/V7ftO5E9JwE94TKKTceB6J5QBOQHf9sDjPvNs11rX0IbfK9WUBsnAEWpEcYNkhcjLMyzhAUzn66FRCbFjB6ZTh0Q2IS4hgcdI4ELkTvyJS3nwCyLFAhLeEUnj2FVGx/M6OVyoVIOaAcO9692RxIUp+LlGjCDqZZjqZEcXRUDIH1JFWVSHiOL3cP0l3uqGXyAv6yUDdB7x37KqSHu4G86FrK/0WQ53dhyLy3uU3wR/0PVvU3m7rR4mu29M/ouZPAn6qMBIe+UFMLzRDoVXq3d4ayXwQVYMbnKuvob2iFUF4lOu17uUfjWFzzNWKQQH788bDu9ReBN92VS+3YlhLTenh4K3tCX9tNWM2Ie1rvPG2SM/fb2+q4+n7U3zCiFBXnZZO7N0pTPrdGalWQozaziz1K5Q8aE24w6scOOobau1XlcFNeF2Z9nGcrqU9U7J5sCrRFufWDSvjf2YOrkyCQbnWPV/16LzyH8Zs43YKh3/SxibGb7pROMmug9872gP/PE/Os7/vik93Ey2qBUU+MFj+LiXF9AhwWYeYVnKhapXdmSlZ16QZ+ny5na1kiWqgo18J3D8KCbuxCYOvr3HYyBRzIKIRfhDIrbX67td9h9y1Otk0/6GRUrLRjJ7QLN5w5i4XqiMdNrfxSbIyGZ8rBfOnxuT/k7dHCqRiPVOGqy9d41dK4rH0J4qrnqhXNCiDEmYqL9swkL/ZbNL/do9aN2vo/O1KuPJwL9HC0+Cd1sy5K2XWwO+fcQB/423h/P27ico5O1liRQAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ac80abe493210b145c2033ddfaba10d1"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Leave Request Approval Flow.">6e9fdfa493210b145c2033ddfaba10ab</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 08:45:27</sys_created_on>
+        <sys_id>ce55636093610b145c2033ddfaba10d6</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:21</sys_updated_on>
+        <ui_id>fc270f67-6777-4f08-ac73-da13e67a37e6</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y227bOBD9FULPXlW2fInz1k0QNEAvQOrtPjSFQJFUxC0lqiQV1w3y7zuUKFuOHdWw3WwX8EtiDjnDMzNnxkN/fvA49c690fQsGMfJEE+CcBAGwdlgOo3DaRKcTaZBn2Kv5+U4Y3ASp5GRsLzHorTrh4cLxbBhFEmF/iqo/Rj1fVIqxXLjswzzoPorHh8R6FGuC4EXn/ZUJykXFLa8889fel6BFaAyTHnnD0+2zKJgkcAxE3DLR6N4fgfquzrbKM7kpufWMix1Y1MqagGEPY99NyynDO5IsNCs52U4B4+kWnjnRpUgAF/ph1wsWie+a/4D7J0FQWD3EwYuEHuB11pGLmy1mKSSE/ahMFzmtcTgWDgdIkWZ5e9rzDbgLMGlME3AQVJqsMcKCzU3SyTJx1TOb5oLr3heeeU2hSRYLFfYgO9xaZi2cWeCZWAoynBRQESiQsl7XikDlsy/E7DwEyHncKnmd7mPiQXuQ2SwfwXyy0r8CStuvXgHZkDZAhc841VyPRs977EKSPSttFBq15wTUR0HOKCJ4oV5DTfcM4f3sedIHozHcTyOR5NwlfcpSegkTsZ4QsJVqudAQ5Vh9TWqqNeie3+TwhW2fZk5A+VXVxZmw84dUDbK1zkRJWXo7wZulweOtrGUguF8xdtBN2+dZIO4Kbfc8WoSIiMRpE0sEEbLm63QpAxVAOATNohrpG1Zo5lE3IFvafTQQpYoK7WBYwZ2DFZ38EExAmB9r1UuwxcpFpdaJ73cmvf/RTUdWjp92tUy2XitS8aEtCpms2CO1MZ3wNQo/nlxsQXhM418tF9BnDr5y3Vy3Jn6ZLCebEkXLT7elkEQkgJZ0H8Yni8ywpSUJobIfK026a13Wx9jb3jVkxSCnnnPoBF9K5k2y/8p1ihmLAfBP4zA6OLX1l8Vtfom993tx7K+Xx29mb1721TRDqFcVlEdyI3IujpKTSZWVTQ5sIrGo1E4PpVRu4yKOR1QJYvC+XaUUhp25p/QVcLrb+Ff09kvJSltzND1ZUPMHYAth6h6TLhpAD4F7AhK3SURpyueBgeNP6+1loTD/KJbo86cmxSGly1TSzhYZzTMQLzi3HZmX6+2j8vw+jGyN8EJ9CsVPSGaG4f+m/mlCkZU5f1nk0z342+4ok/L5i/h/MzaR+9r+7tiW1N+Bquj+5rMsb1/ENtnQPG1kRwZB6M1/Jx6drtncx3VbHS+VZcf3LRH3aMvWfuW1mVsx4cWid9W48aNGzNu3HSxSe1nzx3lV5if+7BUXHqwzatnxvjx6feY3+kFSTt7GwvWkvsyD8gdIDWKT96PXc/H4en5+Ls+H7/8C+WzvyrvFgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ce55636093610b145c2033ddfaba10d6"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=6e9fdfa493210b145c2033ddfaba10ab"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=6e9fdfa493210b145c2033ddfaba10ab^sys_idNOT IN6734a3ac93210b145c2033ddfaba10ca,7941ef6893210b145c2033ddfaba10be"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">ab34a3ac93210b145c2033ddfaba10c9</block>
+        <comment/>
+        <connected_to>fafc58b4-b134-4793-bfd1-6f744b6872ac</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Leave Request Approval Flow.">6e9fdfa493210b145c2033ddfaba10ab</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>5</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 08:40:39</sys_created_on>
+        <sys_id>6734a3ac93210b145c2033ddfaba10ca</sys_id>
+        <sys_mod_count>19</sys_mod_count>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:51</sys_updated_on>
+        <ui_id>e792e2b1-9e96-444a-88cc-7fc14464d5eb</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">bd41ef6893210b145c2033ddfaba10bd</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Leave Request Approval Flow.">6e9fdfa493210b145c2033ddfaba10ab</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 08:27:42</sys_created_on>
+        <sys_id>7941ef6893210b145c2033ddfaba10be</sys_id>
+        <sys_mod_count>14</sys_mod_count>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:51</sys_updated_on>
+        <ui_id>fafc58b4-b134-4793-bfd1-6f744b6872ac</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UTW/bMAz9K4XOieGPJK1zCzYUKLCtwFr0shUGLdGJMFnyJLlpFuS/j/JH2q0pNgw97mY9iuR75JP3zLS+ab27NSvn5Fqz5Zf7CZM6YPS9ZxpqZEvGjRbSS6PZhD2AagO23/MqTkWe8ul5nsF0hlk2LcsSp8nifBZfpJDN8jyCprGGcgrnwePh8LWN40z0KAqqJ6RrFOzu3rgs30glLA6SGrCkxKNly/1vIb9rsFBQoqLuN95KvaZ0KeiUw7yaJ/GcZ+kiS+M4vZgl5SIrk1RkgLMF3RsT3z2b0ImhhSYEubG8sSJwSeMJw0ePWhDnZQXK4YTVoAV4Y3ds6W1LgEUQ11rtjjc2UnuqxsLdRyd/YKgUx+FmhSSMYx89HothyD3MN0ZyvG46bh3ioVRDDjeqrfWnXkJYD1bQKj+uh5DWUT1sAulAY+BU3WzM9vPY8FLqTuAQVIaDOp7A0xjK1qML20CFNRUqaloeDacIG5RdMnGpo7WiQ1Qps6WmwaMR8EA8ohlBdEn4+w6+AyuDio9UhpJpg65w3Mpm1NY1Z4duKsX3NvDp9Q1Kin4YdKFPW1GbBxxIHyYv30LRAU8P4qo6W71q61+Db2HOKoYqyXly2pyQnTLn2YcOeWnRUcsrPk3+4NMB+Sujzuf/ffrcp4FmCU7yovvvUrnw6v/ZqPfBkH0L13tIIJeOmNwG7Gr8t4fAjrYu+XNoa+y3oOEJO/wEyd7zmCUGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=6e9fdfa493210b145c2033ddfaba10ab"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=6e9fdfa493210b145c2033ddfaba10ab"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_6e9fdfa493210b145c2033ddfaba10ab</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 08:20:46</sys_created_on>
+        <sys_id>18bfd3e493210b145c2033ddfaba100e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-15 08:20:46</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_6e9fdfa493210b145c2033ddfaba10ab</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 08:20:46</sys_created_on>
+        <sys_id>94bf93e493210b145c2033ddfaba10f6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-15 08:20:46</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_6e9fdfa493210b145c2033ddfaba10ab</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 08:20:46</sys_created_on>
+        <sys_id>e0bfd3e493210b145c2033ddfaba101b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-15 08:20:46</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_6e9fdfa493210b145c2033ddfaba10ab"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_6e9fdfa493210b145c2033ddfaba10ab"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Automate leave request flow.</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>leave_request_approval_flow</internal_name>
+        <label_cache>[{"name":"{{static.a8f98bb0eb32010045e1a5115206fe3a}}","label":"Abraham Lincoln","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"cf02d92c-793a-4e33-bbbe-1674082a3499":["approval_conditions"]}},{"name":"Created or Updated_1.current","label":"Trigger - Record Created or Updated➛leave request Record","reference":"x_1920005_smart_0_leave_request","reference_display":"leave request","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"c533eae8-8d95-4b43-b148-18bb8da9c102":["record"],"4815c60e-dfe4-4242-8bc5-c02511c92403":["record"],"b4fd8143-aed1-4cbe-bff7-bb84ace355bd":["record"],"1c49d71a-b505-43df-9d44-5cbeebbdbdc1":["record"],"ec1b2a08-6a96-45ce-8e35-067664555dd4":["record"],"91cdb85d-90c4-4fed-a89c-587430025fe7":["record"],"cf02d92c-793a-4e33-bbbe-1674082a3499":["record"]},"attributes":{"":""}},{"name":"Created or Updated_1.current.emai0.email","label":"Trigger - Record Created or Updated➛leave request Record➛email (emai0)➛Email","reference":"","reference_display":"Email","type":"string","base_type":"string","parent_table_name":"x_1920005_smart_0_student","column_name":"email","choices":[{"order":0.0}],"usedInstances":{"4815c60e-dfe4-4242-8bc5-c02511c92403":["ah_to"],"fc270f67-6777-4f08-ac73-da13e67a37e6":["ah_to"]}},{"name":"{{static.62826bf03710200044e0bfc8bcbe5df1}}","label":"Abel Tuter","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"cf02d92c-793a-4e33-bbbe-1674082a3499":["approval_conditions"]}},{"name":"Created or Updated_1.current.studen0","label":"Trigger - Record Created or Updated➛leave request Record➛student (studen0)","reference":"x_1920005_smart_0_student","reference_display":"student","type":"reference","base_type":"reference","parent_table_name":"x_1920005_smart_0_leave_request","column_name":"studen0","choices":[{"order":0.0}],"usedInstances":{"4815c60e-dfe4-4242-8bc5-c02511c92403":["ah_to"]}},{"name":"Created or Updated_1.current.studen1","label":"Trigger - Record Created or Updated➛leave request Record➛student (studen1)","reference":"x_1920005_smart_0_student","reference_display":"student","type":"reference","base_type":"reference","parent_table_name":"x_1920005_smart_0_leave_request","column_name":"studen1","choices":[{"order":0.0}],"usedInstances":{"4815c60e-dfe4-4242-8bc5-c02511c92403":["ah_to"]}},{"name":"Created or Updated_1.current.studen0.student_name","label":"Trigger - Record Created or Updated➛leave request Record➛student (studen0)➛student name","reference":"","reference_display":"student name","type":"string","base_type":"string","parent_table_name":"x_1920005_smart_0_student","column_name":"student_name","choices":[{"order":0.0}],"usedInstances":{"fc270f67-6777-4f08-ac73-da13e67a37e6":["ah_to"]}},{"name":"cf02d92c-793a-4e33-bbbe-1674082a3499.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created or Updated_1.current.student.student_name","label":"Trigger - Record Created or Updated➛leave request Record➛student (student)➛student name","reference":"","reference_display":"student name","type":"string","base_type":"string","parent_table_name":"x_1920005_smart_0_student","column_name":"student_name","choices":[{"order":0.0}],"usedInstances":{"fc270f67-6777-4f08-ac73-da13e67a37e6":["ah_to"]}}]</label_cache>
+        <master>true</master>
+        <name>Leave Request Approval Flow.</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Leave Request Approval Flow.">6e9fdfa493210b145c2033ddfaba10ab</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 12:52:22</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ee01be9193694f145c2033ddfaba10a5</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:54</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=ee01be9193694f145c2033ddfaba10a5"/>
+    <sys_variable_value action="delete_multiple" query="document_key=ee01be9193694f145c2033ddfaba10a5"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=ee01be9193694f145c2033ddfaba10a5"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=ee01be9193694f145c2033ddfaba10a5^sys_idNOT INaa01be9193694f145c2033ddfaba10a7"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>ee01be9193694f145c2033ddfaba10a5</id>
+        <name>Leave Request Approval Flow.</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 12:52:22</sys_created_on>
+        <sys_id>aa01be9193694f145c2033ddfaba10a7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:22</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=aa01be9193694f145c2033ddfaba10a7"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=ee01be9193694f145c2033ddfaba10a5^sys_idNOT IN6201be9193694f145c2033ddfaba10b6,7a01be9193694f145c2033ddfaba10d8,fe01be9193694f145c2033ddfaba10e4"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Leave Request Approval Flow.">ee01be9193694f145c2033ddfaba10a5</model>
+        <model_id>ee01be9193694f145c2033ddfaba10a5</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_ee01be9193694f145c2033ddfaba10a5</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 12:52:22</sys_created_on>
+        <sys_id>6201be9193694f145c2033ddfaba10b6</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:53</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=6201be9193694f145c2033ddfaba10b6"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="Leave Request Approval Flow.">ee01be9193694f145c2033ddfaba10a5</model>
+        <model_id>ee01be9193694f145c2033ddfaba10a5</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_ee01be9193694f145c2033ddfaba10a5</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 12:52:23</sys_created_on>
+        <sys_id>7a01be9193694f145c2033ddfaba10d8</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:53</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=7a01be9193694f145c2033ddfaba10d8"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Leave Request Approval Flow.">ee01be9193694f145c2033ddfaba10a5</model>
+        <model_id>ee01be9193694f145c2033ddfaba10a5</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_ee01be9193694f145c2033ddfaba10a5</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 12:52:23</sys_created_on>
+        <sys_id>fe01be9193694f145c2033ddfaba10e4</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:53</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=fe01be9193694f145c2033ddfaba10e4"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=ee01be9193694f145c2033ddfaba10a5"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ee01be9193694f145c2033ddfaba10a5"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=ee01be9193694f145c2033ddfaba10a5^sys_idNOT INf601fe9193694f145c2033ddfaba1029"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Leave Request Approval Flow.">ee01be9193694f145c2033ddfaba10a5</flow>
+        <generation_source/>
+        <name>Created or Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 12:52:24</sys_created_on>
+        <sys_id>f601fe9193694f145c2033ddfaba1029</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:53</sys_updated_on>
+        <trigger_definition display_value="Created or Updated">a45d9180c32222002841b63b12d3aea7</trigger_definition>
+        <trigger_inputs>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</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create_or_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=ee01be9193694f145c2033ddfaba10a5^sys_idNOT IN7201fe9193694f145c2033ddfaba1022,7201fe9193694f145c2033ddfaba1027,7601fe9193694f145c2033ddfaba1026,fa01fe9193694f145c2033ddfaba1025,fe01fe9193694f145c2033ddfaba1023"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Leave Request Approval Flow.">ee01be9193694f145c2033ddfaba10a5</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 12:52:24</sys_created_on>
+        <sys_id>7201fe9193694f145c2033ddfaba1022</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:24</sys_updated_on>
+        <ui_id>cf02d92c-793a-4e33-bbbe-1674082a3499</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YXW/iOBT9K8jPlHUICaFvVVGlWc3OSP2Yl1JFju0Uj0zCxE6nLOK/73XskAy0DGyp1I76gup7r+3j43NqO7dLJBg6RXwQ+gH8DFMfe30PRzyMIjrChEZhGAx81EUZmXGoJPN5kT8QGRecqDyDBDRKk/nMyQPvXPIfJVe6A7/FArJMqLkki287i+hUSFbwDJ3e3nXRnBQwl+YFOl1upPYFK0nCJZSeObQwo0P77DL0Ym4SShciu3ftz26YqzqYF8zA6ncRf9Q8YxzwpEQq3kUzkjGic1hPHYGh2ddMNoGpyDSMhkzxoxL/wnxeiE1hymGJlNvkuhk78mw4HRNNAElJdVm4UjrNBeXKksN4Skqpz9sxW/B1rgUssuqiSSLr3rksZ9kXywhaD1DvFURKBSD43KzUQHfrSK+m+c/LGuWFyCpSXFLmlMh1i2igLim1wbNEpbjeYNlGtnjmks9gxngG+wSR2GyWqGYB0LPevYRGL5X5T0CnxH3WI9SssAc7QHoXEB9X4W+kEGa5/8Aw0NlMd5MJUN0no6Own4QjHLETluLkZBD5wQmhHJ/w0At4wEIaeD5adZFaqHNJlGqIgh2Kf5RmmZY2R1BsOTZdaCHm+gxAPXDHxarrvIa9tM9Hoz5OPIx9jKOA4sjniT8Mhz5h0RMiTQWXrGW1OrHtr1bmMFPtgWrLVBcO1nNwnaWqZlwV/Wqrqn/ni00c3VoRxu/JWzD5S6z1Oo45XP2Wgt9YgO4UG28dN9/zssh2OCCeClUp41kntCoOc8QeIGtH/G1RbhpiE/z/8YP/4Yc/3w/DaJfUKG4kVXAKwmgZYbk8h83XnHXyonMzZ+bP2OvRsgDG9Gq1bYyDjbAHutoIlzW8TbhO+iynZbUtgm1of+wynU/jRvx4t/itRPbRvt//UP6bVD4NdmkrHTVSYiWQBOpua3+CLPYJOp2gLM/4BHUnyFTFRltVGCoA4TpRxZYr2y4L4rp7rWbTl5GFqioVnXJWShv9JRJX0nfxY7htD0Zqt41L3hlbSrZJqt8zNU7Litg6dK5cQTXSX9eiffgERzt8Bu/p6HnpM+f1Xi/x+n4P/oJ/E6/wPBns1B9viW19w6J5xoRZgWqZ074SuDrLFje3y6XS4C3aC/tRP0xS7A893IcLyWDAcZLSKKEJPLlSb7W62/bQS4Y6zHx7LH591IFn1O/IcCZsvja4Tm0DNt8oXNKZb3Csw++dXfzepvuOb7SE7rxW0UZbls3GWo+xNzKKD2I1I4WOcSzNZ7W4sJ/Vtg1UpTtN+jBT7AG0NsW1Q7oB3Nmgaj718Km6bTx8vAPPHuuHJ+X/If43I/67/wCjmlW4chYAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=7201fe9193694f145c2033ddfaba1022"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Leave Request Approval Flow.">ee01be9193694f145c2033ddfaba10a5</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 12:52:24</sys_created_on>
+        <sys_id>7201fe9193694f145c2033ddfaba1027</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:24</sys_updated_on>
+        <ui_id>fc270f67-6777-4f08-ac73-da13e67a37e6</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y227bOBD9FULPXle+x3nr2ggaIG2BJNt9aAqBIqmILSWqJBXXa+TfdyhRlnypYzcOmgJ+ScQhqTkzOoec8eeFx6l37g3GZ/4wjPp45Pe6Pd8/647HYW8c+Wejsd+h2Gt5KU4YrMRxYCQMH7DI7XixmCiGDaNIKvRPRu1j0GmTXCmWmjZLMPeLv+LxEcE+ynUm8PzTL24nMRcUprzzz19aXoYVoDJMeeeLtal9wxI4ZAKW3srNGM08s0NtFE/v3fjKrb+pjFJR67/X8tgPw1LKwHGEhWYtL8EpBCTV3Ds3KgcDhEo/pmLeWPFD8//AyZnv+3Y+YhABsV69xjBwWSvN0RQbDP5zYnLllpJYcsJ0GTtlEc6FmTRt5YKPmeEyLbcYHIpqtxR5kn4oo/eWL6g+ElhyDSBYZuNLzRJ+dBPL2XWF8oKnRSrcpJAEi+UIG0hYmBuLZ+ExwRJ4UZDgLIM0BpmSD7zYDFiS9r2AQTsScgZONb9P25hY4G1IJ25fgH1amD9hxW0U7+E1sNkCFzzhBSE8m3LvseXpuZ4IrHUdHuQ1+J5bcGWwLqygzIzdQhTPzFvw+cBcBI8tJxV/OAzDYTgY9WpOjUlER2E0xCPSq2k0AzKrBKtvQUHghmg6m0Io0B7K7z2wVPy+TInIKUP/VqB24XTED6UUDKdrzL8FpG8ubE5q9nd3s99ZNugfc0smr2QlMhLBdxRzhNESkjWamKECGTxhg7hG2p4N6FYi7qJq7GihucxRkmsDywzMGKzu4UExAmDbXkN0/dcrOUcHZ51u5cofocnjC7BDdx3qbLhyjoeENHS3KbuDJbeH90pyf08mW7AccqkMfk1Wp1vlj7tV8E5aRd1VIkk6b7D6Lvf9HsmQDeMvw9N5QpiS0oSQq2/FJL3z7spl7B0vDkiF4GR/YHAqfs+ZNsv/MdYoZCwFw1dGoBhrl29/k5XbNxXkvB/r7YepcY+0LdVYJm0ji06PsUnEmhrf3b6/qrU4eqYWh4NBb3gS47PFmM1olyqZZS62FxJkfyezCK2pVBYWx71l9vC+bFzK8ua6QrGOyvGbSpIX34PTNZpP3Qy6nNZs959V0L3VWhIOFZluFG8zbmIox7bUYb3uqi6gquMFCbfr47KefgU6KTu7A2QS3TCsSHzBmbCfOs2TsCD2qnwInKAqWCOtK/xeS6VWpC0oCPdUzba7Ee/XvG2887h129MIakVZNmxH5NS0Ybtq7kUfygmnpc6BWioZ5aR0C/pZ6WCQcfAaVd7pWnn2tcJ1UBLYxVY4f4F7ZbC7fyArJYrOQ1snNZRwVdRV166eunZl1KY+frruwB/QnkZbqeZmiXUb/kO6nuHpp7TfLojjE5/uPICZv0KcY3fteziveLzWtB/cs/dPPfvvp++L9uxf/gezw0ZeNhkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=7201fe9193694f145c2033ddfaba1027"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Leave Request Approval Flow.">ee01be9193694f145c2033ddfaba10a5</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>e792e2b1-9e96-444a-88cc-7fc14464d5eb</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 12:52:24</sys_created_on>
+        <sys_id>7601fe9193694f145c2033ddfaba1026</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:24</sys_updated_on>
+        <ui_id>b4fd8143-aed1-4cbe-bff7-bb84ace355bd</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Ty27iMBT9FeR1FCUEUGE3AiGN1GmltsOmU1mOfQMeOY/aDoVB/PvcJE6g9CEqdTGVhlV8H/Y5h3Pud0QKMiEDEEE4Dkc8CqOoHwT9i0EYj6I47IuIAYTEIxlLASc18FwLPK+ZKqvCbjfVwCyIXq57PwtRfdLQ56XWkNn9HkeFNIVi24XbwApfSSWwTyb3Dx4pmMbLLWgy2Z20zkWnWAwKR29aeKdw7baoziLnZYq4qGyLl25z5jq97zPs4FIFJww8AhsLmQAEkjBlwCMpy5BlrrdkYnWJBeQvrjO17SZWMrMN0ZRtjPyDLw+Cai4BZMadCN2ROoGacjJjlt3izdyWutMrlxxMo4mAhJXKTo9rzcB1YWWeNSuWxardzlWZZleNIqS74Oj/KA2CgKLiWSFvaCW3q/zppgU5l1ktiaOocs5Ud2LWahmXtoKzI6Cg1jhlRSGzJS10vpb1MkJJ/aXCg5+o/AnfNHKZ+YxXuH1UlflzrM/q8oJpWZH4gdfg8t4jZmumihlzoIIa0seyQtIQcxRorUItAa2dUC1zLQv7DZ9agwO+95z/g/67DoODoWrbmyP/Izikx9SvMggiNO5v4JiAl65/c+5jWTgDaZuFuQQlzCvQXRYspAjQAm2oPI/DnWv2Fq7ZJeLTIhGOgvr3Pxj/bjDi4Xt24+ODu47uPIRjQ8MxbgVDalKmLQ2oArYGquERrWhfpqRu9w7tj4XjDLRtOO5qF7yOvs3Hae3yeLd31TRcLoafFouLrxQIR+PLJ+KtHDz8BTPT5AIiCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=7601fe9193694f145c2033ddfaba1026"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Leave Request Approval Flow.">ee01be9193694f145c2033ddfaba10a5</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>fafc58b4-b134-4793-bfd1-6f744b6872ac</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 12:52:24</sys_created_on>
+        <sys_id>fa01fe9193694f145c2033ddfaba1025</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:24</sys_updated_on>
+        <ui_id>4815c60e-dfe4-4242-8bc5-c02511c92403</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y227bOBD9FULPXle+x3nLJggaIG2BJNt9aAqBIimbW0pUSSqJa/jfd0jRlnxZx2qSbQrkRRCHpHhmeM4MxS/zgNPgOBiMj8JhnPTxKOx1e2F41B2P4944CY9G47BDcdAKMpwyGImnkZHQvMOisO35/FQxbBhFUqG/cmpfo06bFEqxzLRZinnonmKxQDCPcp0LPPv8k9PJlAsKXcHxl6+tIMcKUBmmguP5RtehbgkcMwFDb+S2j2aW26Y2imcT377046+XRqmoXb/XCtiDYRllsHCChWatIMUZOCTVLDg2qgADuEo/ZWJWG/Gg+Q9Y5CgMQ9ufMPCA2FWDWjPyUSvNyRk2GNYviCmUH0qmkhOmS98pS3AhzGndVg74lBsus3KKwbFYzpaiSLOPpffB6gPLTQJLoQEEy61/mVnBT66n8v5qifKcZy4UvlNIgsWqhQ0ELC6MxTMPmGApfChKcZ5DGKNcyTvuJgOWtD0R0GgnQt7DoppPsjYmFngbwonb52A/c+bPWHHrxQf4DEy2wAVPuSNEYEMeLFqBnulTgbWu3IO4Rt8LC6501rsVlZGxU4jiuTmBNe/YyoPSaNGX/ICXHeMWi0XLiyocDuN4GA9GvYp9Y5LQUZwM8Yj0KsLdA+1VitW3yFG9Jq/OtmScX02VcACWpRIuMiIKytDfS1D7cHqJxFIKhrMNjdwA0nfnNiqVTrr7deItW0KZcku7oOQvMhLBjosZwmgFyRrNlCGHDN6wQVwjbbMIupGIe69qM1poJguUFtrAMAM9BqsJvChGAGw7qMmz/3rF6engrWc7ufJbqPfZpLoSYIfuS/9suJbxY0JqutuWXWPJHbD6UnJ/np7uwNKk/Ax+TlZv9ed3qT8rUvf30orQikhlHjv4rLZYPAPpD0C3OnGV2fZqiXITtac/laRwe8XphgbOfA+6OKuEED6pvpxoLQmHuOhaLbnnZgrVYUdZ6HXXNQNFhjuC7tbORdX9CjRUHkkbSCi5ZliR6Tlnwm51VqSxI/26tAgcBFS0QWpfh15L4XBhixzhHlEb3svnpLuetiWd1eR2W4Rhj+TIov/D8GyWEqakNDGE9ZvrpLfBbTmMvefuOKIQhO+OAdm+FwwOJlOsUcxYZs87ECxG2+gETYCgKAd3gZpCQD+asIwpp+wEpO2+Ay5jZclVwniXl+tsa9zD/N9hNEssB2zEqpqW27C1Lz6hTE0qNjLJ+5sPl1UKGT2xlg4Hg97wrZg+uZjm97RLlcxz79sLFdTO/kuCfkWlWtqoVP4QdcZdOD0NIg0/FSYKIyedyEtnW29rymp+qnwcbVVgbdx2o/da2LJd1ueij2WH10WnoS7KAuMr6w2U07X/K2Q8vNoZ9E00TxYN11FJdu+bW/wFVDPY/3dD1hKwLuJ/GDE11Vw6EVz58nLiqgoW22L5z3ENLwIfR7tUzfUK6y78Tf7Jhm9Xgr9cEM9PfLo3AbNwjTjPfadwwOJLHm9cKTS+Uei/3Sj8evq+6I3C138BQWG6Kf4ZAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=fa01fe9193694f145c2033ddfaba1025"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Leave Request Approval Flow.">ee01be9193694f145c2033ddfaba10a5</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>fafc58b4-b134-4793-bfd1-6f744b6872ac</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 12:52:24</sys_created_on>
+        <sys_id>fe01fe9193694f145c2033ddfaba1023</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:24</sys_updated_on>
+        <ui_id>91cdb85d-90c4-4fed-a89c-587430025fe7</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Ty2rjMBT9FaO1MXachCa7ISEw0Gmh7XTTKUKWrhOB/Kgkp8mE/Ptc27KTSR+k0MUUJivfp865OedhR6QgUzIEEUaTaMzjKI4HYTi4GEbJOE6igYgZQER8krMMsFMDL7TAeM1UVSd2u5kGZkF4hfZ+lqL+pFHAK60ht/s9tgppSsW2924CM3wllcA6mT48+qRkGpdb0GS6Oymdi06xBBS23nTwTuHabVnHouBVhrio7JKXbnLuKt73OVZwqIYThT6BjYVcAAJJmTLgk4zlyLLQWzK1usIE8hfXudr2HSuZ25ZoxjZG/saXh2HdlwIy4+4IfUjdgdp0OmeW3eJmbivd36uQHEx7EwEpq5SdHefahuvSyiJvRyxLVDddqCrLr9qLkH7B0f9RGQQBZc2zRt7SSm9XxfNNB3Ih8+YkjqIqOFN9xKzVMqlsDWdHQEFz44yVpcyXtNTFWjbDCCULlgqDIFXFM75p5DIPGK9xB3hVFiwwP2/S90zLmsQPXIPDe5+YrZkpZsyBCt6QPlU1kpaYo0CbKzQnoI0S6mGuZWm/4VNrcMD3vtN/OHhXYXAQVCN7c6R/BIf0mPpVhWEs2gjES9W/2fcxL5yBtPPCQoIS5hXozgsWMgRogbZU/rbDnSt6967YO+LTLBGNw+b33xj/rjGS0Xty45ODuo52HsyxodEEp8IRNRnTloZUAVsD1fCEUrQvXdKUvUP5Y+Y4A21njrtGBa+j7/xxmrs8nvWu2oLzxejTbHHxlQzhaHx5R7zlg8c/1ZqDNCIJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=fe01fe9193694f145c2033ddfaba1023"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=ee01be9193694f145c2033ddfaba10a5"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=ee01be9193694f145c2033ddfaba10a5^sys_idNOT IN3601fe9193694f145c2033ddfaba1020,be01fe9193694f145c2033ddfaba101d"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">ab34a3ac93210b145c2033ddfaba10c9</block>
+        <comment/>
+        <connected_to>fafc58b4-b134-4793-bfd1-6f744b6872ac</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Leave Request Approval Flow.">ee01be9193694f145c2033ddfaba10a5</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>5</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 12:52:23</sys_created_on>
+        <sys_id>3601fe9193694f145c2033ddfaba1020</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:54</sys_updated_on>
+        <ui_id>e792e2b1-9e96-444a-88cc-7fc14464d5eb</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">bd41ef6893210b145c2033ddfaba10bd</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Leave Request Approval Flow.">ee01be9193694f145c2033ddfaba10a5</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 12:52:23</sys_created_on>
+        <sys_id>be01fe9193694f145c2033ddfaba101d</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:54</sys_updated_on>
+        <ui_id>fafc58b4-b134-4793-bfd1-6f744b6872ac</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYBnWdDDdmLfDAcBArQN0AS5tIGwIqmYKCWqfMRRBf97l3rYTuOiDZpjb+ZwdzkzHMotUc7Wzpo7tTJGPFZk+eUhIKLyGP5uSQUlJ0tCVcWEFaoiAXkC6TzWtrSIErZI6OR8kcJkytN0kuc5n8Tz82l0kUA6XSxCqGutsCczFizf7b66KEpZj3KG85gwtYTm/p3H0o2QTPNBUg0alViuybL9ZUswPHUBs2IWRzOaJvM0iaLkYhrn8zSPE5YCn85xoIScSyxdH3lxwh7b1B4yVovqcVh/GFpvR1Bp5qkkUUD4s+UVQ8rLAqThASmhYmCVbsjSaoeA5sBuKtnsKzaisjiN+NpnI35wPymKfGXBURfl/e5+mQ0e93BxCRaQiqPW6aGUbpSg3PSOMF6Ak3Z9jPUFN3WnsmuxkMuxW0lXVp96M8h+wHiliDiDJHjtlXrug5DidqO2n0eWV6LqXBk2paIg9yuw6F3urOfTEi55iYOyEi8cHc38rYuuGbmU4aPERVhItcVDfa5DoJ54iMZCeIX4ZQffgxZexUccg82YBZMZqkU9ausOJ7uAmMasJRhz0IjmZt+dZ9grHrRlvT2+pRu0woOf+CBjF7x+UVkHHJ7VdXG2+u3jeLn5togXERTxgsanIw7pqYif9cl9HfSR9VvSHv8h7QPyV3Gfzf6n/Z/T7mnmYATNui8+jvMfnHeM+4OPdX/o3mwqDHK789j1+D/jNxpMlKDH0Fbpb17VAdv9BMMtc52xBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=ee01be9193694f145c2033ddfaba10a5"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=ee01be9193694f145c2033ddfaba10a5"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_ee01be9193694f145c2033ddfaba10a5</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 12:52:23</sys_created_on>
+        <sys_id>7601be9193694f145c2033ddfaba10e0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:23</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_ee01be9193694f145c2033ddfaba10a5</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 12:52:23</sys_created_on>
+        <sys_id>ee01be9193694f145c2033ddfaba10d3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:23</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_ee01be9193694f145c2033ddfaba10a5</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 12:52:23</sys_created_on>
+        <sys_id>fa01be9193694f145c2033ddfaba10f8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:23</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_ee01be9193694f145c2033ddfaba10a5"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_ee01be9193694f145c2033ddfaba10a5"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>6e9fdfa493210b145c2033ddfaba10ab</sys_id>
+        <latest_snapshot>ee01be9193694f145c2033ddfaba10a5</latest_snapshot>
+        <compiler_build/>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=6e9fdfa493210b145c2033ddfaba10ab^sys_idNOT IN4b01fe9193694f145c2033ddfaba1061"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerUniqueChange</binding_strategy>
+        <plan/>
+        <plan_id>6e9fdfa493210b145c2033ddfaba10ab</plan_id>
+        <snapshot>ee01be9193694f145c2033ddfaba10a5</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 12:52:24</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>4b01fe9193694f145c2033ddfaba1061</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 12:52:55</sys_updated_on>
+        <trigger display_value="">522136d193694f145c2033ddfaba10cb</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=6e9fdfa493210b145c2033ddfaba10ab"/>
+</record_update>

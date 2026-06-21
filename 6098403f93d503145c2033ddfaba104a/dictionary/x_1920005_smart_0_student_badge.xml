@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="b3b7294893a1c3145c2033ddfaba1060" label="student_badge" max_length="40" name="x_1920005_smart_0_student_badge" type="collection">
+        <element label="awarded_by" max_length="32" name="awarded_by" read_only="true" read_only_option="display_read_only" reference="sys_user" type="reference"/>
+        <element label="student" max_length="32" name="student" reference="x_1920005_smart_0_student" type="reference"/>
+        <element label="badge" max_length="32" name="badge" reference="x_1920005_smart_0_badge" type="reference"/>
+        <element label="date_awarded" max_length="40" name="date_awarded" read_only="true" read_only_option="display_read_only" type="glide_date_time"/>
+        <index name="index">
+            <element name="awarded_by"/>
+        </index>
+        <index name="index2">
+            <element name="badge"/>
+        </index>
+        <index name="index3">
+            <element name="student"/>
+        </index>
+    </element>
+</database>

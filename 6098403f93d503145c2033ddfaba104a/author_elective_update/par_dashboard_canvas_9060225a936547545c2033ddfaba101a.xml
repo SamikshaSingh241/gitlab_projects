@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_canvas">
+    <par_dashboard_canvas action="DELETE">
+        <dashboard display_value="SMART CAMPUS OS - Copy">c350ee1a936547545c2033ddfaba10d7</dashboard>
+        <dashboard_tab display_value="STUDENT ADMISSION">0860225a936547545c2033ddfaba1016</dashboard_tab>
+        <layout>[{"sys_id":"2860625a936547545c2033ddfaba105e","x":0,"y":3,"w":48,"h":28,"name":"STUDENT ADMISSION","component_id":"7ff373544303121093711347efb8f23c","component_props":"{\"metrics\":[{\"dataSource\":\"dGFibGV4XzE5MjAwMDVfc21hcnRfMF9zdHVkZW50MTc4MTgwMjg5MTQwMg==\",\"id\":\"ZEdGaWJHVjRYekU1TWpBd01EVmZjMjFoY25SZk1GOXpkSFZrWlc1ME1UYzRNVGd3TWpnNU1UUXdNZz09MTc4MTgwMjg5NDYzOQ==\",\"aggregateFunction\":\"COUNT\",\"numberFormat\":{\"customFormat\":false},\"axisId\":\"primary\"}],\"showHeader\":true,\"wrapTitle\":true,\"showLoadingIndicator\":false,\"showHeaderSeparator\":true,\"contextMenuActions\":[],\"headingLevel\":2,\"limit\":10,\"columnLimit\":0,\"maxCharLimit\":40,\"columnPreferenceKey\":\"\",\"showPersonalization\":false,\"hideDotwalk\":false,\"showColumnReorder\":true,\"showColumnGrouping\":true,\"showColumnResizing\":true,\"showColumnFiltering\":false,\"showColumnSorting\":true,\"parFilter\":\"\",\"allowAdditionalGroupByPerMetric\":false,\"parFilterConfig\":[],\"groupBy\":null,\"sortByOrder\":\"ORDERBY\",\"followFilters\":true,\"showFilterIcon\":true,\"enableRealTimeUpdate\":false,\"enableDrilldown\":true,\"enableCustomEmptyState\":false,\"emptyStateIllustration\":\"no-data\",\"emptyStateHeading\":\"No data available.\",\"emptyStateHeadingLevel\":3,\"emptyStateContent\":\"There are no scores available for the selected criteria. Contact your admin for more info.\",\"emptyStateAlignment\":\"vertical-centered\",\"groupByField\":\"\",\"showLinks\":true,\"wrapCellContent\":\"useLineBreaksUserPref\",\"showViewAll\":false,\"showInlineEditing\":true,\"allowListPagination\":true,\"lineClamp\":2,\"headerTitleAlignment\":\"center\",\"showBorder\":true,\"showExportOption\":true,\"dataSources\":[{\"isDatabaseView\":false,\"allowRealTime\":true,\"label\":\"student\",\"sourceType\":\"table\",\"tableOrViewName\":\"x_1920005_smart_0_student\",\"preferredVisualizations\":[\"d24d53f60350de7a652caf3188a46ed2\"],\"id\":\"dGFibGV4XzE5MjAwMDVfc21hcnRfMF9zdHVkZW50MTc4MTgwMjg5MTQwMg==\",\"dataCategories\":[\"trend\",\"group\",\"simple\"]}],\"bareBorder\":false,\"additionalGroupByConfig\":[],\"showAdditionalGroupBySelector\":false,\"filterConfigurations\":\"@state.parFilters\",\"table\":\"x_1920005_smart_0_student\",\"description\":\"\",\"componentId\":\"am4nyaai\",\"headerTitle\":\"STUDENT ADMISSIONS\",\"headerColor\":{\"themeVariable\":\"--now-color_alert--moderate-0\",\"value\":\"#ddd5fb\"},\"titleColor\":{\"themeVariable\":\"--now-color_text--secondary\",\"value\":\"#294149\"},\"columns\":\"student_name,admission_status,department,course,engagement_score,faculty_advisor\"}","can_edit":true},{"sys_id":"a860625a936547545c2033ddfaba105a","x":0,"y":0,"w":48,"h":3,"component_id":"2d56f06d55f46bbd4e79b5e624beb940","component_props":"{\n  \"html\" : \"&lt;html&gt;\\n &lt;head&gt;&lt;/head&gt;\\n &lt;body&gt;\\n  &lt;p style=\\\"text-align: center;\\\"&gt;&lt;span style=\\\"text-decoration: underline; font-family: helvetica; font-size: 18pt; color: rgb(185, 106, 217); background-color: rgb(236, 202, 250);\\\"&gt;&lt;em&gt;&lt;strong&gt;SMART CAMPUS OS STUDENT METRICS&lt;/strong&gt;&lt;/em&gt;&lt;/span&gt;&lt;/p&gt;\\n &lt;/body&gt;\\n&lt;/html&gt;\",\n  \"showBorder\" : true,\n  \"bareBorder\" : false,\n  \"showHeader\" : false,\n  \"showHeaderSeparator\" : true\n}","can_edit":true}]</layout>
+        <sys_class_name>par_dashboard_canvas</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-20 14:13:30</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>9060225a936547545c2033ddfaba101a</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name>par_dashboard_canvas_9060225a936547545c2033ddfaba101a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-20 14:14:29</sys_updated_on>
+    </par_dashboard_canvas>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</application>
+        <file_path/>
+        <instance_id>f911938e932c4b5cd9f6ddd548373c59</instance_id>
+        <instance_name>dev395416</instance_name>
+        <name>par_dashboard_canvas_9060225a936547545c2033ddfaba101a</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_canvas"><par_dashboard_canvas action="INSERT_OR_UPDATE"><dashboard display_value="SMART CAMPUS OS - Copy">c350ee1a936547545c2033ddfaba10d7</dashboard><dashboard_tab display_value="STUDENT ADMISSION">0860225a936547545c2033ddfaba1016</dashboard_tab><layout>[{"sys_id":"2860625a936547545c2033ddfaba105e","x":0,"y":3,"w":48,"h":28,"name":"STUDENT ADMISSION","component_id":"7ff373544303121093711347efb8f23c","component_props":"{\"metrics\":[{\"dataSource\":\"dGFibGV4XzE5MjAwMDVfc21hcnRfMF9zdHVkZW50MTc4MTgwMjg5MTQwMg==\",\"id\":\"ZEdGaWJHVjRYekU1TWpBd01EVmZjMjFoY25SZk1GOXpkSFZrWlc1ME1UYzRNVGd3TWpnNU1UUXdNZz09MTc4MTgwMjg5NDYzOQ==\",\"aggregateFunction\":\"COUNT\",\"numberFormat\":{\"customFormat\":false},\"axisId\":\"primary\"}],\"showHeader\":true,\"wrapTitle\":true,\"showLoadingIndicator\":false,\"showHeaderSeparator\":true,\"contextMenuActions\":[],\"headingLevel\":2,\"limit\":10,\"columnLimit\":0,\"maxCharLimit\":40,\"columnPreferenceKey\":\"\",\"showPersonalization\":false,\"hideDotwalk\":false,\"showColumnReorder\":true,\"showColumnGrouping\":true,\"showColumnResizing\":true,\"showColumnFiltering\":false,\"showColumnSorting\":true,\"parFilter\":\"\",\"allowAdditionalGroupByPerMetric\":false,\"parFilterConfig\":[],\"groupBy\":null,\"sortByOrder\":\"ORDERBY\",\"followFilters\":true,\"showFilterIcon\":true,\"enableRealTimeUpdate\":false,\"enableDrilldown\":true,\"enableCustomEmptyState\":false,\"emptyStateIllustration\":\"no-data\",\"emptyStateHeading\":\"No data available.\",\"emptyStateHeadingLevel\":3,\"emptyStateContent\":\"There are no scores available for the selected criteria. Contact your admin for more info.\",\"emptyStateAlignment\":\"vertical-centered\",\"groupByField\":\"\",\"showLinks\":true,\"wrapCellContent\":\"useLineBreaksUserPref\",\"showViewAll\":false,\"showInlineEditing\":true,\"allowListPagination\":true,\"lineClamp\":2,\"headerTitleAlignment\":\"center\",\"showBorder\":true,\"showExportOption\":true,\"dataSources\":[{\"isDatabaseView\":false,\"allowRealTime\":true,\"label\":\"student\",\"sourceType\":\"table\",\"tableOrViewName\":\"x_1920005_smart_0_student\",\"preferredVisualizations\":[\"d24d53f60350de7a652caf3188a46ed2\"],\"id\":\"dGFibGV4XzE5MjAwMDVfc21hcnRfMF9zdHVkZW50MTc4MTgwMjg5MTQwMg==\",\"dataCategories\":[\"trend\",\"group\",\"simple\"]}],\"bareBorder\":false,\"additionalGroupByConfig\":[],\"showAdditionalGroupBySelector\":false,\"filterConfigurations\":\"@state.parFilters\",\"table\":\"x_1920005_smart_0_student\",\"description\":\"\",\"componentId\":\"am4nyaai\",\"headerTitle\":\"STUDENT ADMISSIONS\",\"headerColor\":{\"themeVariable\":\"--now-color_alert--moderate-0\",\"value\":\"#ddd5fb\"},\"titleColor\":{\"themeVariable\":\"--now-color_text--secondary\",\"value\":\"#294149\"},\"columns\":\"student_name,admission_status,department,course,engagement_score,faculty_advisor\"}","can_edit":true},{"sys_id":"a860625a936547545c2033ddfaba105a","x":0,"y":0,"w":48,"h":3,"component_id":"2d56f06d55f46bbd4e79b5e624beb940","component_props":"{\n  \"html\" : \"&lt;html&gt;\\n &lt;head&gt;&lt;/head&gt;\\n &lt;body&gt;\\n  &lt;p style=\\\"text-align: center;\\\"&gt;&lt;span style=\\\"text-decoration: underline; font-family: helvetica; font-size: 18pt; color: rgb(185, 106, 217); background-color: rgb(236, 202, 250);\\\"&gt;&lt;em&gt;&lt;strong&gt;SMART CAMPUS OS STUDENT METRICS&lt;/strong&gt;&lt;/em&gt;&lt;/span&gt;&lt;/p&gt;\\n &lt;/body&gt;\\n&lt;/html&gt;\",\n  \"showBorder\" : true,\n  \"bareBorder\" : false,\n  \"showHeader\" : false,\n  \"showHeaderSeparator\" : true\n}","can_edit":true}]</layout><sys_class_name>par_dashboard_canvas</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-20 14:13:30</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>9060225a936547545c2033ddfaba101a</sys_id><sys_mod_count>2</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package><sys_policy/><sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope><sys_update_name>par_dashboard_canvas_9060225a936547545c2033ddfaba101a</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-20 14:14:29</sys_updated_on></par_dashboard_canvas></record_update>]]></payload>
+        <payload_hash>-1153766339</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>6098403f93d503145c2033ddfaba106c</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-20 14:14:29</sys_created_on>
+        <sys_id>ee90aa5a936547545c2033ddfaba1000</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ee56210da0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-20 14:14:29</sys_updated_on>
+        <type>PAR Dashboard Page Canvas</type>
+        <update_guid>ae906a5aa2654754b8d6728446ba12ff</update_guid>
+        <update_guid_history>ae906a5aa2654754b8d6728446ba12ff:-1153766339,0560a25a3d65475454d0d565c77bd63e:-31090443,5060225a4265475462b2b987e8c4e31c:1718026823</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">9aa36ede936547545c2033ddfaba10a8</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-20 14:27:51</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_canvas">par_dashboard_canvas</sys_db_object>
+        <sys_id>21f2cdcebef84248882d8cea41106840</sys_id>
+        <sys_metadata>9060225a936547545c2033ddfaba101a</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_scope_delete display_value="">537d053a82fa48fc8d4b2401442beea4</sys_scope_delete>
+        <sys_update_name>par_dashboard_canvas_9060225a936547545c2033ddfaba101a</sys_update_name>
+        <sys_update_version display_value="par_dashboard_canvas_9060225a936547545c2033ddfaba101a">ee90aa5a936547545c2033ddfaba1000</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-20 14:27:51</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

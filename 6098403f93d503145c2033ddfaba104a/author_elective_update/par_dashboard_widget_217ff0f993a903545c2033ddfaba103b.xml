@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">ad7ff0f993a903545c2033ddfaba1032</canvas>
+        <component display_value="Rich text">2d56f06d55f46bbd4e79b5e624beb940</component>
+        <component_props>{"html":"&lt;p&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &lt;span style=\"text-decoration: underline; font-family: helvetica; font-size: 18pt; color: rgb(185, 106, 217); background-color: rgb(236, 202, 250);\"&gt;&lt;em&gt;&lt;strong&gt;STUDENT METRICS OVERVIEW&lt;/strong&gt;&lt;/em&gt;&lt;/span&gt;&lt;/p&gt;","bareBorder":false,"showBorder":true,"showHeader":false,"wrapTitle":true,"showHeaderSeparator":true,"headerColor":null}</component_props>
+        <h>3</h>
+        <name/>
+        <required_translations>[{"comment":"","message":"STUDENT METRICS OVERVIEW","code":"PAR_DASHBOARD.ad7ff0f993a903545c2033ddfaba1032.217ff0f993a903545c2033ddfaba103b"}]</required_translations>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 17:53:06</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>217ff0f993a903545c2033ddfaba103b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name>par_dashboard_widget_217ff0f993a903545c2033ddfaba103b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 17:53:06</sys_updated_on>
+        <visualization/>
+        <w>48</w>
+        <widget_props/>
+        <x>0</x>
+        <y>0</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</application>
+        <file_path/>
+        <instance_id>f911938e932c4b5cd9f6ddd548373c59</instance_id>
+        <instance_name>dev395416</instance_name>
+        <name>par_dashboard_widget_217ff0f993a903545c2033ddfaba103b</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">ad7ff0f993a903545c2033ddfaba1032</canvas><component display_value="Rich text">2d56f06d55f46bbd4e79b5e624beb940</component><component_props>{"html":"&lt;p&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &lt;span style=\"text-decoration: underline; font-family: helvetica; font-size: 18pt; color: rgb(185, 106, 217); background-color: rgb(236, 202, 250);\"&gt;&lt;em&gt;&lt;strong&gt;STUDENT METRICS OVERVIEW&lt;/strong&gt;&lt;/em&gt;&lt;/span&gt;&lt;/p&gt;","bareBorder":false,"showBorder":true,"showHeader":false,"wrapTitle":true,"showHeaderSeparator":true,"headerColor":null}</component_props><h>3</h><name/><required_translations>[{"comment":"","message":"STUDENT METRICS OVERVIEW","code":"PAR_DASHBOARD.ad7ff0f993a903545c2033ddfaba1032.217ff0f993a903545c2033ddfaba103b"}]</required_translations><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-18 17:53:06</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>217ff0f993a903545c2033ddfaba103b</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package><sys_policy/><sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope><sys_update_name>par_dashboard_widget_217ff0f993a903545c2033ddfaba103b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-18 17:53:06</sys_updated_on><visualization/><w>48</w><widget_props/><x>0</x><y>0</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>1522521067</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>6098403f93d503145c2033ddfaba106c</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 17:53:06</sys_created_on>
+        <sys_id>e57ff0f993a903545c2033ddfaba103e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19edbdd7f1a0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 17:53:06</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>a57ff0f983a90354df3cc37b840a983d</update_guid>
+        <update_guid_history>a57ff0f983a90354df3cc37b840a983d:1522521067</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">357ff0f993a903545c2033ddfaba1091</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 17:53:07</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>04820f685df141ce979e5f35b2e89b24</sys_id>
+        <sys_metadata>217ff0f993a903545c2033ddfaba103b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_scope_delete display_value="">537d053a82fa48fc8d4b2401442beea4</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_217ff0f993a903545c2033ddfaba103b</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_217ff0f993a903545c2033ddfaba103b">e57ff0f993a903545c2033ddfaba103e</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 17:53:07</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

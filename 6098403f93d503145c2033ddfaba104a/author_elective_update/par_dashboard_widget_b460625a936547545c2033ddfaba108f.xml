@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">1460225a936547545c2033ddfaba10b1</canvas>
+        <component display_value="List">7ff373544303121093711347efb8f23c</component>
+        <component_props>{"metrics":[{"aggregateFunction":"COUNT","axisId":"primary","dataSource":"dGFibGVpbmNpZGVudDE3MzYzNjA0MzU5NjM=","id":"ZEdGaWJHVnBibU5wWkdWdWRERTNNell6TmpBME16VTVOak09MTczNjM2MDQzNjgwMQ==","numberFormat":{"customFormat":false}}],"showHeader":true,"wrapTitle":true,"showLoadingIndicator":false,"showHeaderSeparator":true,"headingLevel":2,"limit":10,"columnLimit":0,"maxCharLimit":40,"showPersonalization":false,"hideDotwalk":false,"showColumnReorder":true,"showColumnGrouping":true,"showColumnResizing":true,"showColumnFiltering":false,"showColumnSorting":true,"allowAdditionalGroupByPerMetric":false,"sortByOrder":"desc","followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableCustomEmptyState":false,"componentId":"3fmw4v3l","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","filterConfigurations":"@state.parFilters","table":"x_1920005_smart_0_student_badge","showLinks":true,"wrapCellContent":"useLineBreaksUserPref","showViewAll":false,"showInlineEditing":true,"allowListPagination":true,"lineClamp":1,"headerTitleAlignment":"center","headerTitle":"🏅 BADGES ACHIEVED🏅","showBorder":true,"showExportOption":true,"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"student_badge","sourceType":"table","tableOrViewName":"x_1920005_smart_0_student_badge","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4XzE5MjAwMDVfc21hcnRfMF9zdHVkZW50X2JhZGdlMTc4MTk2MTE1ODY0OA==","dataCategories":["trend","group","simple"]}],"bareBorder":false,"headerColor":{"themeVariable":"--now-color_alert--info-0","value":"#bddcf2"},"titleColor":{"themeVariable":"--now-color_text--primary","value":"#172b31"},"showAdditionalGroupBySelector":false}</component_props>
+        <h>21</h>
+        <name/>
+        <required_translations>[{"comment":"","message":"No data available.","code":"PAR_DASHBOARD.1460225a936547545c2033ddfaba10b1.b460625a936547545c2033ddfaba108f"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_DASHBOARD.1460225a936547545c2033ddfaba10b1.b460625a936547545c2033ddfaba108f"},{"comment":"","message":"🏅 BADGES ACHIEVED🏅","code":"PAR_DASHBOARD.1460225a936547545c2033ddfaba10b1.b460625a936547545c2033ddfaba108f"},{"comment":"","message":"student_badge","code":"PAR_DASHBOARD.1460225a936547545c2033ddfaba10b1.b460625a936547545c2033ddfaba108f"}]</required_translations>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-20 14:13:33</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b460625a936547545c2033ddfaba108f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name>par_dashboard_widget_b460625a936547545c2033ddfaba108f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-20 14:13:33</sys_updated_on>
+        <visualization/>
+        <w>29</w>
+        <widget_props/>
+        <x>0</x>
+        <y>0</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</application>
+        <file_path/>
+        <instance_id>f911938e932c4b5cd9f6ddd548373c59</instance_id>
+        <instance_name>dev395416</instance_name>
+        <name>par_dashboard_widget_b460625a936547545c2033ddfaba108f</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">1460225a936547545c2033ddfaba10b1</canvas><component display_value="List">7ff373544303121093711347efb8f23c</component><component_props>{"metrics":[{"aggregateFunction":"COUNT","axisId":"primary","dataSource":"dGFibGVpbmNpZGVudDE3MzYzNjA0MzU5NjM=","id":"ZEdGaWJHVnBibU5wWkdWdWRERTNNell6TmpBME16VTVOak09MTczNjM2MDQzNjgwMQ==","numberFormat":{"customFormat":false}}],"showHeader":true,"wrapTitle":true,"showLoadingIndicator":false,"showHeaderSeparator":true,"headingLevel":2,"limit":10,"columnLimit":0,"maxCharLimit":40,"showPersonalization":false,"hideDotwalk":false,"showColumnReorder":true,"showColumnGrouping":true,"showColumnResizing":true,"showColumnFiltering":false,"showColumnSorting":true,"allowAdditionalGroupByPerMetric":false,"sortByOrder":"desc","followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableCustomEmptyState":false,"componentId":"3fmw4v3l","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","filterConfigurations":"@state.parFilters","table":"x_1920005_smart_0_student_badge","showLinks":true,"wrapCellContent":"useLineBreaksUserPref","showViewAll":false,"showInlineEditing":true,"allowListPagination":true,"lineClamp":1,"headerTitleAlignment":"center","headerTitle":"]]>🏅<![CDATA[ BADGES ACHIEVED]]>🏅<![CDATA[","showBorder":true,"showExportOption":true,"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"student_badge","sourceType":"table","tableOrViewName":"x_1920005_smart_0_student_badge","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4XzE5MjAwMDVfc21hcnRfMF9zdHVkZW50X2JhZGdlMTc4MTk2MTE1ODY0OA==","dataCategories":["trend","group","simple"]}],"bareBorder":false,"headerColor":{"themeVariable":"--now-color_alert--info-0","value":"#bddcf2"},"titleColor":{"themeVariable":"--now-color_text--primary","value":"#172b31"},"showAdditionalGroupBySelector":false}</component_props><h>21</h><name/><required_translations>[{"comment":"","message":"No data available.","code":"PAR_DASHBOARD.1460225a936547545c2033ddfaba10b1.b460625a936547545c2033ddfaba108f"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_DASHBOARD.1460225a936547545c2033ddfaba10b1.b460625a936547545c2033ddfaba108f"},{"comment":"","message":"]]>🏅<![CDATA[ BADGES ACHIEVED]]>🏅<![CDATA[","code":"PAR_DASHBOARD.1460225a936547545c2033ddfaba10b1.b460625a936547545c2033ddfaba108f"},{"comment":"","message":"student_badge","code":"PAR_DASHBOARD.1460225a936547545c2033ddfaba10b1.b460625a936547545c2033ddfaba108f"}]</required_translations><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-20 14:13:33</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>b460625a936547545c2033ddfaba108f</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package><sys_policy/><sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope><sys_update_name>par_dashboard_widget_b460625a936547545c2033ddfaba108f</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-20 14:13:33</sys_updated_on><visualization/><w>29</w><widget_props/><x>0</x><y>0</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>-112892053</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>6098403f93d503145c2033ddfaba106c</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-20 14:13:33</sys_created_on>
+        <sys_id>7c60625a936547545c2033ddfaba1092</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ee56134040000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-20 14:13:33</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>3c60625a47654754eea78669be3b6e91</update_guid>
+        <update_guid_history>3c60625a47654754eea78669be3b6e91:-112892053</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">86a36ede936547545c2033ddfaba107b</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-20 14:27:50</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>08db4b46050d44218101faac1c4ec269</sys_id>
+        <sys_metadata>b460625a936547545c2033ddfaba108f</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_scope_delete display_value="">537d053a82fa48fc8d4b2401442beea4</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_b460625a936547545c2033ddfaba108f</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_b460625a936547545c2033ddfaba108f">7c60625a936547545c2033ddfaba1092</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-20 14:27:50</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

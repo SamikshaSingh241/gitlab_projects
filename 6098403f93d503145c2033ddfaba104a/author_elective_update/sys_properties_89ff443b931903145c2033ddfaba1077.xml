@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties">
+    <sys_properties action="DELETE">
+        <choices/>
+        <description>Hostel leave limit</description>
+        <ignore_cache>true</ignore_cache>
+        <is_private>false</is_private>
+        <name>x_1920005_smart_0.hostel_leave_limit</name>
+        <read_roles/>
+        <suffix>hostel_leave_limit</suffix>
+        <sys_class_name>sys_properties</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-12 09:18:30</sys_created_on>
+        <sys_id>89ff443b931903145c2033ddfaba1077</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1920005_smart_0.hostel_leave_limit</sys_name>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name>sys_properties_89ff443b931903145c2033ddfaba1077</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-12 09:18:30</sys_updated_on>
+        <type>integer</type>
+        <value>5</value>
+        <write_roles/>
+    </sys_properties>
+    <sys_translated_text action="DELETE" query="documentkey=89ff443b931903145c2033ddfaba1077"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</application>
+        <file_path/>
+        <instance_id>f911938e932c4b5cd9f6ddd548373c59</instance_id>
+        <instance_name>dev395416</instance_name>
+        <name>sys_properties_89ff443b931903145c2033ddfaba1077</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties"><sys_properties action="INSERT_OR_UPDATE"><choices/><description>Hostel leave limit</description><ignore_cache>true</ignore_cache><is_private>false</is_private><name>x_1920005_smart_0.hostel_leave_limit</name><read_roles/><suffix>hostel_leave_limit</suffix><sys_class_name>sys_properties</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-12 09:18:30</sys_created_on><sys_id>89ff443b931903145c2033ddfaba1077</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1920005_smart_0.hostel_leave_limit</sys_name><sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package><sys_policy/><sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope><sys_update_name>sys_properties_89ff443b931903145c2033ddfaba1077</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-12 09:18:30</sys_updated_on><type>integer</type><value>5</value><write_roles/></sys_properties><sys_translated_text action="delete_multiple" query="documentkey=89ff443b931903145c2033ddfaba1077"/></record_update>]]></payload>
+        <payload_hash>-1474574729</payload_hash>
+        <record_name>x_1920005_smart_0.hostel_leave_limit</record_name>
+        <reverted_from/>
+        <source>6098403f93d503145c2033ddfaba106c</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-12 09:18:31</sys_created_on>
+        <sys_id>0920d4fb931903145c2033ddfaba10a9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ebb2037bb0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-12 09:18:31</sys_updated_on>
+        <type>System Property</type>
+        <update_guid>c520d4fb94190314069cc590a6e43da8</update_guid>
+        <update_guid_history>c520d4fb94190314069cc590a6e43da8:-1474574729</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 12:09:34</sys_created_on>
+        <sys_db_object display_value="" name="sys_properties">sys_properties</sys_db_object>
+        <sys_id>2df6c554d8bb4e8093b0821fa92ca100</sys_id>
+        <sys_metadata>89ff443b931903145c2033ddfaba1077</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1920005_smart_0.hostel_leave_limit</sys_name>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_scope_delete display_value="">537d053a82fa48fc8d4b2401442beea4</sys_scope_delete>
+        <sys_update_name>sys_properties_89ff443b931903145c2033ddfaba1077</sys_update_name>
+        <sys_update_version display_value="sys_properties_89ff443b931903145c2033ddfaba1077">0920d4fb931903145c2033ddfaba10a9</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-15 12:09:34</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

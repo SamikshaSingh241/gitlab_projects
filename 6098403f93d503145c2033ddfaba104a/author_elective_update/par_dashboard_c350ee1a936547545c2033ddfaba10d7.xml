@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard">
+    <par_dashboard action="DELETE">
+        <active>true</active>
+        <base_dashboard display_value="SMART CAMPUS OS">90eac5b1932d03545c2033ddfaba10e8</base_dashboard>
+        <certified>false</certified>
+        <description/>
+        <experience/>
+        <grid>48</grid>
+        <name>SMART CAMPUS OS - Copy</name>
+        <ready_to_migrate>Not Applicable</ready_to_migrate>
+        <sys_class_name>par_dashboard</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-20 14:13:26</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c350ee1a936547545c2033ddfaba10d7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>SMART CAMPUS OS - Copy</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name>par_dashboard_c350ee1a936547545c2033ddfaba10d7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-20 14:13:26</sys_updated_on>
+        <sys_ux_app_config/>
+        <sys_ux_app_route/>
+        <sys_ux_macroponent/>
+        <sys_ux_screen/>
+        <sys_ux_screen_type/>
+    </par_dashboard>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</application>
+        <file_path/>
+        <instance_id>f911938e932c4b5cd9f6ddd548373c59</instance_id>
+        <instance_name>dev395416</instance_name>
+        <name>par_dashboard_c350ee1a936547545c2033ddfaba10d7</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard"><par_dashboard action="INSERT_OR_UPDATE"><active>true</active><base_dashboard display_value="SMART CAMPUS OS">90eac5b1932d03545c2033ddfaba10e8</base_dashboard><certified>false</certified><description/><experience/><grid>48</grid><name>SMART CAMPUS OS - Copy</name><ready_to_migrate>Not Applicable</ready_to_migrate><sys_class_name>par_dashboard</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-20 14:13:26</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>c350ee1a936547545c2033ddfaba10d7</sys_id><sys_mod_count>0</sys_mod_count><sys_name>SMART CAMPUS OS - Copy</sys_name><sys_overrides/><sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package><sys_policy/><sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope><sys_update_name>par_dashboard_c350ee1a936547545c2033ddfaba10d7</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-20 14:13:26</sys_updated_on><sys_ux_app_config/><sys_ux_app_route/><sys_ux_macroponent/><sys_ux_screen/><sys_ux_screen_type/></par_dashboard></record_update>]]></payload>
+        <payload_hash>-1606462465</payload_hash>
+        <record_name>SMART CAMPUS OS - Copy</record_name>
+        <reverted_from/>
+        <source>6098403f93d503145c2033ddfaba106c</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-20 14:13:26</sys_created_on>
+        <sys_id>0750ee1a936547545c2033ddfaba10db</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ee561193f0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-20 14:13:26</sys_updated_on>
+        <type>PAR Dashboard</type>
+        <update_guid>c350ee1a0f6547543a96015970dc61da</update_guid>
+        <update_guid_history>c350ee1a0f6547543a96015970dc61da:-1606462465</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="SMART CAMPUS OS - Copy">46a36ede936547545c2033ddfaba104c</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-20 14:27:52</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard">par_dashboard</sys_db_object>
+        <sys_id>33667927f1744486bb2514fb51088944</sys_id>
+        <sys_metadata>c350ee1a936547545c2033ddfaba10d7</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>SMART CAMPUS OS - Copy</sys_name>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_scope_delete display_value="">537d053a82fa48fc8d4b2401442beea4</sys_scope_delete>
+        <sys_update_name>par_dashboard_c350ee1a936547545c2033ddfaba10d7</sys_update_name>
+        <sys_update_version display_value="par_dashboard_c350ee1a936547545c2033ddfaba10d7">0750ee1a936547545c2033ddfaba10db</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-20 14:27:52</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ws_definition">
+    <sys_ws_definition action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <base_uri>/api/x_1920005_smart_0/campus_wearable_api</base_uri>
+        <consumes>application/json,application/xml,text/xml</consumes>
+        <consumes_customized>false</consumes_customized>
+        <default_version>No active default version</default_version>
+        <doc_link/>
+        <enforce_acl>755e3e9d93a94f145c2033ddfaba1029</enforce_acl>
+        <is_versioned>false</is_versioned>
+        <name>Campus Wearable API</name>
+        <namespace>x_1920005_smart_0</namespace>
+        <produces>application/json,application/xml,text/xml</produces>
+        <produces_customized>false</produces_customized>
+        <service_id>campus_wearable_api</service_id>
+        <short_description/>
+        <sys_class_name>sys_ws_definition</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 13:55:43</sys_created_on>
+        <sys_id>846f321193e94f145c2033ddfaba10c2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Campus Wearable API</sys_name>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name>sys_ws_definition_846f321193e94f145c2033ddfaba10c2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 13:55:43</sys_updated_on>
+    </sys_ws_definition>
+</record_update>
