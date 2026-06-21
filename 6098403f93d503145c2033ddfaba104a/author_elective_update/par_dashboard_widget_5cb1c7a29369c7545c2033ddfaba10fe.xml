@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">abca925e932547545c2033ddfaba1048</canvas>
+        <component display_value="Rich text">2d56f06d55f46bbd4e79b5e624beb940</component>
+        <component_props>{"html":"&lt;html&gt;\n &lt;head&gt;&lt;/head&gt;\n &lt;body&gt;\n  &lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-family: helvetica; font-size: 24pt; color: rgb(224, 62, 45);\"&gt;\"Facility &amp; Service Status\"&lt;/span&gt;&lt;!--TgQPHd||[]--&gt;&lt;/p&gt;\n &lt;/body&gt;\n&lt;/html&gt;"}</component_props>
+        <h>4</h>
+        <name/>
+        <required_translations>[{"comment":"","message":"\"Facility &amp; Service Status\"","code":"PAR_DASHBOARD.abca925e932547545c2033ddfaba1048.5cb1c7a29369c7545c2033ddfaba10fe"}]</required_translations>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-21 11:17:32</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>5cb1c7a29369c7545c2033ddfaba10fe</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_update_name>par_dashboard_widget_5cb1c7a29369c7545c2033ddfaba10fe</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-21 11:28:42</sys_updated_on>
+        <visualization/>
+        <w>46</w>
+        <widget_props/>
+        <x>0</x>
+        <y>0</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</application>
+        <file_path/>
+        <instance_id>f911938e932c4b5cd9f6ddd548373c59</instance_id>
+        <instance_name>dev395416</instance_name>
+        <name>par_dashboard_widget_5cb1c7a29369c7545c2033ddfaba10fe</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">abca925e932547545c2033ddfaba1048</canvas><component display_value="Rich text">2d56f06d55f46bbd4e79b5e624beb940</component><component_props>{"html":"&lt;html&gt;\n &lt;head&gt;&lt;/head&gt;\n &lt;body&gt;\n  &lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-family: helvetica; font-size: 24pt; color: rgb(224, 62, 45);\"&gt;\"Facility &amp; Service Status\"&lt;/span&gt;&lt;!--TgQPHd||[]--&gt;&lt;/p&gt;\n &lt;/body&gt;\n&lt;/html&gt;"}</component_props><h>4</h><name/><required_translations>[{"comment":"","message":"\"Facility &amp; Service Status\"","code":"PAR_DASHBOARD.abca925e932547545c2033ddfaba1048.5cb1c7a29369c7545c2033ddfaba10fe"}]</required_translations><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-21 11:17:32</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>5cb1c7a29369c7545c2033ddfaba10fe</sys_id><sys_mod_count>1</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package><sys_policy/><sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope><sys_update_name>par_dashboard_widget_5cb1c7a29369c7545c2033ddfaba10fe</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-21 11:28:42</sys_updated_on><visualization/><w>46</w><widget_props/><x>0</x><y>0</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>1032395134</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>6098403f93d503145c2033ddfaba106c</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-21 11:28:42</sys_created_on>
+        <sys_id>bb34cbe69369c7545c2033ddfaba10a4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ee9f0a3a80000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-21 11:28:42</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>7b34cbe6c769c7540804b918887d14a3</update_guid>
+        <update_guid_history>7b34cbe6c769c7540804b918887d14a3:1032395134,50b10ba26169c754760f356b066c9d01:187863328</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">fdbda3aa93adc7545c2033ddfaba1009</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-21 14:29:53</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>1f1f994ece6b497882ab35a27bca24f1</sys_id>
+        <sys_metadata>5cb1c7a29369c7545c2033ddfaba10fe</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_scope_delete display_value="">537d053a82fa48fc8d4b2401442beea4</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_5cb1c7a29369c7545c2033ddfaba10fe</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_5cb1c7a29369c7545c2033ddfaba10fe">bb34cbe69369c7545c2033ddfaba10a4</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-21 14:29:53</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
