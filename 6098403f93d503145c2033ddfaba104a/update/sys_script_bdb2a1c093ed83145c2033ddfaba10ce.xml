@@ -27,29 +27,88 @@
         <rest_service_text/>
         <rest_variables/>
         <role_conditions/>
-        <script><![CDATA[(function executeRule(current, previous /*null when async*/ ) {
-    var gr = new GlideRecord('x_1920005_smart_0_student');
-    gr.addQuery('roll_no', current.roll_no);
-    gr.addQuery('course', current.course);
-    gr.addQuery('class', current.class);
-      if (!current.isNewRecord()) {
-        gr.addQuery('sys_id', '!=', current.sys_id);
-    };
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
 
-    gr.query();
-    if (gr.next()) {
-        gs.addErrorMessage('Roll number must be unique within the same course and class.');
-        current.setAbortAction(true);
+    // Auto-generate roll_no only when admission is approved and roll_no is empty
+    if (current.getValue('admission_status') == 'approved' &&
+        gs.nil(current.getValue('roll_no'))) {
+
+        var prefix = '';
+        var dept = current.getValue('department');
+
+        switch (dept) {
+            case 'computer_science':
+                prefix = 'CS-';
+                break;
+
+            case 'electrical':
+                prefix = 'ES-';
+                break;
+
+            case 'civil':
+                prefix = 'CV-';
+                break;
+
+            case 'arts':
+                prefix = 'A-';
+                break;
+
+            case 'commerce':
+                prefix = 'C-';
+                break;
+
+            case 'mechanical':
+                prefix = 'ME-';
+                break;
+
+            case 'management':
+                prefix = 'M-';
+                break;
+
+            default:
+                prefix = 'GEN-';
+        }
+
+        // Generate a simple unique 4-digit number
+        var countGR = new GlideRecord('x_1920005_smart_0_student');
+        countGR.query();
+        var count = countGR.getRowCount() + 1;
+
+        var uniqueNumber = ('0000' + count).slice(-4);
+
+        current.roll_no = prefix + uniqueNumber;
     }
 
-})(current, previous);]]></script>
+    // Validate uniqueness of roll number
+    if (!gs.nil(current.getValue('roll_no'))) {
+
+        var gr = new GlideRecord('x_1920005_smart_0_student');
+        gr.addQuery('roll_no', current.getValue('roll_no'));
+        gr.addQuery('department', current.getValue('department'));
+        gr.addQuery('course', current.getValue('course'));
+
+        if (!current.isNewRecord()) {
+            gr.addQuery('sys_id', '!=', current.getUniqueValue());
+        }
+
+        gr.query();
+
+        if (gr.next()) {
+            gs.addErrorMessage('Roll number must be unique within the same department and course.');
+            current.setAbortAction(true);
+        }
+    }
+
+})(current, previous);
+
+          ]]></script>
         <sys_class_name>sys_script</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-06-13 10:06:00</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>bdb2a1c093ed83145c2033ddfaba10ce</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_mod_count>8</sys_mod_count>
         <sys_name>Validate Unique roll no.</sys_name>
         <sys_overrides/>
         <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
@@ -57,7 +116,7 @@
         <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
         <sys_update_name>sys_script_bdb2a1c093ed83145c2033ddfaba10ce</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-06-13 14:04:59</sys_updated_on>
+        <sys_updated_on>2026-06-23 08:30:10</sys_updated_on>
         <template/>
         <when>before</when>
     </sys_script>

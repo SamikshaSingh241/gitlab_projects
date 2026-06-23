@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="fc225dfb931143145c2033ddfaba10aa" label="student" max_length="40" name="x_1920005_smart_0_student" type="collection">
-        <element choice="1" label="class" mandatory="true" max_length="40" name="class" type="choice">
+        <element choice="1" label="class" max_length="40" name="class" type="choice">
             <choice>
                 <element inactive_on_update="false" label="CLASS B" sequence="1" value="class_b"/>
                 <element inactive_on_update="false" label="CLASS A" sequence="0" value="class_a"/>
@@ -38,9 +38,9 @@
             </choice>
         </element>
         <element display="true" label="student name" mandatory="true" max_length="100" name="student_name" type="string"/>
-        <element default="0" label="engagement_score" max_length="40" name="engagement_score" type="integer"/>
+        <element default="0" label="engagement_score" max_length="40" name="engagement_score" read_only="true" read_only_option="display_read_only" type="integer"/>
         <element label="faculty_advisor" max_length="32" name="faculty_advisor" reference="sys_user" type="reference"/>
-        <element label="roll no" max_length="20" name="roll_no" type="string"/>
+        <element label="roll no" max_length="20" name="roll_no" read_only="true" read_only_option="display_read_only" type="string"/>
         <element label="hostel" max_length="40" name="hostel" type="string"/>
         <element label="user_ref" max_length="32" name="user_ref" reference="sys_user" type="reference"/>
         <index name="index">

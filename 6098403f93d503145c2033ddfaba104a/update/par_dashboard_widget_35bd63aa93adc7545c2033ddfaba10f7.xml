@@ -2,7 +2,7 @@
     <par_dashboard_widget action="INSERT_OR_UPDATE">
         <canvas display_value="">abca925e932547545c2033ddfaba1048</canvas>
         <component display_value="Rich text">2d56f06d55f46bbd4e79b5e624beb940</component>
-        <component_props>{"html":"&lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-family: helvetica; font-size: 24pt; color: rgb(0, 0, 0);\"&gt;Facility &amp;amp; Service Status&lt;/span&gt;&lt;/p&gt;"}</component_props>
+        <component_props>{"html":"&lt;html&gt;\n &lt;head&gt;&lt;/head&gt;\n &lt;body&gt;\n  &lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-family: helvetica; font-size: 24pt; color: rgb(0, 0, 0);\"&gt;Facility &amp; Service Status&lt;/span&gt;&lt;/p&gt;\n &lt;/body&gt;\n&lt;/html&gt;"}</component_props>
         <h>4</h>
         <name/>
         <required_translations>[{"comment":"","message":"Facility &amp; Service Status","code":"PAR_DASHBOARD.abca925e932547545c2033ddfaba1048.35bd63aa93adc7545c2033ddfaba10f7"}]</required_translations>
@@ -13,7 +13,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>35bd63aa93adc7545c2033ddfaba10f7</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
         <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
@@ -21,7 +21,7 @@
         <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
         <sys_update_name>par_dashboard_widget_35bd63aa93adc7545c2033ddfaba10f7</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-06-21 14:29:52</sys_updated_on>
+        <sys_updated_on>2026-06-23 06:15:36</sys_updated_on>
         <visualization/>
         <w>48</w>
         <widget_props/>

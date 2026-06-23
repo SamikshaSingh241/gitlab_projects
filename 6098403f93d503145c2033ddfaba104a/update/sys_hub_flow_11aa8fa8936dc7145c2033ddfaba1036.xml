@@ -16,7 +16,7 @@
         <flow_priority>MEDIUM</flow_priority>
         <generation_source/>
         <internal_name>admission_approval_flow</internal_name>
-        <label_cache>[{"name":"Created or Updated_1.current.student_name","label":"Trigger - Record Created or Updated➛student Record➛student name","reference":"","reference_display":"student name","type":"string","base_type":"string","parent_table_name":"x_1920005_smart_0_student","column_name":"student_name","choices":[{"order":0.0}],"usedInstances":{}},{"name":"Created or Updated_1.current.faculty_advisor.first_name","label":"Trigger - Record Created or Updated➛student Record➛faculty_advisor➛First name","reference":"","reference_display":"First name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"first_name","choices":[{"order":0.0}],"usedInstances":{"8931e4a9-5510-41e8-92d7-98dfb69e9188":[null]}},{"name":"Created or Updated_1.current.faculty_advisor.department.sys_id","label":"Trigger - Record Created or Updated➛student Record➛faculty_advisor➛Department➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"cmn_department","column_name":"sys_id","choices":[{"order":0.0}],"usedInstances":{"8931e4a9-5510-41e8-92d7-98dfb69e9188":[null]}},{"name":"Created or Updated_1.current.sys_id","label":"Trigger - Record Created or Updated➛student Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_1920005_smart_0_student","column_name":"sys_id","choices":[{"order":0.0}],"usedInstances":{"8931e4a9-5510-41e8-92d7-98dfb69e9188":[null]}},{"name":"423bc6c6-9c95-4494-b9e6-80f3b7952b4d.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created or Updated_1.current.admission_status","label":"Trigger - Record Created or Updated➛student Record➛admission status","reference":"","reference_display":"admission status","type":"choice","base_type":"choice","parent_table_name":"x_1920005_smart_0_student","column_name":"admission_status","choices":[{"parameters":{"name":"x_1920005_smart_0_student","dependent_values":[""],"dependent_values_map":{"":"Approved"}},"sequence":0.0,"image":"","used":false,"label":"Approved","selected":false,"reference":false,"rawLabel":"Approved","missing":false,"value":"approved"},{"parameters":{"name":"x_1920005_smart_0_student","dependent_values":[""],"dependent_values_map":{"":"Pending"}},"sequence":1.0,"image":"","used":false,"label":"Pending","selected":false,"reference":false,"rawLabel":"Pending","missing":false,"value":"pending"},{"parameters":{"name":"x_1920005_smart_0_student","dependent_values":[""],"dependent_values_map":{"":"Rejected"}},"sequence":2.0,"image":"","used":false,"label":"Rejected","selected":false,"reference":false,"rawLabel":"Rejected","missing":false,"value":"rejected"},{"parameters":{"name":"x_1920005_smart_0_student","dependent_values":[""],"dependent_values_map":{"":"Requested"}},"sequence":3.0,"image":"","used":false,"label":"Requested","selected":false,"reference":false,"rawLabel":"Requested","missing":false,"value":"Requested"}],"usedInstances":{}},{"name":"{{static.62826bf03710200044e0bfc8bcbe5df1}}","label":"Abel Tuter","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"423bc6c6-9c95-4494-b9e6-80f3b7952b4d":["approval_conditions"]}},{"name":"Created or Updated_1.current.user_ref","label":"Trigger - Record Created or Updated➛student Record➛user_ref","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1920005_smart_0_student","column_name":"user_ref","choices":[{"order":0.0}],"usedInstances":{"71f95cbc-e218-4784-9f85-2f4041587ce0":["ah_to"]}},{"name":"Created or Updated_1.current","label":"Trigger - Record Created or Updated➛student Record","reference":"x_1920005_smart_0_student","reference_display":"student","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"5729d9c5-de78-493a-b335-1da538b1250f":["record"],"2404dff7-5cb9-4571-a1b4-22e1b8a09bb2":["student"],"04643924-4f49-4adb-9efe-2c56bd60ecbf":["record"],"d09ecd15-77cc-4130-bd2e-c8a19a615543":["record"],"4985df36-993a-4b99-ad13-ee3b1b97d42d":["record"],"71f95cbc-e218-4784-9f85-2f4041587ce0":["record"],"423bc6c6-9c95-4494-b9e6-80f3b7952b4d":["record"],"01b4791a-3fe7-4ce8-9488-fe83d4d769e6":["record"]},"attributes":{"":""}}]</label_cache>
+        <label_cache>[{"name":"Created or Updated_1.current.user_ref.sys_id","label":"Trigger - Record Created or Updated➛student Record➛user_ref➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"sys_user","column_name":"sys_id","choices":[{"label":null,"value":null,"order":0}],"usedInstances":{"71f95cbc-e218-4784-9f85-2f4041587ce0":["ah_to"]},"attributes":null},{"name":"Created or Updated_1.current","label":"Trigger - Record Created or Updated➛student Record","reference":"x_1920005_smart_0_student","reference_display":"student","type":"reference","base_type":"reference","parent_table_name":null,"column_name":null,"choices":[{"order":0.0}],"usedInstances":{"5729d9c5-de78-493a-b335-1da538b1250f":["record"],"2404dff7-5cb9-4571-a1b4-22e1b8a09bb2":["student"],"04643924-4f49-4adb-9efe-2c56bd60ecbf":["record"],"d09ecd15-77cc-4130-bd2e-c8a19a615543":["record"],"4985df36-993a-4b99-ad13-ee3b1b97d42d":["record"],"71f95cbc-e218-4784-9f85-2f4041587ce0":["record"],"675dedb7-62b7-4ead-b1fa-09f9382f2c38":["record"],"423bc6c6-9c95-4494-b9e6-80f3b7952b4d":["record"],"01b4791a-3fe7-4ce8-9488-fe83d4d769e6":["record"]},"attributes":{"":""}},{"name":"Created or Updated_1.current.user_ref","label":"Trigger - Record Created or Updated➛student Record➛user_ref","reference":"sys_user","reference_display":"user_ref","type":"reference","base_type":"reference","parent_table_name":"x_1920005_smart_0_student","column_name":"user_ref","choices":[{"order":0.0}],"usedInstances":{"423bc6c6-9c95-4494-b9e6-80f3b7952b4d":["approval_conditions"]},"attributes":null},{"name":"{{static.62826bf03710200044e0bfc8bcbe5df1}}","label":"Abel Tuter","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":null,"column_name":null,"choices":[{"order":0.0}],"usedInstances":{"423bc6c6-9c95-4494-b9e6-80f3b7952b4d":["approval_conditions"]},"attributes":null},{"name":"Created or Updated_1.current.sys_id","label":"Trigger - Record Created or Updated➛student Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_1920005_smart_0_student","column_name":"sys_id","choices":[{"order":0.0}],"usedInstances":{"8931e4a9-5510-41e8-92d7-98dfb69e9188":[null]},"attributes":null},{"name":"423bc6c6-9c95-4494-b9e6-80f3b7952b4d.approval_state","label":"1 - Ask For Approval➛Approval State","reference":null,"reference_display":"Approval State","type":"choice","base_type":"choice","parent_table_name":null,"column_name":null,"choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created or Updated_1.current.admission_status","label":"Trigger - Record Created or Updated➛student Record➛admission status","reference":"","reference_display":"admission status","type":"choice","base_type":"choice","parent_table_name":"x_1920005_smart_0_student","column_name":"admission_status","choices":[{"parameters":{"name":"x_1920005_smart_0_student","dependent_values":[""],"dependent_values_map":{"":"Approved"}},"sequence":0.0,"image":"","used":false,"label":"Approved","selected":false,"reference":false,"rawLabel":"Approved","missing":false,"value":"approved"},{"parameters":{"name":"x_1920005_smart_0_student","dependent_values":[""],"dependent_values_map":{"":"Pending"}},"sequence":1.0,"image":"","used":false,"label":"Pending","selected":false,"reference":false,"rawLabel":"Pending","missing":false,"value":"pending"},{"parameters":{"name":"x_1920005_smart_0_student","dependent_values":[""],"dependent_values_map":{"":"Rejected"}},"sequence":2.0,"image":"","used":false,"label":"Rejected","selected":false,"reference":false,"rawLabel":"Rejected","missing":false,"value":"rejected"},{"parameters":{"name":"x_1920005_smart_0_student","dependent_values":[""],"dependent_values_map":{"":"Requested"}},"sequence":3.0,"image":"","used":false,"label":"Requested","selected":false,"reference":false,"rawLabel":"Requested","missing":false,"value":"Requested"}],"usedInstances":{},"attributes":null},{"name":"Created or Updated_1.current.faculty_advisor.department.sys_id","label":"Trigger - Record Created or Updated➛student Record➛faculty_advisor➛Department➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"cmn_department","column_name":"sys_id","choices":[{"order":0.0}],"usedInstances":{"8931e4a9-5510-41e8-92d7-98dfb69e9188":[null]},"attributes":null},{"name":"Created or Updated_1.current.faculty_advisor.first_name","label":"Trigger - Record Created or Updated➛student Record➛faculty_advisor➛First name","reference":"","reference_display":"First name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"first_name","choices":[{"order":0.0}],"usedInstances":{"8931e4a9-5510-41e8-92d7-98dfb69e9188":[null]},"attributes":null},{"name":"Created or Updated_1.current.student_name","label":"Trigger - Record Created or Updated➛student Record➛student name","reference":"","reference_display":"student name","type":"string","base_type":"string","parent_table_name":"x_1920005_smart_0_student","column_name":"student_name","choices":[{"order":0.0}],"usedInstances":{},"attributes":null}]</label_cache>
         <master_snapshot>db53f4f893e90b145c2033ddfaba1021</master_snapshot>
         <master_snapshot_digest/>
         <name>Admission Approval Flow</name>
@@ -29,7 +29,7 @@
         <sc_callable>false</sc_callable>
         <show_draft_actions>false</show_draft_actions>
         <show_triggered_flows>false</show_triggered_flows>
-        <status>published</status>
+        <status>draft</status>
         <substatus/>
         <sys_class_name>sys_hub_flow</sys_class_name>
         <sys_created_by>admin</sys_created_by>
@@ -37,7 +37,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>11aa8fa8936dc7145c2033ddfaba1036</sys_id>
-        <sys_mod_count>52</sys_mod_count>
+        <sys_mod_count>66</sys_mod_count>
         <sys_name>Admission Approval Flow</sys_name>
         <sys_overrides/>
         <sys_package display_value="Smart Campus Gamified OS" source="x_1920005_smart_0">6098403f93d503145c2033ddfaba104a</sys_package>
@@ -45,11 +45,11 @@
         <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
         <sys_update_name>sys_hub_flow_11aa8fa8936dc7145c2033ddfaba1036</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-06-15 14:34:28</sys_updated_on>
+        <sys_updated_on>2026-06-23 08:56:39</sys_updated_on>
         <type>flow</type>
         <updation_source/>
         <version>2</version>
-        <version_record>873538fc93e90b145c2033ddfaba1058</version_record>
+        <version_record>f594b4d393a50f545c2033ddfaba10dc</version_record>
     </sys_hub_flow>
     <sys_translated_text action="delete_multiple" query="documentkey=11aa8fa8936dc7145c2033ddfaba1036"/>
     <sys_variable_value action="delete_multiple" query="document_key=11aa8fa8936dc7145c2033ddfaba1036"/>
@@ -390,7 +390,7 @@
         <trigger_type>record_create_or_update</trigger_type>
         <updation_source/>
     </sys_hub_trigger_instance_v2>
-    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=11aa8fa8936dc7145c2033ddfaba1036^sys_idNOT IN2e3ad7e893edc7145c2033ddfaba1057,43f8136893edc7145c2033ddfaba1023,4778132893edc7145c2033ddfaba100a,b0a917a893edc7145c2033ddfaba109d,fe5c0fac936dc7145c2033ddfaba10c8"/>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=11aa8fa8936dc7145c2033ddfaba1036^sys_idNOT IN2e3ad7e893edc7145c2033ddfaba1057,43f8136893edc7145c2033ddfaba1023,b0a917a893edc7145c2033ddfaba109d,b79270df93650f545c2033ddfaba10dd,fe5c0fac936dc7145c2033ddfaba10c8"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
         <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
         <action_type_parent/>
@@ -406,13 +406,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-06-15 07:56:53</sys_created_on>
         <sys_id>2e3ad7e893edc7145c2033ddfaba1057</sys_id>
-        <sys_mod_count>5</sys_mod_count>
+        <sys_mod_count>6</sys_mod_count>
         <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-06-15 14:35:34</sys_updated_on>
+        <sys_updated_on>2026-06-23 08:56:28</sys_updated_on>
         <ui_id>71f95cbc-e218-4784-9f85-2f4041587ce0</ui_id>
         <updation_source/>
-        <values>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</values>
+        <values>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</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=2e3ad7e893edc7145c2033ddfaba1057"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
@@ -440,30 +440,6 @@
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=43f8136893edc7145c2033ddfaba1023"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
-        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
-        <action_type_parent/>
-        <attributes/>
-        <comment/>
-        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
-        <display_text/>
-        <flow display_value="Admission Approval Flow">11aa8fa8936dc7145c2033ddfaba1036</flow>
-        <generation_source/>
-        <order>3</order>
-        <parent_ui_id>ba723f2c-129a-4c70-a37a-e988f25da2c2</parent_ui_id>
-        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
-        <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-06-15 07:49:17</sys_created_on>
-        <sys_id>4778132893edc7145c2033ddfaba100a</sys_id>
-        <sys_mod_count>3</sys_mod_count>
-        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-06-15 14:35:34</sys_updated_on>
-        <ui_id>01b4791a-3fe7-4ce8-9488-fe83d4d769e6</ui_id>
-        <updation_source/>
-        <values>H4sIAAAAAAAA/+1U204bMRD9lcjPq8ibW0PeEBFSJQoSUF4Itbz2LFjyXmp7A2mUf+/Y601SSlGQeChV85S5+pyzM3O7JkqSGRmBpOlROhHDdDgcUDqYjtJsMszSgRxygJQkpOQFYKYBURmJ9pLrxjvW6xMD3IHsVab3tZb+L0v7ojEGSrfZYKpUttZ8dRMr0CMelJYYJ7Pbu4TU3GBzB4bM1s9Ch6LTPAONqZcdvOdw3ar2tqxEUyAupjrnWaycx0jv8xwjWOThpDQh8OSglIBAcq4tJKTgJbKszIrMnGnQgfzlRalX24wHVbqWaMGfrPqBL4+oz8sBmYkowtZkUaDWnc+541fYWbjGbPWqlADbaiIh5412J/u+NuGidqoq2xLHM91VV7opyvNWEbJtsPc9GosgoPY8PfKWVn71UD1ediBPVRkkiRR1JbjeWtw5o7LGeThrAhqCxgWva1Xes9pUSxWKEUrRv9do9HNdPeKbVt2XfS487j6qyvun6J8H9w03ypP4gm2weJMQu7Inmlu7o4Iasu+NR9ISixRYUCFIwMIk+GJhVO2O8aklROCbJM4/Hbw6YbAbqDD2dm/+uSyUtQifWcddYxcNpUOJkJE0yG85Fyj1inG5VLYybXS96HZiQWYLcowT2LtG9cyCJIu2cwhMBtPBJMvp8FNKERUdjYBmuZhmIoOxzNOQHliGdJSH4Zdsu3hDyQPbvLCl/wyvt92aAyahuzWnCrS0L4xGvDUOCpTCAWtH5ddzcx2DvZsY3F6cdzs56YSG3//D8/cenmz82riJo9107fXcHZ8nlh75yR8zW3DjGMVlbYKUv+3zLvC2hTgAYbcQ1+HLv4y424nnvrP92t55G4i7MH63VZh+pCWIND78Fvxp9u9+Agv+y0B2CgAA</values>
-    </sys_hub_action_instance_v2>
-    <sys_hub_alias_mapping action="delete_multiple" query="source_id=4778132893edc7145c2033ddfaba100a"/>
-    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
         <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
         <action_type_parent/>
         <attributes/>
@@ -478,15 +454,39 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-06-15 07:54:19</sys_created_on>
         <sys_id>b0a917a893edc7145c2033ddfaba109d</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_mod_count>4</sys_mod_count>
         <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-06-15 14:35:34</sys_updated_on>
+        <sys_updated_on>2026-06-23 08:44:12</sys_updated_on>
         <ui_id>2404dff7-5cb9-4571-a1b4-22e1b8a09bb2</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/91UTW8aMRD9K8jnFdplCQ3cKqKc0kRqUi4hsWbtWbDk/ajtJVDEf+/Ya0gUJWoq9ZJywjNvxu+N5+39ninJZmwiMZ1Os4nIszwfpenofJwVk7zIRjIHzAqWsBoqJOQGdIeWzuEPBazrJNZu2aVpLvf7uUFwKAeNGfxopf/Ls6HojCHM4fBYgFxhxC6ZVLbVsFuy2ZLdGEUQcKqpB7cOzJIly/6SkB5NBAJKMc1hOv6Sjc/EKM1zKUsoIEtBBLjdWa7kB/EHEhEJLP4HLWKttCRqbHb/kLAWDD2YQ8Nm+1epj764hgI1QS8VamnfWAG3a/3ZYUXKHfJ+Jfr4VSy+i8nBIiYbIz2pLGG4dVhLJDYlaIsJq6CmKTdmx2bOdBSg+cubWu9OiLWqHTVlHru16hddn03S8PPoEkmkwB5xOvL4NH24vAAHt9RfuM5EqFg3SpCkMB6JJXTazV/GesBN61+0L3FQ6GN1o7uqvu6Hw04NjktFkc4SCWy9Ws+/F1ferpun70eSl6oOc4lCdSNAn07gnFFF5zydPUONFfXhFbStqle8Nc1GhWKiUg1Xmg7DUjdPdKdVq3oIwvMe0mxheEnxixBegFFexDdqQ8WHxK/cXIO1z1Johvxn55n0wqIEHqYQRsDDUvhiYVTrvtJVG4zED8nx85JhevbusuH4ebde9Hz+xGx5NqWq9IzbCozjKY9G5cGC7/r4lP5La/yZ7dEad2EL3mZ/dMfr2NXL2sF1n4iuSP+VK84/kx+ijE9viPds8PAbhRHpQGcHAAA=</values>
+        <values>H4sIAAAAAAAA/91UTU8bMRD9K5HPq2g3G1KSWwXiREFqKBcC1qw9m1jyftT2BtIo/71jr/MhBCqVeqE5xTNvxu+N5+3DlinJZmwiMZ1Os4nIszwfpenofJwVk7zIRjIHzAqWsBoqJOQadIeWzuEPBazrJNZu0aVpLrfbC4PgUA4aM/jRSv+XZ0PRGUOY3e6pALnEiF0wqWyrYbNgswW7NYog4FRTD+YOzIIli/6SkB5NBAJKMc1hOv6Sjc/EKM1zKUsoIEtBBLjdWK7kB/G7p54HaYk87v8jSWKltCSGbPbwmLAWDD2fQ8Nm21epj76/hgI1Qa8UamnfWAi3af3ZYUUDcMj7Benj17H4LiYH9zHZGOlJZQnDF4e1RGJTgraYsApqGnZjNmzmTEcBegZ5W+vNAbFStaOmzGNfrPpF12eTNPw8ukQSKbBHHI48vlAfLi/BwZz6C9eZCBWrRgmSFMYjsYROu4vTWA+4bf3D9iUOCr2vbnRX1Tf9cNihwX63KNJZIoGtV+v59+LK+ap5/r4neaXqMJcoVDcC9OEEzhlVdM7T2TLUWFEfXkHbqnrJW9OsVSgmKtVwqekwLHXzTHdatayHIDzvIc0WhlcUvwzhezDKi/hGbah4l/jNu9Bg7VEKzZD/7DyTXliUwMMUwgh4WApfLIxq3Ve6ao2R+C7Zf2wyTM/eXTYcH3frpOfxg/PCsylVpWfcVmAcT3n0Kw9OfNfOh/RfWuPPbPfWuAtb8Db7vTtex65Pawc3fSK6Iv1Xrjj/TH6IMj69Id6zweNv8ywh7HUHAAA=</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=b0a917a893edc7145c2033ddfaba109d"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Admission Approval Flow">11aa8fa8936dc7145c2033ddfaba1036</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>ba723f2c-129a-4c70-a37a-e988f25da2c2</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-23 08:47:54</sys_created_on>
+        <sys_id>b79270df93650f545c2033ddfaba10dd</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-23 08:50:03</sys_updated_on>
+        <ui_id>675dedb7-62b7-4ead-b1fa-09f9382f2c38</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UTW/iMBD9K8hnhBwClHKrQJVW6ofUdnspbeTYE2rJcbK2Q8si/vtO7ATYtltRqYetdjnh+XDee543d2siBZmQAQgaHUcjHkdx3Ke0Px5E6ShOo76IGUBEukSzHLDSAC+MwPOSqaoOrNdTA8yB6BSm870U9d8k6vHKGNBus8FSIW2p2Oq26cAIf5RKYJ5M7u67pGQGL3dgyGT9InUoOsVSUFh61cJ7CdetyvosCl7liCuRbfCs6Zw1mc63GWawqYYT0S6BZwdaAALJmLLQJTnTyLIwKzJxpsIA8heXWq22FY9Su0A0Z89W/sQvD2hdlwEy440I22PSCBTC2Yw5do03c1eZrV6F5GCDJgIyVik33Y+FgsvSyUKHFsdS1XYXqsr1RVCEbC/Ye4/KIggoa5418kAru34snq5akKdSe0kaiqrgTG1PzDkj08rVcNYEFHiNc1aWUi+S0hRL6ZsRSt5bKDz0MlU84TetXOge4zXuHqrKeqcYn/nwLTOyJnGO12Dzpkvsyk4Vs3ZHBTVMflQ1kkCsoZB4FbwEiZ+EupkbWboT/NQSGuCbbjP/tP/uhMFuoPzY2735ZyKX1iL8xDrmKjuvKI0FQkbSIB4yxlHqVcLEUtrChOx63npiTiZzciIVgO6cFw49oOekOw+3++RRNO6P0ozGRxFFZHQwAJpmfJzyFIYiTn25Z+rLUaIEX9P4cH2Q4sBrNg+gF2wRns6ibSCAjehrC/8bpD+2pQ6YoXZLnUpQwr4xVM2WcpCjTg6SMGS/L6qbJtm5bZLbXfVpyyoaUf/7v7L+3pWVDt8bN368m669O3dr6zmJjmtLDBObM+MSik6uvJSvzL5LfMwQByBsDXHjX/5txK0nXsbO9ns7FyHReGH4aVYYfyUTNDS+vAv+NPv3vwDZfKS/sAoAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b79270df93650f545c2033ddfaba10dd"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
         <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
         <action_type_parent/>
@@ -502,13 +502,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-06-15 06:56:17</sys_created_on>
         <sys_id>fe5c0fac936dc7145c2033ddfaba10c8</sys_id>
-        <sys_mod_count>5</sys_mod_count>
+        <sys_mod_count>6</sys_mod_count>
         <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-06-15 14:35:34</sys_updated_on>
+        <sys_updated_on>2026-06-23 08:42:39</sys_updated_on>
         <ui_id>423bc6c6-9c95-4494-b9e6-80f3b7952b4d</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/+1YXW/iOBT9K8jPlHUISUPfqqJKs9qdkfoxL6WKHNspXoWEie22LOK/z3XskAwwFLZUald9aeV7r+3j43OwnbsFEgydIT4I/QD+nKY+9voejngYRXSICY3CMBj4qItyMuVQSWazsngkWVxyIoscEtDQJnPOpkJKUeSdkv/QXCr4/yj4E5QwIWcZmX9/uZJORMZKnqOzu/sumpESZlW8RGeLtdS+sDOS8MzM6XB3rmrcv12Qms9MQqpS5A+u/Zcb5roOFiUzsPpdxJ8VzxkHPCnJJO+iKckZUUU5X0VgaPYtz5rAROQKRkOm+FmKf2E+L8SmMOWwRMptctWMHYM2nI6IIoBEU6VLV0onhaBcWnIYT4nO1EU7Zgu+zRTwbrsokmR17yLT0/yrZQStBqg3DCJaAgg+Mys10N060utJ8XRVo7wUeUWKS2YFJdmqRRRQl2hl8CyQFjdrLNvIBs8841OYMZ7CPkEkNpslqlkA9LT3kEGjl2bFE6CT4iHvEWpW2IMdIL1LiI+q8HdSCrPcv2EY6Gymu80FiO+L0VHYT8IhjtgJS3FyMoj84IRQjk946AU8YCENPB8tu0jO5UVGpGyIgh2Kf2izTEubIyi2HJsutBQzdQ6gHrnjYtl1rsNe2ufDYR8nHsY+xlFAceTzxD8NT33Coi0iTQXPWMt0pLZSLBVRWm6abUvFYSbbA+WGyS4dzN/BdxarmnFV9KvNqv6drzZxdKtFGH8kr8Hkr7Ha2zjocDdYCl6wBN0pNt46iP4pdJlvcQSgivUMwHMWJ/NNP2zkD3PDHgBrN/xpEa6bYR34f/GC/+mF/78XTqNdUqO4kVTJKQijZYLF4gI2HyTeKcrOrVO716O6BMbUcrlpi4ONsAe62ghXNbx1uE76rKC62hbB1rQ/cpnOl1Ejfrxb/FYi+2jf738q/10qnwa7tJUOGykxDSSButvaHyOLfYzOxigvcj5G3TEyVbHRVhWGCkC4SlSxxdK2dUlcd6/VbPoyMpdVpaQTznRmo79E4kr6Ln4Mt+3BSO22keadkaVkk6T6bVPjtKyIjUPn2hVUI/1xI9qHT3C0w2fwkY6e1z553u4lE9f3a+Mv+Jl4g6fKYKf+eEtsq7s+LXImzApk+yNBleXyPJ/f3i0W5kkiaC/sR/0wSbF/6uE+XEgGA46TlEYJTeD5lXrL5f2WrwivGOow8+2x+NVRB56RL5HhTNh8eXCd2gZsvle4pDPf4FiH3we7+L1P9x3faAndea2ijbYsm421nmNvaBQfxHJKShVjePDrirzNN9AqcZgR9gBXG+HGoVsD66RfNbc9dqpua48d78Dzxnpgq+Q/Bf9uBH//E2DT0A18FgAA</values>
+        <values>H4sIAAAAAAAA/+1YXW/iOBT9K8jPlHUISUPfqqJKs9qdkfoxL6WKHNspXoWEie22LOK/73XskAwwFHboqB31pZXvvbaPj8/Bdu4WSDB0hvgg9AP4c5r62Ot7OOJhFNEhJjQKw2Dgoy7KyZRDJZnNyuKRZHHJiSxySEBDm8w5mwopRZF3Sv5Nc6ng/6PgT1DChJxlZP715Uo6ERkreY7O7u67aEZKmFXxEp0t1lL7ws5IwjMzp8Pduapx/3BBaj4zCalKkT+49l9umOs6WJTMwOp3EX9WPGcc8KQkk7yLpiRnRBXlfBWBodmXPGsCE5ErGA2Z4mcp/oX5vBCbwpTDEim3yVUzdgzacDoiigASTZUuXSmdFIJyaclhPCU6UxftmC34MlPAu+2iSJLVvYtMT/PPlhG0GqDeMIhoCSD4zKzUQHfrSK8nxdNVjfJS5BUpLpkVlGSrFlFAXaKVwbNAWtyssWwjGzzzjE9hxngK+wSR2GyWqGYB0NPeQwaNXpoVT4BOioe8R6hZYQ92gPQuIT6qwl9JKcxy/4ZhoLOZ7jYXIL5PRkdhPwmHOGInLMXJySDygxNCOT7hoRfwgIU08Hy07CI5lxcZkbIhCnYo/qbNMi1tjqDYcmy60FLM1DmAeuSOi2XXuQ57aZ8Ph32ceBj7GEcBxZHPE/80PPUJi7aINBU8Yy3TkdpKsVREablpti0Vh5lsD5QbJrt0MH8E31msasZV0fc2q/p3PtvE0a0WYfyevAaT/4zVXsdBh7vBUvCCJehOsfHWQfRPoct8iyMAVaxnAJ6zOJlv+mEjf5gb9gBYu+FPi3DdDOvA/48X/A8v/P5eOI12SY3iRlIlpyCMlgkWiwvYfJB4pyg7t07tXo/qEhhTy+WmLQ42wh7oaiNc1fDW4Trps4LqalsEW9P+yGU6n0aN+PFu8VuJ7KN9v/+h/DepfBrs0lY6bKTENJAE6m5rf4ws9jE6G6O8yPkYdcfIVMVGW1UYKgDhKlHFFkvb1iVx3b1Ws+nLyFxWlZJOONOZjX4XiSvpu/gx3LYHI7XbRpp3RpaSTZLqt02N07IiNg6da1dQjfTHjWgfPsHRDp/Bezp6fvbJ83ovmbi+Xxt/wc/EKzxVBjv1x1tiW931aZEzYVYg2x8JqiyX5/n89m6xME8SQXthP+qHSYr9Uw/34UIyGHCcpDRKaALPr9RbAo6dJ1oP9qqEF3y6XN5v+d7wSyY9zNB7ELo6PsGH8iWCnbGbrxmuU9vUzTcQl3SGHhzrQH1nl8m36ejjmzehO69qtNGWZbOx63PsDY03glhOSaliHEulK/I231WrxGFG2ANcbYQbh24NrJN+1dz2gKq6rT2gvAPPMOuBrZL/EPybEfz9f6ojI7vQFgAA</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=fe5c0fac936dc7145c2033ddfaba10c8"/>
     <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=11aa8fa8936dc7145c2033ddfaba1036"/>
@@ -531,10 +531,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-06-15 07:48:06</sys_created_on>
         <sys_id>3d38d3a093edc7145c2033ddfaba10ac</sys_id>
-        <sys_mod_count>10</sys_mod_count>
+        <sys_mod_count>11</sys_mod_count>
         <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-06-15 14:34:24</sys_updated_on>
+        <sys_updated_on>2026-06-23 08:44:12</sys_updated_on>
         <ui_id>f0ed04ba-21a2-4719-b9c6-50617f8505bc</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
@@ -558,13 +558,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-06-15 07:33:28</sys_created_on>
         <sys_id>afd49f2093edc7145c2033ddfaba101b</sys_id>
-        <sys_mod_count>9</sys_mod_count>
+        <sys_mod_count>13</sys_mod_count>
         <sys_scope display_value="Smart Campus Gamified OS">6098403f93d503145c2033ddfaba104a</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-06-15 14:34:24</sys_updated_on>
+        <sys_updated_on>2026-06-23 08:47:54</sys_updated_on>
         <ui_id>ba723f2c-129a-4c70-a37a-e988f25da2c2</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/+1Uy27bMBD8lYBnW9C7kW9GiwAB2gZoglzaQKDIlU2UIlWSiuMa/vcu9XCcxkGCIsfexFnu7szuUDuiO9d2zt7opbVipcji+92MCOUx/N4RRRsgC8K04sIJrciM3FPZeWy3S+OkYjnL5wUrsnmaFum8KiCfn4d1Un0osrhKeUDb1mjMKa2jDvb7H10YJnxAgWM9Lmwr6fb2ncuytZDcwCippQaVODBksfsr5LYtlJJWILH7tTNCrTBdcDwVNKuzKMxYEudJHIbxeRpVeVJFMU8opDnemxI/Hk3oxNB8E4TsVF4b7rnE4YzAgwPFkfOiptLCjDRUceq02ZKFMx0CBii/UnJ7uLEWymE14u8+WPEbfKUw9DdrQGEMhujhWI5DHmC21oLBVdtz6xFHKznmMC27Rn0dJPj1QE076ab1INJZrAetJ+1pjJzq67XefJsaXgjVCxyDUjMqDyfqcAxV58D6bYCEBguVDS4Ph1P6DYo+Gbk0wUriIail3mBT79GAMk88wBnR4ALxTz18S43wKr5gGUzGDdrSMiPaSVvfnOz7qZS/Os9n0DcqKYdh4IUhbYlt7mEkvZ89fwtlDzw+iMv6bPmirZ8G38OcdUjrqGDRaXPS5JQ5zz73yHOLTlpe8Gn0ik9H5E1GzbL/Pj32qadZUStY2f93sZx/9f9s1DtvyKGFHTzEgQmLTG48djn9231gi1sX7BjaaPPTa3jE9n8A66pckCUGAAA=</values>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYBn2ZD1cCPfDAcBArQN0AS5tIGwIimbKC2qfMRRBf97l3rYbuOiDZpjb+ZwdzkzHMotUc7Wzpp7tTRGrCuy+PwYEFF5DH+3pIItJwtCVcWEFaoiAXkC6TzWtkkUF3RO55OMZukkSbJkUmR8PrkMy7h4l6VRkbAp1LVW2JMbC5bv919cGMasRznDeUyYWkLz8MZj6UZIpvkgqQaNSizXZNH+siUYnppBWqazMKVxNI+jMIwuk1kxj4tZxGLgyRwHSii4xNLViRdn7LFN7SFjtajWw/r90Ho3gkozTyUKA8KfLa8YUl6UIA0PyBYqBlbphiysdghoDuy2ks2hYiMqi9OIr3024jv3k8LQV5YcdVHe7x6W+eBxD5dXYAGpOGqdHkrpRgnKTe8I4yU4aVenWF9wW3cquxYLhRy7lXTb6mNvBjkMGK8UEWeQBK+9Us99EFLebdTu08jyWlSdK8OmVBTkYQUWvSuc9XxawiXf4qB8ixeOjub+1kXXjFy207XExbSUaoeH+lxPgXriUzQWpteIX3XwA2jhVXzAMdiMWTC5oVrUo7bucLIPiGnMSoIxR41obv7NeYa94kFb3tvjW7pBSzz4iQ8y9sHLF5V3wPFZ3ZQXy98+jp83XxfxMoRyltHZ+YhDfC7iF31yXwZ9ZP2atM/+kPYB+au4p+n/tP9z2j3NAoygeffFx3H+g/OGcX/0se4PPZhNhUFu9x67Gf9n/EaDiRL0FNop/dWrOmL7H3cRituxBgAA</values>
         <workflow_reference/>
     </sys_hub_flow_logic_instance_v2>
     <sys_hub_pill_compound action="delete_multiple" query="attached_to=11aa8fa8936dc7145c2033ddfaba1036^sys_idNOT IN3edbdb6c93edc7145c2033ddfaba10ce,b2dbdb6c93edc7145c2033ddfaba10ce,f2dbdb6c93edc7145c2033ddfaba10cd,f6dbdb6c93edc7145c2033ddfaba10ce"/>
